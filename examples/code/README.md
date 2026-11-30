@@ -57,8 +57,17 @@ python3 show_in_edition.py GEN 1 --language en \
     --collection https://gilyon.org/0.1/examples/collection-parts/manifest.json
 ```
 
-The Joshua collection is published as anchors only, so its notes appear as
-marks without wording.
+A whole book of notes with their wording, converted from the unfoldingWord
+Translation Notes (1,030 notes on Joshua):
+
+```
+python3 show_in_edition.py JOS 1 --collection https://gilyon.org/collections/eng_tn/manifest.json
+  1 Now⁽¹⁾ after the death of His servant Moses, the LORD spoke to Joshua son of Nun⁽²⁾, …
+⁽²⁾ eka2: The word **Nun** is the name of a man, Joshua’s father.
+```
+
+The default collection, the Swedish notes on Joshua, is published as anchors
+only, so its notes appear as marks without wording.
 
 ### What the script takes care of
 
@@ -85,8 +94,9 @@ marks without wording.
   compact-alignments; the script does not look them up.
 - It uses the content-word alignment. An anchor on a function word (an
   article, a preposition) is placed by the nearest content word.
-- Structures (a chiasm, an outline) are not drawn, and a `Lexeme` note is
-  listed under the chapter, not marked at each occurrence.
+- Structures (a chiasm, an outline) are not drawn. A `Lexeme` note and a
+  note on a whole chapter or book are listed under the chapter.
+- Only the first line of a note is printed, and Markdown is not rendered.
 - Psalms from helloAO have their titles inside verse 1, so their fingerprint
   does not match and their notes fall back to the verse.
 

@@ -18,8 +18,10 @@
       "id": "quote-occurrence/1",
       "title": "Resolution of an original-language quote plus occurrence number to word identifiers",
       "definition": "Match the quoted words, in order, against the verse of the base text after NFC normalisation and removal of cantillation; select the n-th match.",
-      "yields": ["Words", "Range"],
-      "notes": "Converts unfoldingWord Translation Notes anchors."
+      "yields": ["Words", "Range", "Composite"],
+      "implementation": "tools/convert_tn.py",
+      "tiers": { "high": [], "medium": ["KETIV"] },
+      "notes": "Converts unfoldingWord Translation Notes anchors. Vowel points are compared, cantillation is not. KETIV: a quoted word written without vowels (the written form, where the base text has the form that is read) was matched by its place among the other quoted words."
     }
   ]
 }

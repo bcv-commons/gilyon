@@ -149,7 +149,15 @@ def place(selector, aligned):
     kind = selector["type"]
     if kind == "Passage":
         _, first, _ = gilyon.span(selector["ref"])
+        if first[1] == 0:                                  # a whole chapter or book
+            return None, None, selector["ref"]
         return first, None, "verse"
+    if kind == "Composite":                                # several pieces: after the last one that has a place
+        placed = [place(item, aligned) for item in selector["items"]]
+        positions = [p for _, p, _ in placed if p is not None]
+        if positions:
+            return placed[0][0], max(positions), "after the words that render it"
+        return placed[0][0], None, "verse (words not aligned)"
     if kind == "Point":
         ids = [selector[k] for k in ("after", "before") if k in selector]
     elif kind == "Words":
@@ -157,7 +165,7 @@ def place(selector, aligned):
     elif kind == "Range":
         ids = [selector["first"], selector["last"]]
     else:
-        return None, None, "no place"
+        return None, None, selector.get("lexeme", kind)
     where = gilyon.word_place(ids[0])
     verse_keys, words = aligned.get(where, ([], {}))
     content = [k for group in verse_keys for k in group.split("+")]      # the verse's content words, in order
@@ -192,6 +200,12 @@ def place(selector, aligned):
     if found:
         return where, max(found), "after the words that render it"
     return where, None, "verse (words not aligned)"
+
+
+def short(value, limit=200):
+    """The first line of a note, for a one-line listing."""
+    line = next((ln.strip("# ").strip() for ln in value.splitlines() if ln.strip()), "")
+    return line if len(line) <= limit else line[:limit].rsplit(" ", 1)[0] + " …"
 
 
 def with_marks(text, marks):
@@ -243,10 +257,10 @@ def main():
         for target in gilyon.targets(ann):
             selector = target.get("selector", {})
             where, position, how = place(selector, aligned)
-            wording = " / ".join(b["value"] for b in ann.get("body", [])) or "(no wording published)"
+            wording = " / ".join(short(b["value"]) for b in ann.get("body", [])) or "(no wording published)"
             status = target.get("anchoring", {}).get("status", "")
             if where is None:
-                elsewhere.append(f"{selector.get('lexeme', selector.get('type'))}: {wording}")
+                elsewhere.append(f"{how}: {wording}")
                 continue
             c, v = edition_place(vmap, a.book, *where)
             if c != a.chapter or (v is not None and v not in verses):

@@ -276,7 +276,52 @@ the files a passage needs (§16.5). Open:
   manifest states each file's checksum, they could be cached for long
   periods; no rule says so.
 
-## 23. Not yet verified
+## 23. Findings from converting a second source
+
+The notes on Joshua of the unfoldingWord Translation Notes were converted
+with `tools/convert_tn.py` (collection `collections/eng_tn/`): 1,030 notes,
+of which 1,005 carry a Hebrew quotation. All 1,005 were resolved to word
+identifiers: 998 by comparing letters and vowel points, 7 through a
+written/read variant. Nothing below is decided.
+
+- **Written and read forms (ketiv, qere).** The source quotes the written
+  form, without vowels; the MACULA text has the form that is read. The seven
+  cases were matched by their place among the other quoted words and marked
+  `tier` `medium`, `detail` `KETIV`. The specification says nothing about
+  which form a word identifier stands for (see also §4).
+- **Word parts without an identifier.** Where a preposition hides the
+  article, the word table used has a part with no text and a key that is not
+  a word identifier of Appendix A. Such a part cannot be anchored. A `Range`
+  passes over it without naming it.
+- **The anchors are derived, not authored.** The authors of the notes chose
+  the Hebrew words themselves, on another edition of the Hebrew text. The
+  identifiers were found by software, so the status is `derived`. Whether an
+  exact match of a quotation deserves a status of its own between `authored`
+  and `derived` is open.
+- **`check` on a `Range`** is given for the first and last word only. The
+  specification does not say whether it may cover the words in between.
+- **The wording quotes a translation.** The notes quote the literal
+  translation they were written for, in bold. That is wording inside a body,
+  not a position in a translation, so §1.4 is kept; but the notes read best
+  beside that translation.
+- **Links that are not Scripture references.** The notes link to articles of
+  a translation manual and a dictionary with addresses of the form
+  `rc://…`. They are left in the wording as they are. The manual article of
+  each note is also given as a `category` (`uw:figs-metonymy`). No `links`
+  relation was written for them, because the address is not one a browser
+  can open.
+- **Licence of a conversion.** The source is under CC BY-SA 4.0 with a
+  trademark condition for changed copies. The conversion is published as a
+  changed copy: under the same licence, with the attribution the source asks
+  for, with its changes listed, and without the source's trademark in its
+  title. Whether a change of format alone makes a changed copy was not
+  settled, and the rights holder has not been asked.
+- **Shown in a translation.** With `examples/code/show_in_edition`, Joshua 1,
+  6 and 10 placed 176 of 177 notes at words of the Berean Standard Bible.
+  This was looked at, not measured against a reference. A note on a
+  conjunction or an article lands on the nearest content word (§14).
+
+## 24. Not yet verified
 
 - The status of the USFM Scripture Referencing Standard: its file says 1.0,
   its roadmap says "In Discussion".

@@ -126,12 +126,21 @@ function baseChapters(vmap, book, chapter) {
 /** -> [base-text [chapter, verse] or null, token position to put the mark after or null, how] */
 function place(selector, aligned) {
   const kind = selector.type;
-  if (kind === 'Passage') return [gilyon.span(selector.ref)[1], null, 'verse'];
+  if (kind === 'Passage') {
+    const first = gilyon.span(selector.ref)[1];
+    return first[1] === 0 ? [null, null, selector.ref] : [first, null, 'verse'];   // 0: a whole chapter or book
+  }
+  if (kind === 'Composite') {                               // several pieces: after the last one that has a place
+    const placed = selector.items.map((item) => place(item, aligned));
+    const positions = placed.map((p) => p[1]).filter((p) => p !== null);
+    if (positions.length) return [placed[0][0], Math.max(...positions), 'after the words that render it'];
+    return [placed[0][0], null, 'verse (words not aligned)'];
+  }
   let ids;
   if (kind === 'Point') ids = ['after', 'before'].filter((k) => k in selector).map((k) => selector[k]);
   else if (kind === 'Words') ids = selector.words;
   else if (kind === 'Range') ids = [selector.first, selector.last];
-  else return [null, null, 'no place'];
+  else return [null, null, selector.lexeme ?? kind];
   const where = gilyon.wordPlace(ids[0]);
   const { verseKeys = [], words = new Map() } = aligned.get(where.join(':')) || {};
   const content = verseKeys.flatMap((group) => group.split('+'));   // the verse's content words, in order
@@ -166,6 +175,14 @@ function place(selector, aligned) {
   }
   if (found.length) return [where, Math.max(...found), 'after the words that render it'];
   return [where, null, 'verse (words not aligned)'];
+}
+
+/** The first line of a note, for a one-line listing. */
+function short(value, limit = 200) {
+  const line = (value.split('\n').map((ln) => ln.trim()).find((ln) => ln) || '').replace(/^[# ]+|[# ]+$/g, '').trim();
+  if (line.length <= limit) return line;
+  const cut = line.slice(0, limit);
+  return cut.slice(0, cut.lastIndexOf(' ')) + ' …';
 }
 
 /** The verse text with a mark after each token position (-1: before the first word; null: at the end). */
@@ -221,9 +238,9 @@ for (const ann of annotations) {
   for (const target of gilyon.targets(ann)) {
     const selector = target.selector || {};
     const [where, position, how] = place(selector, aligned);
-    const wording = (ann.body || []).map((b) => b.value).join(' / ') || '(no wording published)';
+    const wording = (ann.body || []).map((b) => short(b.value)).join(' / ') || '(no wording published)';
     const status = target.anchoring?.status ?? '';
-    if (where === null) { elsewhere.push(`${selector.lexeme ?? selector.type}: ${wording}`); continue; }
+    if (where === null) { elsewhere.push(`${how}: ${wording}`); continue; }
     const [c, v] = editionPlace(vmap, book, ...where);
     if (c !== chapter || (v !== null && !verses.has(v))) continue;   // not in the chapter shown (spec §16.5 rule 10)
     const label = ann.source?.noteId || ann.motivation;
