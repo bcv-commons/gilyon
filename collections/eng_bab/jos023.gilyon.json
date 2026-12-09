@@ -1,0 +1,669 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/eng_bab/jos023.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Berean Annotated Bible: annotations on JOS 23",
+  "description": "The annotations on JOS of the Berean Annotated Bible, converted to Gilyon. The source is the text of the Berean Standard Bible with annotations written into it. `source.mark` names the kind of each: `()` an emphasis or the meaning of a name, `{}` the Hebrew word, `[]` another manuscript reading, `\\/` a literal rendering, `<>` a measurement or a cross reference. Changes from the original: the annotations are taken out of the Bible text; each is anchored to the Hebrew words rendered by the word it follows, found by software and not reviewed (method aligned-word/1: through the publisher's own translation tables as converted in bcv-commons/full-alignments-manual, revision 19d62f115fe9, and, where they link nothing, through the machine alignment of bcv-commons/part-alignments); a `<>` that holds Scripture references is given as structured links, without wording; the mark for a plural \"you\" is left out. An annotation may be about more words than the one it follows; the anchor covers that one. The wording is otherwise unchanged. The source calls itself an early draft; this is the file of 2026-12-09 (sha256 ad930053ad0091e8). Source: https://annotatedbible.com/bab.txt",
+  "license": "CC-BY-4.0",
+  "attribution": "Berean Annotated Bible (draft), annotatedbible.com, dedicated to the public domain. Anchors found with the Berean Standard Bible translation tables as converted in bcv-commons/full-alignments-manual, and with bcv-commons/part-alignments (CC BY 4.0); both build on MACULA Hebrew (Clear Bible, CC BY 4.0). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Berean Annotated Bible",
+   "url": "https://annotatedbible.com/bab.txt",
+   "date": "2026-12-09"
+  },
+  "generator": {
+   "name": "tools/convert_bab.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-09T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  },
+  "ref": {
+   "role": "reference",
+   "versification": "eng"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.1.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:1",
+     "words": [
+      "o060230010071"
+     ],
+     "check": {
+      "o060230010071": "יְהוָ֧ה"
+     },
+     "lexemes": {
+      "o060230010071": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:1"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.1.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:1",
+     "words": [
+      "o060230010082"
+     ],
+     "check": {
+      "o060230010082": "יִשְׂרָאֵ֛ל"
+     },
+     "lexemes": {
+      "o060230010082": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:1"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.1.3",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:1",
+     "words": [
+      "o060230010122"
+     ],
+     "check": {
+      "o060230010122": "יהוֹשֻׁ֣עַ"
+     },
+     "lexemes": {
+      "o060230010122": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:1"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.2.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/alternative"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:2",
+     "words": [
+      "o060230020021"
+     ],
+     "check": {
+      "o060230020021": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060230020021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "low",
+     "detail": "MACHINE_ALIGNMENT"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:2"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.2.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:2",
+     "words": [
+      "o060230020041"
+     ],
+     "check": {
+      "o060230020041": "יִשְׂרָאֵ֔ל"
+     },
+     "lexemes": {
+      "o060230020041": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:2"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.3.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:3",
+     "words": [
+      "o060230030081"
+     ],
+     "check": {
+      "o060230030081": "אֱלֹהֵי"
+     },
+     "lexemes": {
+      "o060230030081": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:3"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.4.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:4",
+     "words": [
+      "o060230040112"
+     ],
+     "check": {
+      "o060230040112": "יַּרְדֵּ֗ן"
+     },
+     "lexemes": {
+      "o060230040112": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:4"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.4.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:4",
+     "words": [
+      "o060230040163"
+     ],
+     "check": {
+      "o060230040163": "יָּ֥ם"
+     },
+     "lexemes": {
+      "o060230040163": "hbo:3220"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:4"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.5.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:5",
+     "words": [
+      "o060230050021"
+     ],
+     "check": {
+      "o060230050021": "אֱלֹֽהֵי"
+     },
+     "lexemes": {
+      "o060230050021": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:5"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.6.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:6",
+     "words": [
+      "o060230060101"
+     ],
+     "check": {
+      "o060230060101": "מֹשֶׁ֑ה"
+     },
+     "lexemes": {
+      "o060230060101": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:6"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.8.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:8",
+     "words": [
+      "o060230080041"
+     ],
+     "check": {
+      "o060230080041": "אֱלֹהֵי"
+     },
+     "lexemes": {
+      "o060230080041": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:8"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.9.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:9",
+     "words": [
+      "o060230090021"
+     ],
+     "check": {
+      "o060230090021": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060230090021": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:9"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.10.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:10",
+     "words": [
+      "o060230100081"
+     ],
+     "check": {
+      "o060230100081": "אֱלֹהֵי"
+     },
+     "lexemes": {
+      "o060230100081": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:10"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.11.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:11",
+     "words": [
+      "o060230110071"
+     ],
+     "check": {
+      "o060230110071": "אֱלֹהֵי"
+     },
+     "lexemes": {
+      "o060230110071": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:11"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.13.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:13",
+     "words": [
+      "o060230130071"
+     ],
+     "check": {
+      "o060230130071": "אֱלֹהֵי"
+     },
+     "lexemes": {
+      "o060230130071": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:13"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.14.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:14",
+     "words": [
+      "o060230140241"
+     ],
+     "check": {
+      "o060230140241": "אֱלֹהֵי"
+     },
+     "lexemes": {
+      "o060230140241": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:14"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.15.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:15",
+     "words": [
+      "o060230150111"
+     ],
+     "check": {
+      "o060230150111": "אֱלֹהֵי"
+     },
+     "lexemes": {
+      "o060230150111": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:15"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.23.16.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 23:16",
+     "words": [
+      "o060230160051"
+     ],
+     "check": {
+      "o060230160051": "אֱלֹהֵי"
+     },
+     "lexemes": {
+      "o060230160051": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 23:16"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  }
+ ]
+}

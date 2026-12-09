@@ -1,0 +1,1403 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/eng_bab/jos005.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Berean Annotated Bible: annotations on JOS 5",
+  "description": "The annotations on JOS of the Berean Annotated Bible, converted to Gilyon. The source is the text of the Berean Standard Bible with annotations written into it. `source.mark` names the kind of each: `()` an emphasis or the meaning of a name, `{}` the Hebrew word, `[]` another manuscript reading, `\\/` a literal rendering, `<>` a measurement or a cross reference. Changes from the original: the annotations are taken out of the Bible text; each is anchored to the Hebrew words rendered by the word it follows, found by software and not reviewed (method aligned-word/1: through the publisher's own translation tables as converted in bcv-commons/full-alignments-manual, revision 19d62f115fe9, and, where they link nothing, through the machine alignment of bcv-commons/part-alignments); a `<>` that holds Scripture references is given as structured links, without wording; the mark for a plural \"you\" is left out. An annotation may be about more words than the one it follows; the anchor covers that one. The wording is otherwise unchanged. The source calls itself an early draft; this is the file of 2026-12-09 (sha256 ad930053ad0091e8). Source: https://annotatedbible.com/bab.txt",
+  "license": "CC-BY-4.0",
+  "attribution": "Berean Annotated Bible (draft), annotatedbible.com, dedicated to the public domain. Anchors found with the Berean Standard Bible translation tables as converted in bcv-commons/full-alignments-manual, and with bcv-commons/part-alignments (CC BY 4.0); both build on MACULA Hebrew (Clear Bible, CC BY 4.0). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Berean Annotated Bible",
+   "url": "https://annotatedbible.com/bab.txt",
+   "date": "2026-12-09"
+  },
+  "generator": {
+   "name": "tools/convert_bab.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-09T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  },
+  "ref": {
+   "role": "reference",
+   "versification": "eng"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.1.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:1",
+     "words": [
+      "o060050010052"
+     ],
+     "check": {
+      "o060050010052": "אֱמֹרִ֡י"
+     },
+     "lexemes": {
+      "o060050010052": "hbo:0567"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:1"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.1.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:1",
+     "words": [
+      "o060050010082"
+     ],
+     "check": {
+      "o060050010082": "יַּרְדֵּ֜ן"
+     },
+     "lexemes": {
+      "o060050010082": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:1"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.1.3",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:1",
+     "words": [
+      "o060050010122"
+     ],
+     "check": {
+      "o060050010122": "כְּנַעֲנִי֙"
+     },
+     "lexemes": {
+      "o060050010122": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:1"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.1.4",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/alternative"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:1",
+     "words": [
+      "o060050010152"
+     ],
+     "check": {
+      "o060050010152": "יָּ֔ם"
+     },
+     "lexemes": {
+      "o060050010152": "hbo:3220"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:1"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.1.5",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:1",
+     "words": [
+      "o060050010191"
+     ],
+     "check": {
+      "o060050010191": "יְהוָ֜ה"
+     },
+     "lexemes": {
+      "o060050010191": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:1"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.1.6",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:1",
+     "words": [
+      "o060050010241"
+     ],
+     "check": {
+      "o060050010241": "בְנֵֽי"
+     },
+     "lexemes": {
+      "o060050010241": "hbo:1121"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:1"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.1.7",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/alternative"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:1",
+     "words": [
+      "o060050010281"
+     ],
+     "check": {
+      "o060050010281": "עָבְרָ֑"
+     },
+     "lexemes": {
+      "o060050010281": "hbo:5674"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:1"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.1.8",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:1",
+     "words": [
+      "o060050010351"
+     ],
+     "check": {
+      "o060050010351": "ר֔וּחַ"
+     },
+     "lexemes": {
+      "o060050010351": "hbo:7307"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:1"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.2.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:2",
+     "words": [
+      "o060050020041"
+     ],
+     "check": {
+      "o060050020041": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060050020041": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:2"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.2.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:2",
+     "words": [
+      "o060050020061"
+     ],
+     "check": {
+      "o060050020061": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060050020061": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:2"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.2.3",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:2",
+     "words": [
+      "o060050020151"
+     ],
+     "check": {
+      "o060050020151": "יִשְׂרָאֵ֖ל"
+     },
+     "lexemes": {
+      "o060050020151": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:2"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.2.4",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:2",
+     "words": [
+      "o060050020112"
+     ],
+     "check": {
+      "o060050020112": "שׁ֛וּב"
+     },
+     "lexemes": {
+      "o060050020112": "hbo:7725"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:2"
+    }
+   },
+   "source": {
+    "mark": "\\/"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.3.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:3",
+     "words": [
+      "o060050030031"
+     ],
+     "check": {
+      "o060050030031": "יְהוֹשֻׁ֖עַ"
+     },
+     "lexemes": {
+      "o060050030031": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:3"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.3.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:3",
+     "words": [
+      "o060050030091"
+     ],
+     "check": {
+      "o060050030091": "יִשְׂרָאֵ֔ל"
+     },
+     "lexemes": {
+      "o060050030091": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:3"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.3.3",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/alternative"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:3",
+     "words": [
+      "o060050030111"
+     ],
+     "check": {
+      "o060050030111": "גִּבְעַ֖ת"
+     },
+     "lexemes": {
+      "o060050030111": "hbo:1389"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:3"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.4.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:4",
+     "words": [
+      "o060050040051"
+     ],
+     "check": {
+      "o060050040051": "יְהוֹשֻׁ֑עַ"
+     },
+     "lexemes": {
+      "o060050040051": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:4"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.4.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:4",
+     "words": [
+      "o060050040092"
+     ],
+     "check": {
+      "o060050040092": "מִּצְרַ֨יִם"
+     },
+     "lexemes": {
+      "o060050040092": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:4"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.5.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:5",
+     "words": [
+      "o060050050132"
+     ],
+     "check": {
+      "o060050050132": "מִּצְרַ֖יִם"
+     },
+     "lexemes": {
+      "o060050050132": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:5"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.6.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:6",
+     "words": [
+      "o060050060051"
+     ],
+     "check": {
+      "o060050060051": "בְנֵֽי"
+     },
+     "lexemes": {
+      "o060050060051": "hbo:1121"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:6"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.6.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/alternative"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:6",
+     "words": [
+      "o060050060112"
+     ],
+     "check": {
+      "o060050060112": "גּ֜וֹי"
+     },
+     "lexemes": {
+      "o060050060112": "hbo:1471"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:6"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.6.3",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:6",
+     "words": [
+      "o060050060152"
+     ],
+     "check": {
+      "o060050060152": "מִּצְרַ֔יִם"
+     },
+     "lexemes": {
+      "o060050060152": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:6"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.6.4",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:6",
+     "words": [
+      "o060050060201"
+     ],
+     "check": {
+      "o060050060201": "יְהוָ֑ה"
+     },
+     "lexemes": {
+      "o060050060201": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:6"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.7.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:7",
+     "words": [
+      "o060050070071"
+     ],
+     "check": {
+      "o060050070071": "יְהוֹשֻׁ֑עַ"
+     },
+     "lexemes": {
+      "o060050070071": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:7"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.9.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:9",
+     "words": [
+      "o060050090021"
+     ],
+     "check": {
+      "o060050090021": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060050090021": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:9"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.9.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:9",
+     "words": [
+      "o060050090041"
+     ],
+     "check": {
+      "o060050090041": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060050090041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:9"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.9.3",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:9",
+     "words": [
+      "o060050090091"
+     ],
+     "check": {
+      "o060050090091": "מִצְרַ֖יִם"
+     },
+     "lexemes": {
+      "o060050090091": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:9"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.9.4",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:9",
+     "words": [
+      "o060050090151"
+     ],
+     "check": {
+      "o060050090151": "גִּלְגָּ֔ל"
+     },
+     "lexemes": {
+      "o060050090151": "hbo:1537"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:9"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.10.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:10",
+     "words": [
+      "o060050100021"
+     ],
+     "check": {
+      "o060050100021": "בְנֵֽי"
+     },
+     "lexemes": {
+      "o060050100021": "hbo:1121"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:10"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.10.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:10",
+     "words": [
+      "o060050100042"
+     ],
+     "check": {
+      "o060050100042": "גִּלְגָּ֑ל"
+     },
+     "lexemes": {
+      "o060050100042": "hbo:1537"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:10"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.10.3",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:10",
+     "words": [
+      "o060050100141"
+     ],
+     "check": {
+      "o060050100141": "יְרִיחֽוֹ"
+     },
+     "lexemes": {
+      "o060050100141": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:10"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.12.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:12",
+     "words": [
+      "o060050120102"
+     ],
+     "check": {
+      "o060050120102": "בְנֵ֥י"
+     },
+     "lexemes": {
+      "o060050120102": "hbo:1121"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:12"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.12.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:12",
+     "words": [
+      "o060050120161"
+     ],
+     "check": {
+      "o060050120161": "כְּנַ֔עַן"
+     },
+     "lexemes": {
+      "o060050120161": "hbo:3667"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:12"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.13.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:13",
+     "words": [
+      "o060050130031"
+     ],
+     "check": {
+      "o060050130031": "יְהוֹשֻׁעַ֮"
+     },
+     "lexemes": {
+      "o060050130031": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:13"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.13.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:13",
+     "words": [
+      "o060050130042"
+     ],
+     "check": {
+      "o060050130042": "ירִיחוֹ֒"
+     },
+     "lexemes": {
+      "o060050130042": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:13"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.14.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:14",
+     "words": [
+      "o060050140071"
+     ],
+     "check": {
+      "o060050140071": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060050140071": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:14"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.14.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:14",
+     "words": [
+      "o060050140111"
+     ],
+     "check": {
+      "o060050140111": "יְהוֹשֻׁ֨עַ"
+     },
+     "lexemes": {
+      "o060050140111": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:14"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.14.3",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/alternative"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:14",
+     "words": [
+      "o060050140152"
+     ],
+     "check": {
+      "o060050140152": "יִּשְׁתָּ֔חוּ"
+     },
+     "lexemes": {
+      "o060050140152": "hbo:7812a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:14"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.15.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:15",
+     "words": [
+      "o060050150041"
+     ],
+     "check": {
+      "o060050150041": "יְהוָ֜ה"
+     },
+     "lexemes": {
+      "o060050150041": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:15"
+    }
+   },
+   "source": {
+    "mark": "{}"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_bab/a/JOS.5.15.2",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/alternative"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 5:15",
+     "words": [
+      "o060050150012"
+     ],
+     "check": {
+      "o060050150012": "יֹּאמֶר֩"
+     },
+     "lexemes": {
+      "o060050150012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-word/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 5:15"
+    }
+   },
+   "source": {
+    "mark": "()"
+   }
+  }
+ ]
+}

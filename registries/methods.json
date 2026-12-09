@@ -31,6 +31,15 @@
       "implementation": "tools/convert_tsk.py",
       "tiers": { "high": [], "medium": ["STRONGS_PARTLY", "REPEATED"], "low": ["STRONGS_DIFFER"] },
       "notes": "Converts the Treasury of Scripture Knowledge, whose references hang on words of the King James Version. Alignment: bcv-commons/part-alignments, a machine alignment. The grade comes from a second witness, an edition of the same translation tagged with Strong's numbers: high = the words found have exactly the Strong's numbers of the quoted words and the quotation stands once in the verse; STRONGS_PARTLY = some numbers agree; STRONGS_DIFFER = none agree; medium without detail = no second witness for these words. Unresolved: NOT_IN_TEXT (the quoted words are not in the verse of the edition used), NOT_ALIGNED (the alignment links none of them). The quoted words are kept in source.quote."
+    },
+    {
+      "id": "aligned-word/1",
+      "title": "A mark written into a translation, anchored to the words rendered by the word it follows",
+      "definition": "Take the marks out of the annotated text and check that what is left is the text the alignment was made on. For each mark take the word before it, and the base-text words an alignment made by people links to that word: the content words, or any linked word where none is a content word. Where that alignment links nothing to the word, use a machine alignment in the same way.",
+      "yields": ["Words", "Range"],
+      "implementation": "tools/convert_bab.py",
+      "tiers": { "high": [], "low": ["MACHINE_ALIGNMENT"] },
+      "notes": "Converts the Berean Annotated Bible. Alignment made by people: the publisher's translation tables of the Berean Standard Bible, as converted in bcv-commons/full-alignments-manual. Machine alignment: bcv-commons/part-alignments. A mark may be about more words than the one it follows; the anchor covers that one. Unresolved: NOT_ALIGNED (neither alignment links the word), NO_WORD_BEFORE (the mark opens the verse), TEXT_DIFFERS (the annotated verse without its marks is not the aligned text). The kind of mark is kept in source.mark."
     }
   ]
 }

@@ -392,7 +392,47 @@ One rule of the specification was changed for them; the rest is not decided.
   successor, part-alignments, also links function words, which would remove
   the nearest-content-word step (§14).
 
-## 25. Not yet verified
+## 25. Findings from converting annotations written into a translation
+
+The annotations on Joshua of the Berean Annotated Bible were converted with
+`tools/convert_bab.py` (collection `collections/eng_bab/`). The source is the
+text of the Berean Standard Bible with 1,827 short annotations written into
+it. Nothing below is decided.
+
+- **An alignment made by people.** The publisher of the translation also
+  publishes interlinear tables that link its words to the Hebrew. Through
+  them 1,803 annotations were anchored. All 658 verses of the annotated
+  text, without their marks, were the text the tables were made on. The
+  anchors are still `derived`: people made the links, software followed
+  them. Where a machine alignment also links the word, the two share a
+  Hebrew word in 1,623 of 1,739 cases.
+- **Words the translators supplied.** For 24 annotations the tables link
+  nothing to the word, often because the translation supplies it (the name
+  of a tribe where the Hebrew has a pronoun). A machine alignment gave an
+  anchor for 15 of them, graded `low`; of those looked at, more were wrong
+  than right. Nine stay at the verse.
+- **The extent of an annotation is not stated.** The source puts a mark
+  after a word. It may be about that word (the meaning of a name) or about a
+  phrase (another rendering of a clause). The anchor covers the word before
+  the mark. A `Point` after that word would claim less; `Words` was chosen
+  because most marks are about one word.
+- **A mark put after the wrong word.** In "Joshua also (YHWH saves)" the
+  meaning of the name follows "also". The anchor follows the source.
+- **Kinds of note without a category.** The meaning of a name and the
+  Hebrew word behind a rendering are both given as `gilyon:note/literal`,
+  an emphasis as `gilyon:note/alternative`, a measurement as
+  `gilyon:note/background`. `source.mark` keeps the source's own five
+  kinds. Which of them was meant for a round bracket was decided by whether
+  the word before it is capitalised.
+- **Identifiers follow the order in the source.** An annotation is named by
+  its verse and its number in the verse. The source calls itself an early
+  draft; when it adds an annotation, the later ones of that verse change
+  their identifier (see §19).
+- **A mark derivable from the base text was left out.** The source marks
+  every plural "you". The Hebrew word says as much, so these 250 marks were
+  not converted.
+
+## 26. Not yet verified
 
 - The status of the USFM Scripture Referencing Standard: its file says 1.0,
   its roadmap says "In Discussion".

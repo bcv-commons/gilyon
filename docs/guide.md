@@ -379,5 +379,6 @@ alignment itself is right.
 | unfoldingWord Translation Notes | Quote plus occurrence resolves to `Words` or `Range` (method `quote-occurrence/1`); `SupportReference` becomes a `category`. |
 | Treasury of Scripture Knowledge | Each group of references is a `linking` annotation with `crossReference` links. The words of the King James Version it hangs on are followed through a word alignment to `Words` or `Range` (method `aligned-quote/1`). |
 | ACAI entity mentions | `identifying` annotations with `denotes` links, on the word identifiers the source already has; a speech is a `classifying` annotation with a `speaker` link. |
+| Berean Annotated Bible | Each annotation written into the text of the translation becomes an annotation on the words rendered by the word it follows, through the publisher's interlinear tables (method `aligned-word/1`). |
 
-The first two rows are outlines. For the last three a converter is in `tools/` (`convert_tn.py`, `convert_tsk.py`, `convert_acai.py`), and its output on Joshua is in `collections/`.
+The first two rows are outlines. For the last four a converter is in `tools/` (`convert_tn.py`, `convert_tsk.py`, `convert_acai.py`, `convert_bab.py`), and its output on Joshua is in `collections/`.
