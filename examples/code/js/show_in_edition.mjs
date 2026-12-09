@@ -254,7 +254,7 @@ for (const ann of annotations) {
   for (const target of gilyon.targets(ann)) {
     const selector = target.selector || {};
     const [where, position, how] = place(selector, aligned);
-    const wording = [...(ann.body || []).map((b) => short(b.value)), ...linked(ann)].join(' / ')
+    const wording = [...(ann.body || []).map((b) => short(gilyon.wording(b))), ...linked(ann)].join(' / ')
       || '(no wording published)';
     const status = target.anchoring?.status ?? '';
     if (where === null) { elsewhere.push(`${how}: ${wording}`); continue; }

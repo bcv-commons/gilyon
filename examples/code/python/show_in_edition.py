@@ -273,7 +273,7 @@ def main():
         for target in gilyon.targets(ann):
             selector = target.get("selector", {})
             where, position, how = place(selector, aligned)
-            wording = " / ".join([short(b["value"]) for b in ann.get("body", [])] + linked(ann)) \
+            wording = " / ".join([short(gilyon.wording(b)) for b in ann.get("body", [])] + linked(ann)) \
                 or "(no wording published)"
             status = target.get("anchoring", {}).get("status", "")
             if where is None:

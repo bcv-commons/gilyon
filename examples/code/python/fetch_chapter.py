@@ -51,7 +51,7 @@ def main():
                 status += f", {anchoring['tier']} confidence"
             print(f"{where:<10} {describe(sel)}   [{status}]")
         for b in a.get("body", []):
-            print(f"           {b['value']}")
+            print(f"           {gilyon.wording(b)}")
     print(f"\n{len(annotations)} annotations")
 
 

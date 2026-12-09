@@ -76,7 +76,9 @@ python3 show_in_edition.py JOS 2 --collection https://gilyon.org/collections/aca
 ```
 
 The default collection, the Swedish notes on Joshua, has its wording in
-Swedish only; add `--language sv` to see it.
+Swedish, with machine translations into Danish and English; add
+`--language sv`, `da` or `en` to see it. A machine translation is marked as
+such.
 
 ### What the script takes care of
 

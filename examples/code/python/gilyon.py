@@ -122,15 +122,24 @@ def chapter(manifest_url, book, chapters, language=None):
         for tag in (source, language):                     # the requested language wins
             b = entry.get("bodies", {}).get(tag) if tag else None
             if b:
-                for e in get_json(join(base, b["path"]), b["sha256"])["entries"]:
+                bdoc = get_json(join(base, b["path"]), b["sha256"])
+                for e in bdoc["entries"]:
                     if "unit" not in e:
-                        wording[e["annotation"]] = (tag, e["body"])
+                        wording[e["annotation"]] = (tag, bdoc.get("translation"), e["body"])
         for a in doc["annotations"]:
             if "body" not in a and a["id"] in wording:
-                tag, body = wording[a["id"]]
-                a = dict(a, body=[dict(x, language=x.get("language", tag)) for x in body])
+                tag, translated, body = wording[a["id"]]   # a translation stated once for the document (spec 9.1)
+                a = dict(a, body=[dict(x, language=x.get("language", tag),
+                                       **({"translation": {**translated, **x.get("translation", {})}}
+                                          if translated else {})) for x in body])
             out.append(a)
     return manifest, out
+
+
+def wording(body):
+    """The text of a body, marked when it is a machine translation (spec 9.1 rule 3)."""
+    machine = body.get("translation", {}).get("status") == "machine"
+    return ("(machine translation) " if machine else "") + body["value"]
 
 
 def title(obj, language="en"):

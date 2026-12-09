@@ -13,7 +13,7 @@ licence on the [collections page](../site/collections/index.md):
 
 | Collection | Manifest | Wording | Anchors |
 |---|---|---|---|
-| Swedish study notes | `https://gilyon.org/collections/swe_svk/manifest.json` | Swedish | 293, derived by software |
+| Swedish study notes | `https://gilyon.org/collections/swe_svk/manifest.json` | Swedish; Danish and English machine-translated | 293, derived by software |
 | Translation Notes | `https://gilyon.org/collections/eng_tn/manifest.json` | English | 1,030, derived by software |
 | Treasury of Scripture Knowledge | `https://gilyon.org/collections/eng_tsk/manifest.json` | English, and cross references | 1,468, derived by software |
 | ACAI entities | `https://gilyon.org/collections/acai/manifest.json` | none: each names an entity | 3,292, by the source itself |
@@ -83,8 +83,11 @@ files and the catalogue.
   commercial use and no changed versions. Translation Notes and ACAI are CC
   BY-SA 4.0; the other two are CC BY 4.0.
 - **The Swedish wording is a trial.** It is published for Joshua by
-  permission of the rights holder and may be withdrawn. The anchors would
-  stay.
+  permission of the rights holder and may be withdrawn, with its Danish and
+  English translations. The anchors would stay.
+- **Machine translations are marked.** A body document made by software has
+  `translation.status` `machine`. Show that to the user (specification §9.1);
+  the example scripts print "(machine translation)" before such a note.
 - **It is a draft.** Gilyon is Working Draft 0.1 and has not been reviewed
   outside the bcv-commons team. Member names and file layout may change
   before 1.0, and the collections may move to another address. Read

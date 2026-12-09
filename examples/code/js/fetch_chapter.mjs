@@ -9,7 +9,7 @@
 //     node fetch_chapter.mjs <BOOK> <chapter> [manifest address] [language]
 //     node fetch_chapter.mjs JOS 1
 //     node fetch_chapter.mjs GEN 1 https://gilyon.org/0.1/examples/collection-parts/manifest.json en
-import { chapter, targets, title } from './gilyon.mjs';
+import { chapter, targets, title, wording } from './gilyon.mjs';
 
 const DEFAULT = 'https://gilyon.org/collections/swe_svk/manifest.json';
 
@@ -39,6 +39,6 @@ for (const a of annotations) {
     if ('tier' in anchoring) status += `, ${anchoring.tier} confidence`;
     console.log(`${(sel.ref ?? '').padEnd(10)} ${describe(sel)}   [${status}]`);
   }
-  for (const b of a.body || []) console.log(`           ${b.value}`);
+  for (const b of a.body || []) console.log(`           ${wording(b)}`);
 }
 console.log(`\n${annotations.length} annotations`);

@@ -108,19 +108,26 @@ export async function chapter(manifestUrl, book, chapters, language = null) {
     for (const tag of [source, language]) {                 // the requested language wins
       const b = tag ? (entry.bodies || {})[tag] : null;
       if (!b) continue;
-      for (const e of (await getJson(join(base, b.path), b.sha256)).entries) {
-        if (!('unit' in e)) wording.set(e.annotation, [tag, e.body]);
+      const bdoc = await getJson(join(base, b.path), b.sha256);
+      for (const e of bdoc.entries) {
+        if (!('unit' in e)) wording.set(e.annotation, [tag, bdoc.translation, e.body]);
       }
     }
     for (let a of doc.annotations) {
       if (!('body' in a) && wording.has(a.id)) {
-        const [tag, body] = wording.get(a.id);
-        a = { ...a, body: body.map((x) => ({ ...x, language: x.language ?? tag })) };
+        const [tag, translated, body] = wording.get(a.id);  // a translation stated once for the document (spec 9.1)
+        a = { ...a, body: body.map((x) => ({ ...x, language: x.language ?? tag,
+          ...(translated ? { translation: { ...translated, ...(x.translation || {}) } } : {}) })) };
       }
       annotations.push(a);
     }
   }
   return { manifest, annotations };
+}
+
+/** The text of a body, marked when it is a machine translation (spec 9.1 rule 3). */
+export function wording(body) {
+  return (body.translation?.status === 'machine' ? '(machine translation) ' : '') + body.value;
 }
 
 export function title(obj, language = 'en') {
