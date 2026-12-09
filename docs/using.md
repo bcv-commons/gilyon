@@ -13,7 +13,7 @@ licence on the [collections page](../site/collections/index.md):
 
 | Collection | Manifest | Wording | Anchors |
 |---|---|---|---|
-| Swedish study notes | `https://gilyon.org/collections/swe_svk/manifest.json` | Swedish | 292, derived by software |
+| Swedish study notes | `https://gilyon.org/collections/swe_svk/manifest.json` | Swedish | 293, derived by software |
 | Translation Notes | `https://gilyon.org/collections/eng_tn/manifest.json` | English | 1,030, derived by software |
 | Treasury of Scripture Knowledge | `https://gilyon.org/collections/eng_tsk/manifest.json` | English, and cross references | 1,468, derived by software |
 | ACAI entities | `https://gilyon.org/collections/acai/manifest.json` | none: each names an entity | 3,292, by the source itself |
