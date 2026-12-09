@@ -257,6 +257,7 @@ lists what is undecided.
 
 | To | Read |
 |---|---|
+| Use the published collections in an application | `docs/using.md` |
 | Write or read Gilyon documents | `docs/guide.md` |
 | See the exact rules | `spec/gilyon-0.1.md` |
 | Use a collection with a particular Bible edition | `docs/bible-editions.md` |

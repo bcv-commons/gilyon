@@ -15,6 +15,16 @@ bcv-commons team. Anything may change before 1.0.
 *Gilyon* (גִּלָּיוֹן) is the Hebrew word for the margin of a page, and for a
 note written there.
 
+## Start here
+
+- **To use annotations in an application:** five collections on the book of
+  Joshua are published and listed under [collections](site/collections/index.md).
+  [Using the collections](docs/using.md) says how to read them, with runnable
+  examples in Python and JavaScript.
+- **To publish annotations in Gilyon:** the [guide](docs/guide.md).
+- **To review the format:** the [overview](docs/overview.md), then the
+  [specification](spec/gilyon-0.1.md).
+
 ## The idea
 
 A note written on one translation is tied to it: to a caller mark, a
@@ -61,7 +71,7 @@ by software, or confirmed by a reviewer.
 |---|---|
 | **Anchors** | Verses, sets of words, ranges, positions between words, lexemes, and combinations of these. |
 | **Reliability** | Every word-level anchor states whether it was authored, derived or reviewed, with the method and a confidence. |
-| **Content** | Bodies as plain text, Markdown or restricted HTML. |
+| **Content** | Bodies as plain text, Markdown or restricted HTML. A cross reference or the mention of a person or place needs no wording: its link is its content. |
 | **Languages** | The wording is kept apart from the anchors: one annotation file, and one text file per language in a folder named by its ISO 639-3 code. Nothing is copied. |
 | **Translations** | Each translated body says whether it is machine-made, reviewed or human, and which wording it was made from, so stale translations are detected. |
 | **Classification** | A motivation and categories from registered vocabularies. |
@@ -79,6 +89,7 @@ It does not define a Bible text format, an alignment format or an API.
 | Document | For |
 |---|---|
 | [`docs/overview.md`](docs/overview.md) | A ten-minute introduction. |
+| [`docs/using.md`](docs/using.md) | Using the published collections in an application: where to start. |
 | [`docs/guide.md`](docs/guide.md) | Producing and consuming documents, step by step. |
 | [`spec/gilyon-0.1.md`](spec/gilyon-0.1.md) | **The specification.** Normative. |
 | [`docs/bible-editions.md`](docs/bible-editions.md) | How a collection is used with the Bible editions catalogued in `bcv-commons/bibles`. |
@@ -102,7 +113,7 @@ It does not define a Bible text format, an alignment format or an API.
 | `context/` | JSON-LD context (draft). |
 | `tools/` | The validator, the catalogue tool (discovery, checks, slices, ownership), the site build, and four converters: from unfoldingWord Translation Notes (`convert_tn.py`), the Treasury of Scripture Knowledge (`convert_tsk.py`), the ACAI entity data (`convert_acai.py`) and the Berean Annotated Bible (`convert_bab.py`). |
 | `site/` | Site-only files: headers, redirects, vocabulary page, catalogue page. |
-| `docs/` | Introduction, guide, landscape, open issues. |
+| `docs/` | Introduction, using the collections, guide, Bible editions, catalogue process, roadmap, landscape, open issues. |
 
 ## Permanent addresses
 
@@ -112,6 +123,7 @@ It does not define a Bible text format, an alignment format or an API.
 | `https://gilyon.org/0.1/schema.json` | Document schema |
 | `https://gilyon.org/0.1/manifest.schema.json` | Manifest schema |
 | `https://gilyon.org/0.1/bodies.schema.json` | Body-document schema |
+| `https://gilyon.org/0.1/catalogue.schema.json` | Catalogue schema |
 | `https://gilyon.org/0.1/context.jsonld` | JSON-LD context (draft) |
 | `https://gilyon.org/registries/<name>.json` | Registries |
 | `https://gilyon.org/ns#` | Vocabulary namespace |
@@ -136,7 +148,9 @@ are not fetched.
 
 ## Planned
 
-- **The first registered publishers** (`docs/catalogue.md`).
+- **Publishers other than bcv-commons in the catalogue**; one is registered
+  so far (`docs/catalogue.md`).
+- **More books.** The hosted collections cover Joshua only.
 - **A JSON-LD context** beyond the first draft in `context/`, which maps a
   document to the W3C Web Annotation vocabulary.
 

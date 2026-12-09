@@ -67,7 +67,7 @@ FILES = {
 }
 
 NAV = [("Gilyon", "/"), ("Specification", f"/{VERSION}/"), ("Overview", "/docs/overview"),
-       ("Guide", "/docs/guide"), ("Collections", "/collections/"), ("Open issues", "/docs/open-issues")]
+       ("Guide", "/docs/guide"), ("Collections", "/collections/"), ("Using", "/docs/using"), ("Open issues", "/docs/open-issues")]
 
 CSS = """
 :root{--bg:#fbfaf7;--fg:#1d1c1a;--muted:#6a665e;--line:#dedad0;--accent:#7a3b12;--code:#f1eee6}

@@ -19,5 +19,7 @@ no note text. The machine-readable catalogue starts at
 publisher; its format is section 16.4 of the
 [specification](../../spec/gilyon-0.1.md).
 
+How to use a collection in an application: [using the collections](../../docs/using.md).
+
 How to get a collection or a translation listed, and what is verified:
 [listing and verification](../../docs/catalogue.md).

@@ -1,6 +1,6 @@
 # Roadmap: what is built, and what the design leaves room for
 
-The features planned around the format, with their state on 2026-11-27.
+The features planned around the format, with their state on 2026-12-09.
 "Accommodated" means the format or the catalogue already has the members a
 feature needs, so that adding it later changes no published file.
 
@@ -14,12 +14,14 @@ feature needs, so that adding it later changes no published file.
 | Translations published by another party | spec §16.3; `examples/translation-elsewhere/` |
 | Catalogue format: an index and slices by language, publisher and collection | spec §16.4; `examples/catalogue/published/` |
 | Catalogue kept as one file per publisher, with maintainers; entries read from the publishers' manifests | `catalogue/`, `tools/build_catalogue.py discover` and `build` |
-| Checks on collections hosted elsewhere: fetching, checksums, validity, cross-origin access, stale and status counts | `tools/build_catalogue.py discover` (tried against local test servers only) |
+| Checks on collections hosted elsewhere: fetching, checksums, validity, cross-origin access, stale and status counts | `tools/build_catalogue.py discover` (run against the five collections on `gilyon.org`; not yet against a collection on another host) |
 | Ownership check on catalogue pull requests, generated `CODEOWNERS` | `.github/workflows/catalogue-owner.yml` |
 | Validation in CI | `.github/workflows/validate.yml` |
 | Site with every file at its permanent address | `tools/build_site.py` |
 
-The workflows have not run on GitHub yet: the repository is not published.
+The validation workflow runs on every push. The discovery
+workflow has run once, started by hand. The ownership workflow has not run
+yet: no pull request to the catalogue has been made.
 
 ## Accommodated, not built
 
