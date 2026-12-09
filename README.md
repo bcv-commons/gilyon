@@ -97,10 +97,10 @@ It does not define a Bible text format, an alignment format or an API.
 | `registries/` | Base texts, versifications, categories, entity authorities, anchoring methods. |
 | `examples/` | Documents that validate, a collection in two languages (`collection/`), the same collection with its manifest in one part per book (`collection-parts/`), a translation of it published separately (`translation-elsewhere/`), a catalogue that lists both (`catalogue/`, published form in `catalogue/published/`), and in `invalid/` cases that must fail. They are the test suite. |
 | `examples/code/` | Runnable examples in Python and JavaScript: list the catalogue, fetch one chapter of a collection, and show its annotations in a Bible translation. |
-| `collections/` | Collections hosted on `gilyon.org`, each under its own licence. So far two, both on Joshua: the anchors of the notes of a Swedish study Bible, and the unfoldingWord Translation Notes with their wording. |
+| `collections/` | Collections hosted on `gilyon.org`, each under its own licence. So far four, all on Joshua: the anchors of the notes of a Swedish study Bible, the unfoldingWord Translation Notes with their wording, the cross references of the Treasury of Scripture Knowledge, and the people, places and other entities of the ACAI data. |
 | `catalogue/` | The catalogue's source: one file per registered publisher, and the state read from their manifests. |
 | `context/` | JSON-LD context (draft). |
-| `tools/` | The validator, the catalogue tool (discovery, checks, slices, ownership), the site build, and a converter from unfoldingWord Translation Notes (`convert_tn.py`). |
+| `tools/` | The validator, the catalogue tool (discovery, checks, slices, ownership), the site build, and three converters: from unfoldingWord Translation Notes (`convert_tn.py`), the Treasury of Scripture Knowledge (`convert_tsk.py`) and the ACAI entity data (`convert_acai.py`). |
 | `site/` | Site-only files: headers, redirects, vocabulary page, catalogue page. |
 | `docs/` | Introduction, guide, landscape, open issues. |
 

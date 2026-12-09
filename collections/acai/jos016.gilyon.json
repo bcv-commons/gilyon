@@ -1,0 +1,1900 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/acai/jos016.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "ACAI entities in JOS 16",
+  "description": "The people, places, groups, deities, animals, plants and objects of JOS as the ACAI Biblical Entity Data identifies them, converted to Gilyon. Each annotation is one instance in the source and points at the same Hebrew words, by the same MACULA identifiers; nothing was derived. `source.field` names the list of the ACAI record the instance comes from: `explicit_instances` (the entity is named), `pronominal_referents` (a pronoun refers to it), `subject_referents` (it is the subject of this verb) or `speeches` (it speaks these words). The entity is in `links`, by its ACAI identifier, with its English label. Changes from the original: only the primary record of each entity is used; the key terms are left out; descriptions, relations between entities, coordinates and labels in other languages are not included; a word identifier that the pinned Hebrew text does not have is left out, and its instance is then anchored to the verse. Source: https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "ACAI Biblical Entity Data, copyright 2025 Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "ACAI Biblical Entity Data",
+   "url": "https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+   "date": "2026-12-08"
+  },
+  "generator": {
+   "name": "tools/convert_acai.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-09T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joseph.10.e.o060160010041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:1",
+     "words": [
+      "o060160010041"
+     ],
+     "check": {
+      "o060160010041": "יוֹסֵף֙"
+     },
+     "lexemes": {
+      "o060160010041": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jordan.e.o060160010052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:1",
+     "words": [
+      "o060160010052"
+     ],
+     "check": {
+      "o060160010052": "יַּרְדֵּ֣ן"
+     },
+     "lexemes": {
+      "o060160010052": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jordan",
+     "label": {
+      "en": "Jordan River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060160010061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:1",
+     "words": [
+      "o060160010061"
+     ],
+     "check": {
+      "o060160010061": "יְרִיח֔וֹ"
+     },
+     "lexemes": {
+      "o060160010061": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060160010081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:1",
+     "words": [
+      "o060160010081"
+     ],
+     "check": {
+      "o060160010081": "יְרִיח֖וֹ"
+     },
+     "lexemes": {
+      "o060160010081": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060160010122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:1",
+     "words": [
+      "o060160010122"
+     ],
+     "check": {
+      "o060160010122": "ירִיח֛וֹ"
+     },
+     "lexemes": {
+      "o060160010122": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Bethel.e.o060160010141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:1",
+     "words": [
+      "o060160010141",
+      "o060160010151"
+     ],
+     "check": {
+      "o060160010141": "בֵּֽית",
+      "o060160010151": "אֵֽל"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bethel",
+     "label": {
+      "en": "Bethel (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Bethel.e.o060160020022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:2",
+     "words": [
+      "o060160020022",
+      "o060160020031",
+      "o060160020041"
+     ],
+     "check": {
+      "o060160020022": "בֵּֽית",
+      "o060160020031": "אֵ֖ל",
+      "o060160020041": "ל֑וּזָ"
+     },
+     "lexemes": {
+      "o060160020041": "hbo:3870"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bethel",
+     "label": {
+      "en": "Bethel (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Archites.e.o060160020082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:2",
+     "words": [
+      "o060160020082"
+     ],
+     "check": {
+      "o060160020082": "אַרְכִּ֖י"
+     },
+     "lexemes": {
+      "o060160020082": "hbo:0757"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Archites",
+     "label": {
+      "en": "Archites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ataroth.2.e.o060160020091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:2",
+     "words": [
+      "o060160020091"
+     ],
+     "check": {
+      "o060160020091": "עֲטָרֽוֹת"
+     },
+     "lexemes": {
+      "o060160020091": "hbo:5852"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ataroth.2",
+     "label": {
+      "en": "Ataroth (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Japhlet.e.o060160030052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:3",
+     "words": [
+      "o060160030052"
+     ],
+     "check": {
+      "o060160030052": "יַּפְלֵטִ֗י"
+     },
+     "lexemes": {
+      "o060160030052": "hbo:3311"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Japhlet",
+     "label": {
+      "en": "Japhletites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Japhlet.e.o060160030052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:3",
+     "words": [
+      "o060160030052"
+     ],
+     "check": {
+      "o060160030052": "יַּפְלֵטִ֗י"
+     },
+     "lexemes": {
+      "o060160030052": "hbo:3311"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Japhlet",
+     "label": {
+      "en": "Japhlet"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-horonLower.e.o060160030101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:3",
+     "words": [
+      "o060160030101"
+     ],
+     "check": {
+      "o060160030101": "תַּחְתּ֖וֹן"
+     },
+     "lexemes": {
+      "o060160030101": "hbo:8481"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-horonLower",
+     "label": {
+      "en": "Lower Beth-horon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gezer.e.o060160030121",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:3",
+     "words": [
+      "o060160030121"
+     ],
+     "check": {
+      "o060160030121": "גָּ֑זֶר"
+     },
+     "lexemes": {
+      "o060160030121": "hbo:1507"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gezer",
+     "label": {
+      "en": "Gezer"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joseph.10.e.o060160040031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:4",
+     "words": [
+      "o060160040031"
+     ],
+     "check": {
+      "o060160040031": "יוֹסֵ֖ף"
+     },
+     "lexemes": {
+      "o060160040031": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Manasseh.e.o060160040041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:4",
+     "words": [
+      "o060160040041"
+     ],
+     "check": {
+      "o060160040041": "מְנַשֶּׁ֥ה"
+     },
+     "lexemes": {
+      "o060160040041": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Manasseh",
+     "label": {
+      "en": "Tribe of Manasseh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Manasseh.e.o060160040041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:4",
+     "words": [
+      "o060160040041"
+     ],
+     "check": {
+      "o060160040041": "מְנַשֶּׁ֥ה"
+     },
+     "lexemes": {
+      "o060160040041": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Manasseh",
+     "label": {
+      "en": "Manasseh (Son of Joseph)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Ephraim.e.o060160040052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:4",
+     "words": [
+      "o060160040052"
+     ],
+     "check": {
+      "o060160040052": "אֶפְרָֽיִם"
+     },
+     "lexemes": {
+      "o060160040052": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Ephraim",
+     "label": {
+      "en": "Tribe of Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Ephraim.e.o060160040052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:4",
+     "words": [
+      "o060160040052"
+     ],
+     "check": {
+      "o060160040052": "אֶפְרָֽיִם"
+     },
+     "lexemes": {
+      "o060160040052": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Ephraim",
+     "label": {
+      "en": "Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Ephraim.e.o060160050041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:5",
+     "words": [
+      "o060160050041"
+     ],
+     "check": {
+      "o060160050041": "אֶפְרַ֖יִם"
+     },
+     "lexemes": {
+      "o060160050041": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Ephraim",
+     "label": {
+      "en": "Tribe of Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Ephraim.e.o060160050041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:5",
+     "words": [
+      "o060160050041"
+     ],
+     "check": {
+      "o060160050041": "אֶפְרַ֖יִם"
+     },
+     "lexemes": {
+      "o060160050041": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Ephraim",
+     "label": {
+      "en": "Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ataroth-addar.e.o060160050101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:5",
+     "words": [
+      "o060160050101",
+      "o060160050111"
+     ],
+     "check": {
+      "o060160050101": "עַטְר֣וֹת",
+      "o060160050111": "אַדָּ֔ר"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ataroth-addar",
+     "label": {
+      "en": "Ataroth-addar"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-horonUpper.e.o060160050151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:5",
+     "words": [
+      "o060160050151"
+     ],
+     "check": {
+      "o060160050151": "עֶלְיֽוֹן"
+     },
+     "lexemes": {
+      "o060160050151": "hbo:5945"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-horonUpper",
+     "label": {
+      "en": "Upper Beth-horon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Michmethath.e.o060160060042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:6",
+     "words": [
+      "o060160060042"
+     ],
+     "check": {
+      "o060160060042": "מִּכְמְתָת֙"
+     },
+     "lexemes": {
+      "o060160060042": "hbo:4366"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Michmethath",
+     "label": {
+      "en": "Michmethath"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Taanath-shiloh.e.o060160060091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:6",
+     "words": [
+      "o060160060091",
+      "o060160060101"
+     ],
+     "check": {
+      "o060160060091": "תַּאֲנַ֣ת",
+      "o060160060101": "שִׁלֹ֑ה"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Taanath-shiloh",
+     "label": {
+      "en": "Taanath-shiloh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Janoah.2.e.o060160060141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:6",
+     "words": [
+      "o060160060141"
+     ],
+     "check": {
+      "o060160060141": "יָנֽוֹחָ"
+     },
+     "lexemes": {
+      "o060160060141": "hbo:3239"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Janoah.2",
+     "label": {
+      "en": "Janoah (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Janoah.2.e.o060160070022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:7",
+     "words": [
+      "o060160070022"
+     ],
+     "check": {
+      "o060160070022": "יָּנ֖וֹחָ"
+     },
+     "lexemes": {
+      "o060160070022": "hbo:3239"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Janoah.2",
+     "label": {
+      "en": "Janoah (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ataroth.2.e.o060160070031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:7",
+     "words": [
+      "o060160070031"
+     ],
+     "check": {
+      "o060160070031": "עֲטָר֣וֹת"
+     },
+     "lexemes": {
+      "o060160070031": "hbo:5852"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ataroth.2",
+     "label": {
+      "en": "Ataroth (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Naaran.e.o060160070042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:7",
+     "words": [
+      "o060160070042"
+     ],
+     "check": {
+      "o060160070042": "נַעֲרָ֑תָ"
+     },
+     "lexemes": {
+      "o060160070042": "hbo:5292a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Naaran",
+     "label": {
+      "en": "Naaran"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060160070062",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:7",
+     "words": [
+      "o060160070062"
+     ],
+     "check": {
+      "o060160070062": "ירִיח֔וֹ"
+     },
+     "lexemes": {
+      "o060160070062": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jordan.e.o060160070082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:7",
+     "words": [
+      "o060160070082"
+     ],
+     "check": {
+      "o060160070082": "יַּרְדֵּֽן"
+     },
+     "lexemes": {
+      "o060160070082": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jordan",
+     "label": {
+      "en": "Jordan River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Tappuah.e.o060160080012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:8",
+     "words": [
+      "o060160080012"
+     ],
+     "check": {
+      "o060160080012": "תַּפּ֜וּחַ"
+     },
+     "lexemes": {
+      "o060160080012": "hbo:8599"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Tappuah",
+     "label": {
+      "en": "Tappuah (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kanah.2.e.o060160080061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:8",
+     "words": [
+      "o060160080061"
+     ],
+     "check": {
+      "o060160080061": "קָנָ֔ה"
+     },
+     "lexemes": {
+      "o060160080061": "hbo:7071"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kanah.2",
+     "label": {
+      "en": "Kanah (Brook)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Ephraim.e.o060160080141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:8",
+     "words": [
+      "o060160080141"
+     ],
+     "check": {
+      "o060160080141": "אֶפְרַ֖יִם"
+     },
+     "lexemes": {
+      "o060160080141": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Ephraim",
+     "label": {
+      "en": "Tribe of Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Ephraim.e.o060160080141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:8",
+     "words": [
+      "o060160080141"
+     ],
+     "check": {
+      "o060160080141": "אֶפְרַ֖יִם"
+     },
+     "lexemes": {
+      "o060160080141": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Ephraim",
+     "label": {
+      "en": "Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Ephraim.e.o060160090041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:9",
+     "words": [
+      "o060160090041"
+     ],
+     "check": {
+      "o060160090041": "אֶפְרַ֔יִם"
+     },
+     "lexemes": {
+      "o060160090041": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Ephraim",
+     "label": {
+      "en": "Tribe of Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Ephraim.e.o060160090041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:9",
+     "words": [
+      "o060160090041"
+     ],
+     "check": {
+      "o060160090041": "אֶפְרַ֔יִם"
+     },
+     "lexemes": {
+      "o060160090041": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Ephraim",
+     "label": {
+      "en": "Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Manasseh.e.o060160090081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:9",
+     "words": [
+      "o060160090081"
+     ],
+     "check": {
+      "o060160090081": "מְנַשֶּׁ֑ה"
+     },
+     "lexemes": {
+      "o060160090081": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Manasseh",
+     "label": {
+      "en": "Tribe of Manasseh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Manasseh.e.o060160090081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:9",
+     "words": [
+      "o060160090081"
+     ],
+     "check": {
+      "o060160090081": "מְנַשֶּׁ֑ה"
+     },
+     "lexemes": {
+      "o060160090081": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Manasseh",
+     "label": {
+      "en": "Manasseh (Son of Joseph)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Canaan.e.o060160100042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100042"
+     ],
+     "check": {
+      "o060160100042": "כְּנַעֲנִ֖י"
+     },
+     "lexemes": {
+      "o060160100042": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Canaan",
+     "label": {
+      "en": "Canaanites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Canaan.e.o060160100042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100042"
+     ],
+     "check": {
+      "o060160100042": "כְּנַעֲנִ֖י"
+     },
+     "lexemes": {
+      "o060160100042": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Canaan",
+     "label": {
+      "en": "Canaan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Canaan.s.o060160100052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100052"
+     ],
+     "check": {
+      "o060160100052": "יּוֹשֵׁ֣ב"
+     },
+     "lexemes": {
+      "o060160100052": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Canaan",
+     "label": {
+      "en": "Canaanites"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Canaan.s.o060160100052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100052"
+     ],
+     "check": {
+      "o060160100052": "יּוֹשֵׁ֣ב"
+     },
+     "lexemes": {
+      "o060160100052": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Canaan",
+     "label": {
+      "en": "Canaan"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gezer.e.o060160100062",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100062"
+     ],
+     "check": {
+      "o060160100062": "גָ֑זֶר"
+     },
+     "lexemes": {
+      "o060160100062": "hbo:1507"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gezer",
+     "label": {
+      "en": "Gezer"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Canaan.e.o060160100082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100082"
+     ],
+     "check": {
+      "o060160100082": "כְּנַעֲנִ֜י"
+     },
+     "lexemes": {
+      "o060160100082": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Canaan",
+     "label": {
+      "en": "Canaanites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Canaan.e.o060160100082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100082"
+     ],
+     "check": {
+      "o060160100082": "כְּנַעֲנִ֜י"
+     },
+     "lexemes": {
+      "o060160100082": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Canaan",
+     "label": {
+      "en": "Canaan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Ephraim.e.o060160100101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100101"
+     ],
+     "check": {
+      "o060160100101": "אֶפְרַ֨יִם֙"
+     },
+     "lexemes": {
+      "o060160100101": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Ephraim",
+     "label": {
+      "en": "Tribe of Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Ephraim.e.o060160100101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100101"
+     ],
+     "check": {
+      "o060160100101": "אֶפְרַ֨יִם֙"
+     },
+     "lexemes": {
+      "o060160100101": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Ephraim",
+     "label": {
+      "en": "Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Canaan.s.o060160100142",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100142"
+     ],
+     "check": {
+      "o060160100142": "יְהִ֖י"
+     },
+     "lexemes": {
+      "o060160100142": "hbo:1961"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Canaan",
+     "label": {
+      "en": "Canaanites"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Canaan.s.o060160100142",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 16:10",
+     "words": [
+      "o060160100142"
+     ],
+     "check": {
+      "o060160100142": "יְהִ֖י"
+     },
+     "lexemes": {
+      "o060160100142": "hbo:1961"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Canaan",
+     "label": {
+      "en": "Canaan"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  }
+ ]
+}

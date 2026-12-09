@@ -377,6 +377,7 @@ alignment itself is right.
 | Verse-anchored notes in any format | Level 0: one annotation per note, `Passage` selector. |
 | USFM `\f`, `\x`, `\ef` | The note text becomes a body; the caller position needs an alignment to become a `Point`, or stays a `Passage`. |
 | unfoldingWord Translation Notes | Quote plus occurrence resolves to `Words` or `Range` (method `quote-occurrence/1`); `SupportReference` becomes a `category`. |
-| ACAI entity mentions | `identifying` annotations with `denotes` links. |
+| Treasury of Scripture Knowledge | Each group of references is a `linking` annotation with `crossReference` links. The words of the King James Version it hangs on are followed through a word alignment to `Words` or `Range` (method `aligned-quote/1`). |
+| ACAI entity mentions | `identifying` annotations with `denotes` links, on the word identifiers the source already has; a speech is a `classifying` annotation with a `speaker` link. |
 
-These are outlines. No converter for them is published here yet.
+The first two rows are outlines. For the last three a converter is in `tools/` (`convert_tn.py`, `convert_tsk.py`, `convert_acai.py`), and its output on Joshua is in `collections/`.

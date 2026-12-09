@@ -1,0 +1,9061 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/acai/jos024.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "ACAI entities in JOS 24",
+  "description": "The people, places, groups, deities, animals, plants and objects of JOS as the ACAI Biblical Entity Data identifies them, converted to Gilyon. Each annotation is one instance in the source and points at the same Hebrew words, by the same MACULA identifiers; nothing was derived. `source.field` names the list of the ACAI record the instance comes from: `explicit_instances` (the entity is named), `pronominal_referents` (a pronoun refers to it), `subject_referents` (it is the subject of this verb) or `speeches` (it speaks these words). The entity is in `links`, by its ACAI identifier, with its English label. Changes from the original: only the primary record of each entity is used; the key terms are left out; descriptions, relations between entities, coordinates and labels in other languages are not included; a word identifier that the pinned Hebrew text does not have is left out, and its instance is then anchored to the verse. Source: https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "ACAI Biblical Entity Data, copyright 2025 Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "ACAI Biblical Entity Data",
+   "url": "https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+   "date": "2026-12-08"
+  },
+  "generator": {
+   "name": "tools/convert_acai.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-09T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240010021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:1",
+     "words": [
+      "o060240010021"
+     ],
+     "check": {
+      "o060240010021": "יְהוֹשֻׁ֛עַ"
+     },
+     "lexemes": {
+      "o060240010021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240010061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:1",
+     "words": [
+      "o060240010061"
+     ],
+     "check": {
+      "o060240010061": "יִשְׂרָאֵ֖ל"
+     },
+     "lexemes": {
+      "o060240010061": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Shechem.e.o060240010071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:1",
+     "words": [
+      "o060240010071"
+     ],
+     "check": {
+      "o060240010071": "שְׁכֶ֑מָ"
+     },
+     "lexemes": {
+      "o060240010071": "hbo:7927a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shechem",
+     "label": {
+      "en": "Shechem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060240010082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:1",
+     "words": [
+      "o060240010082"
+     ],
+     "check": {
+      "o060240010082": "יִּקְרָא֩"
+     },
+     "lexemes": {
+      "o060240010082": "hbo:7121"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240010101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:1",
+     "words": [
+      "o060240010101"
+     ],
+     "check": {
+      "o060240010101": "יִשְׂרָאֵ֜ל"
+     },
+     "lexemes": {
+      "o060240010101": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060240010142",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:1",
+     "words": [
+      "o060240010142"
+     ],
+     "check": {
+      "o060240010142": "יִּֽתְיַצְּב֖וּ"
+     },
+     "lexemes": {
+      "o060240010142": "hbo:3320"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240010162",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:1",
+     "words": [
+      "o060240010162"
+     ],
+     "check": {
+      "o060240010162": "אֱלֹהִֽים"
+     },
+     "lexemes": {
+      "o060240010162": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240020021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:2",
+     "words": [
+      "o060240020021"
+     ],
+     "check": {
+      "o060240020021": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060240020021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240020061",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:2",
+     "first": "o060240020061",
+     "last": "o060240020231",
+     "check": {
+      "o060240020061": "כֹּֽה",
+      "o060240020231": "אֲחֵרִֽים"
+     },
+     "lexemes": {
+      "o060240020061": "hbo:3541",
+      "o060240020231": "hbo:0312"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240020081",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:2",
+     "words": [
+      "o060240020081",
+      "o060240020091"
+     ],
+     "check": {
+      "o060240020081": "יְהוָה֮",
+      "o060240020091": "אֱלֹהֵ֣י"
+     },
+     "lexemes": {
+      "o060240020081": "hbo:3068",
+      "o060240020091": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240020101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:2",
+     "words": [
+      "o060240020101"
+     ],
+     "check": {
+      "o060240020101": "יִשְׂרָאֵל֒"
+     },
+     "lexemes": {
+      "o060240020101": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Euphrates.e.o060240020122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:2",
+     "words": [
+      "o060240020122"
+     ],
+     "check": {
+      "o060240020122": "נָּהָ֗ר"
+     },
+     "lexemes": {
+      "o060240020122": "hbo:5104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Euphrates",
+     "label": {
+      "en": "Euphrates River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Terah.e.o060240020161",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:2",
+     "words": [
+      "o060240020161"
+     ],
+     "check": {
+      "o060240020161": "תֶּ֛רַח"
+     },
+     "lexemes": {
+      "o060240020161": "hbo:8646"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Terah",
+     "label": {
+      "en": "Terah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Abraham.e.o060240020181",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:2",
+     "words": [
+      "o060240020181"
+     ],
+     "check": {
+      "o060240020181": "אַבְרָהָ֖ם"
+     },
+     "lexemes": {
+      "o060240020181": "hbo:0085"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Abraham",
+     "label": {
+      "en": "Abraham"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Nahor.e.o060240020201",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:2",
+     "words": [
+      "o060240020201"
+     ],
+     "check": {
+      "o060240020201": "נָח֑וֹר"
+     },
+     "lexemes": {
+      "o060240020201": "hbo:5152"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Nahor",
+     "label": {
+      "en": "Nahor"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240020221",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:2",
+     "words": [
+      "o060240020221"
+     ],
+     "check": {
+      "o060240020221": "אֱלֹהִ֥ים"
+     },
+     "lexemes": {
+      "o060240020221": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240030011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:3",
+     "first": "o060240030011",
+     "last": "o060240030201",
+     "check": {
+      "o060240030011": "וָ֠",
+      "o060240030201": "יִצְחָֽק"
+     },
+     "lexemes": {
+      "o060240030011": "hbo:2050b",
+      "o060240030201": "hbo:3327"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240030012",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:3",
+     "words": [
+      "o060240030012"
+     ],
+     "check": {
+      "o060240030012": "אֶקַּח"
+     },
+     "lexemes": {
+      "o060240030012": "hbo:3947"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Abraham.e.o060240030051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:3",
+     "words": [
+      "o060240030051"
+     ],
+     "check": {
+      "o060240030051": "אַבְרָהָם֙"
+     },
+     "lexemes": {
+      "o060240030051": "hbo:0085"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Abraham",
+     "label": {
+      "en": "Abraham"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Euphrates.e.o060240030072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:3",
+     "words": [
+      "o060240030072"
+     ],
+     "check": {
+      "o060240030072": "נָּהָ֔ר"
+     },
+     "lexemes": {
+      "o060240030072": "hbo:5104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Euphrates",
+     "label": {
+      "en": "Euphrates River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240030082",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:3",
+     "words": [
+      "o060240030082"
+     ],
+     "check": {
+      "o060240030082": "אוֹלֵ֥ךְ"
+     },
+     "lexemes": {
+      "o060240030082": "hbo:1980"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Canaan.e.o060240030121",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:3",
+     "words": [
+      "o060240030121"
+     ],
+     "check": {
+      "o060240030121": "כְּנָ֑עַן"
+     },
+     "lexemes": {
+      "o060240030121": "hbo:3667"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Canaan",
+     "label": {
+      "en": "Canaan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240030142",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:3",
+     "words": [
+      "o060240030142"
+     ],
+     "check": {
+      "o060240030142": "אַרְבֶּה֙"
+     },
+     "lexemes": {
+      "o060240030142": "hbo:7235"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240030172",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:3",
+     "words": [
+      "o060240030172"
+     ],
+     "check": {
+      "o060240030172": "אֶתֶּן"
+     },
+     "lexemes": {
+      "o060240030172": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Isaac.e.o060240030201",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:3",
+     "words": [
+      "o060240030201"
+     ],
+     "check": {
+      "o060240030201": "יִצְחָֽק"
+     },
+     "lexemes": {
+      "o060240030201": "hbo:3327"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Isaac",
+     "label": {
+      "en": "Isaac"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240040011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:4",
+     "first": "o060240040011",
+     "last": "o060240040171",
+     "check": {
+      "o060240040011": "וָ",
+      "o060240040171": "מִצְרָֽיִם"
+     },
+     "lexemes": {
+      "o060240040011": "hbo:2050b",
+      "o060240040171": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240040012",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040012"
+     ],
+     "check": {
+      "o060240040012": "אֶתֵּ֣ן"
+     },
+     "lexemes": {
+      "o060240040012": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Isaac.e.o060240040022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040022"
+     ],
+     "check": {
+      "o060240040022": "יִצְחָ֔ק"
+     },
+     "lexemes": {
+      "o060240040022": "hbo:3327"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Isaac",
+     "label": {
+      "en": "Isaac"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240040041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040041"
+     ],
+     "check": {
+      "o060240040041": "יַעֲקֹ֖ב"
+     },
+     "lexemes": {
+      "o060240040041": "hbo:3290"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Edom.e.o060240040061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040061"
+     ],
+     "check": {
+      "o060240040061": "עֵשָׂ֑ו"
+     },
+     "lexemes": {
+      "o060240040061": "hbo:6215"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Edom",
+     "label": {
+      "en": "Edomites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Esau.e.o060240040061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040061"
+     ],
+     "check": {
+      "o060240040061": "עֵשָׂ֑ו"
+     },
+     "lexemes": {
+      "o060240040061": "hbo:6215"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Esau",
+     "label": {
+      "en": "Esau"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Edom.e.o060240040061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040061"
+     ],
+     "check": {
+      "o060240040061": "עֵשָׂ֑ו"
+     },
+     "lexemes": {
+      "o060240040061": "hbo:6215"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Edom",
+     "label": {
+      "en": "Edom"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240040072",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040072"
+     ],
+     "check": {
+      "o060240040072": "אֶתֵּ֨ן"
+     },
+     "lexemes": {
+      "o060240040072": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Edom.e.o060240040082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040082"
+     ],
+     "check": {
+      "o060240040082": "עֵשָׂ֜ו"
+     },
+     "lexemes": {
+      "o060240040082": "hbo:6215"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Edom",
+     "label": {
+      "en": "Edomites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Esau.e.o060240040082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040082"
+     ],
+     "check": {
+      "o060240040082": "עֵשָׂ֜ו"
+     },
+     "lexemes": {
+      "o060240040082": "hbo:6215"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Esau",
+     "label": {
+      "en": "Esau"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Edom.e.o060240040082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040082"
+     ],
+     "check": {
+      "o060240040082": "עֵשָׂ֜ו"
+     },
+     "lexemes": {
+      "o060240040082": "hbo:6215"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Edom",
+     "label": {
+      "en": "Edom"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Seir.e.o060240040111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040111"
+     ],
+     "check": {
+      "o060240040111": "שֵׂעִיר֙"
+     },
+     "lexemes": {
+      "o060240040111": "hbo:8165"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Seir",
+     "label": {
+      "en": "Seir (Region)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Edom.s.o060240040122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040122"
+     ],
+     "check": {
+      "o060240040122": "רֶ֣שֶׁת"
+     },
+     "lexemes": {
+      "o060240040122": "hbo:3423"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Edom",
+     "label": {
+      "en": "Edomites"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Esau.s.o060240040122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040122"
+     ],
+     "check": {
+      "o060240040122": "רֶ֣שֶׁת"
+     },
+     "lexemes": {
+      "o060240040122": "hbo:3423"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Esau",
+     "label": {
+      "en": "Esau"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Edom.s.o060240040122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040122"
+     ],
+     "check": {
+      "o060240040122": "רֶ֣שֶׁת"
+     },
+     "lexemes": {
+      "o060240040122": "hbo:3423"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Edom",
+     "label": {
+      "en": "Edom"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240040142",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040142"
+     ],
+     "check": {
+      "o060240040142": "יַעֲקֹ֥ב"
+     },
+     "lexemes": {
+      "o060240040142": "hbo:3290"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Egypt.e.o060240040171",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:4",
+     "words": [
+      "o060240040171"
+     ],
+     "check": {
+      "o060240040171": "מִצְרָֽיִם"
+     },
+     "lexemes": {
+      "o060240040171": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Egypt",
+     "label": {
+      "en": "Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240050011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:5",
+     "first": "o060240050011",
+     "last": "o060240050142",
+     "check": {
+      "o060240050011": "וָ",
+      "o060240050142": "כֶֽם"
+     },
+     "lexemes": {
+      "o060240050011": "hbo:2050b",
+      "o060240050142": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240050012",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:5",
+     "words": [
+      "o060240050012"
+     ],
+     "check": {
+      "o060240050012": "אֶשְׁלַ֞ח"
+     },
+     "lexemes": {
+      "o060240050012": "hbo:7971"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.e.o060240050031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:5",
+     "words": [
+      "o060240050031"
+     ],
+     "check": {
+      "o060240050031": "מֹשֶׁ֤ה"
+     },
+     "lexemes": {
+      "o060240050031": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Aaron.e.o060240050051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:5",
+     "words": [
+      "o060240050051"
+     ],
+     "check": {
+      "o060240050051": "אַהֲרֹן֙"
+     },
+     "lexemes": {
+      "o060240050051": "hbo:0175"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Aaron",
+     "label": {
+      "en": "Aaron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240050062",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:5",
+     "words": [
+      "o060240050062"
+     ],
+     "check": {
+      "o060240050062": "אֶגֹּ֣ף"
+     },
+     "lexemes": {
+      "o060240050062": "hbo:5062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Egypt.e.o060240050081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:5",
+     "words": [
+      "o060240050081"
+     ],
+     "check": {
+      "o060240050081": "מִצְרַ֔יִם"
+     },
+     "lexemes": {
+      "o060240050081": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Egypt",
+     "label": {
+      "en": "Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240050101",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:5",
+     "words": [
+      "o060240050101"
+     ],
+     "check": {
+      "o060240050101": "עָשִׂ֖יתִי"
+     },
+     "lexemes": {
+      "o060240050101": "hbo:6213"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240050131",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:5",
+     "words": [
+      "o060240050131"
+     ],
+     "check": {
+      "o060240050131": "הוֹצֵ֥אתִי"
+     },
+     "lexemes": {
+      "o060240050131": "hbo:3318"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240060011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:6",
+     "first": "o060240060011",
+     "last": "o060240060141",
+     "check": {
+      "o060240060011": "וָֽ",
+      "o060240060141": "סֽוּף"
+     },
+     "lexemes": {
+      "o060240060011": "hbo:2050b",
+      "o060240060141": "hbo:5488"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240060012",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:6",
+     "words": [
+      "o060240060012"
+     ],
+     "check": {
+      "o060240060012": "אוֹצִ֤יא"
+     },
+     "lexemes": {
+      "o060240060012": "hbo:3318"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Egypt.e.o060240060042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:6",
+     "words": [
+      "o060240060042"
+     ],
+     "check": {
+      "o060240060042": "מִּצְרַ֔יִם"
+     },
+     "lexemes": {
+      "o060240060042": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Egypt",
+     "label": {
+      "en": "Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240060052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:6",
+     "words": [
+      "o060240060052"
+     ],
+     "check": {
+      "o060240060052": "תָּבֹ֖אוּ"
+     },
+     "lexemes": {
+      "o060240060052": "hbo:0935"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Egypt.e.o060240060081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:6",
+     "words": [
+      "o060240060081"
+     ],
+     "check": {
+      "o060240060081": "מִצְרַ֜יִם"
+     },
+     "lexemes": {
+      "o060240060081": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Egypt",
+     "label": {
+      "en": "Egyptians"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Egypt.e.o060240060081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:6",
+     "words": [
+      "o060240060081"
+     ],
+     "check": {
+      "o060240060081": "מִצְרַ֜יִם"
+     },
+     "lexemes": {
+      "o060240060081": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Egypt",
+     "label": {
+      "en": "Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.Chariot.e.o060240060112",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:6",
+     "words": [
+      "o060240060112"
+     ],
+     "check": {
+      "o060240060112": "רֶ֥כֶב"
+     },
+     "lexemes": {
+      "o060240060112": "hbo:7393"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Chariot",
+     "label": {
+      "en": "Chariot"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/flora.Cattails.e.o060240060141",
+   "motivation": "identifying",
+   "category": [
+    "acai:flora"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:6",
+     "words": [
+      "o060240060141"
+     ],
+     "check": {
+      "o060240060141": "סֽוּף"
+     },
+     "lexemes": {
+      "o060240060141": "hbo:5488"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:flora:Cattails",
+     "label": {
+      "en": "Cattails"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.RedSea.e.o060240060141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:6",
+     "words": [
+      "o060240060141"
+     ],
+     "check": {
+      "o060240060141": "סֽוּף"
+     },
+     "lexemes": {
+      "o060240060141": "hbo:5488"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:RedSea",
+     "label": {
+      "en": "Red Sea"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240070011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:7",
+     "first": "o060240070011",
+     "last": "o060240070231",
+     "check": {
+      "o060240070011": "וַ",
+      "o060240070231": "רַבִּֽים"
+     },
+     "lexemes": {
+      "o060240070011": "hbo:2050b",
+      "o060240070231": "hbo:7227"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240070031",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:7",
+     "words": [
+      "o060240070031"
+     ],
+     "check": {
+      "o060240070031": "יְהוָ֗ה"
+     },
+     "lexemes": {
+      "o060240070031": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240070042",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:7",
+     "words": [
+      "o060240070042"
+     ],
+     "check": {
+      "o060240070042": "יָּ֨שֶׂם"
+     },
+     "lexemes": {
+      "o060240070042": "hbo:7760"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Egypt.e.o060240070082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:7",
+     "words": [
+      "o060240070082"
+     ],
+     "check": {
+      "o060240070082": "מִּצְרִ֗ים"
+     },
+     "lexemes": {
+      "o060240070082": "hbo:4713"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Egypt",
+     "label": {
+      "en": "Egyptians"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Egypt.e.o060240070082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:7",
+     "words": [
+      "o060240070082"
+     ],
+     "check": {
+      "o060240070082": "מִּצְרִ֗ים"
+     },
+     "lexemes": {
+      "o060240070082": "hbo:4713"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Egypt",
+     "label": {
+      "en": "Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240070092",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:7",
+     "words": [
+      "o060240070092"
+     ],
+     "check": {
+      "o060240070092": "יָּבֵ֨א"
+     },
+     "lexemes": {
+      "o060240070092": "hbo:0935"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240070181",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:7",
+     "words": [
+      "o060240070181"
+     ],
+     "check": {
+      "o060240070181": "עָשִׂ֖יתִי"
+     },
+     "lexemes": {
+      "o060240070181": "hbo:6213"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Egypt.e.o060240070192",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:7",
+     "words": [
+      "o060240070192"
+     ],
+     "check": {
+      "o060240070192": "מִצְרָ֑יִם"
+     },
+     "lexemes": {
+      "o060240070192": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Egypt",
+     "label": {
+      "en": "Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240070202",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:7",
+     "words": [
+      "o060240070202"
+     ],
+     "check": {
+      "o060240070202": "תֵּשְׁב֥וּ"
+     },
+     "lexemes": {
+      "o060240070202": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240080021",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:8",
+     "first": "o060240080021",
+     "last": "o060240080193",
+     "check": {
+      "o060240080021": "וָ",
+      "o060240080193": "כֶֽם"
+     },
+     "lexemes": {
+      "o060240080021": "hbo:2050b",
+      "o060240080193": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240080022",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:8",
+     "words": [
+      "o060240080022"
+     ],
+     "check": {
+      "o060240080022": "אָבִ֣יא"
+     },
+     "lexemes": {
+      "o060240080022": "hbo:0935"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Amorites.e.o060240080062",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:8",
+     "words": [
+      "o060240080062"
+     ],
+     "check": {
+      "o060240080062": "אֱמֹרִי֙"
+     },
+     "lexemes": {
+      "o060240080062": "hbo:0567"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Amorites",
+     "label": {
+      "en": "Amorites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Amorites.s.o060240080072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:8",
+     "words": [
+      "o060240080072"
+     ],
+     "check": {
+      "o060240080072": "יּוֹשֵׁב֙"
+     },
+     "lexemes": {
+      "o060240080072": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Amorites",
+     "label": {
+      "en": "Amorites"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jordan.e.o060240080092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:8",
+     "words": [
+      "o060240080092"
+     ],
+     "check": {
+      "o060240080092": "יַּרְדֵּ֔ן"
+     },
+     "lexemes": {
+      "o060240080092": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jordan",
+     "label": {
+      "en": "Jordan River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Amorites.s.o060240080102",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:8",
+     "words": [
+      "o060240080102"
+     ],
+     "check": {
+      "o060240080102": "יִּֽלָּחֲמ֖וּ"
+     },
+     "lexemes": {
+      "o060240080102": "hbo:3898"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Amorites",
+     "label": {
+      "en": "Amorites"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240080122",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:8",
+     "words": [
+      "o060240080122"
+     ],
+     "check": {
+      "o060240080122": "אֶתֵּ֨ן"
+     },
+     "lexemes": {
+      "o060240080122": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240080152",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:8",
+     "words": [
+      "o060240080152"
+     ],
+     "check": {
+      "o060240080152": "תִּֽירְשׁ֣וּ"
+     },
+     "lexemes": {
+      "o060240080152": "hbo:3423"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240080182",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:8",
+     "words": [
+      "o060240080182"
+     ],
+     "check": {
+      "o060240080182": "אַשְׁמִידֵ֖"
+     },
+     "lexemes": {
+      "o060240080182": "hbo:8045"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240090011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:9",
+     "first": "o060240090011",
+     "last": "o060240090152",
+     "check": {
+      "o060240090011": "וַ",
+      "o060240090152": "כֶֽם"
+     },
+     "lexemes": {
+      "o060240090011": "hbo:2050b",
+      "o060240090152": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Balak.e.o060240090021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090021"
+     ],
+     "check": {
+      "o060240090021": "בָּלָ֤ק"
+     },
+     "lexemes": {
+      "o060240090021": "hbo:1111"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Balak",
+     "label": {
+      "en": "Balak"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Zippor.e.o060240090041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090041"
+     ],
+     "check": {
+      "o060240090041": "צִפּוֹר֙"
+     },
+     "lexemes": {
+      "o060240090041": "hbo:6834"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Zippor",
+     "label": {
+      "en": "Zippor"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Moab.e.o060240090061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090061"
+     ],
+     "check": {
+      "o060240090061": "מוֹאָ֔ב"
+     },
+     "lexemes": {
+      "o060240090061": "hbo:4124"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Moab",
+     "label": {
+      "en": "Moab"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Balak.s.o060240090072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090072"
+     ],
+     "check": {
+      "o060240090072": "יִּלָּ֖חֶם"
+     },
+     "lexemes": {
+      "o060240090072": "hbo:3898"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Balak",
+     "label": {
+      "en": "Balak"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240090082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090082"
+     ],
+     "check": {
+      "o060240090082": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060240090082": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Balak.s.o060240090092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090092"
+     ],
+     "check": {
+      "o060240090092": "יִּשְׁלַ֗ח"
+     },
+     "lexemes": {
+      "o060240090092": "hbo:7971"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Balak",
+     "label": {
+      "en": "Balak"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Balak.s.o060240090102",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090102"
+     ],
+     "check": {
+      "o060240090102": "יִּקְרָ֛א"
+     },
+     "lexemes": {
+      "o060240090102": "hbo:7121"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Balak",
+     "label": {
+      "en": "Balak"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Balaam.e.o060240090112",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090112"
+     ],
+     "check": {
+      "o060240090112": "בִלְעָ֥ם"
+     },
+     "lexemes": {
+      "o060240090112": "hbo:1109"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Balaam",
+     "label": {
+      "en": "Balaam"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Beor.2.e.o060240090131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090131"
+     ],
+     "check": {
+      "o060240090131": "בְּע֖וֹר"
+     },
+     "lexemes": {
+      "o060240090131": "hbo:1160"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Beor.2",
+     "label": {
+      "en": "Beor"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Balaam.s.o060240090142",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:9",
+     "words": [
+      "o060240090142"
+     ],
+     "check": {
+      "o060240090142": "קַלֵּ֥ל"
+     },
+     "lexemes": {
+      "o060240090142": "hbo:7043"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Balaam",
+     "label": {
+      "en": "Balaam"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240100011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:10",
+     "first": "o060240100011",
+     "last": "o060240100103",
+     "check": {
+      "o060240100011": "וְ",
+      "o060240100103": "וֹ"
+     },
+     "lexemes": {
+      "o060240100011": "hbo:2050b",
+      "o060240100103": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240100021",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:10",
+     "words": [
+      "o060240100021"
+     ],
+     "check": {
+      "o060240100021": "אָבִ֖יתִי"
+     },
+     "lexemes": {
+      "o060240100021": "hbo:0014"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240100032",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:10",
+     "words": [
+      "o060240100032"
+     ],
+     "check": {
+      "o060240100032": "שְׁמֹ֣עַ"
+     },
+     "lexemes": {
+      "o060240100032": "hbo:8085"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Balaam.e.o060240100042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:10",
+     "words": [
+      "o060240100042"
+     ],
+     "check": {
+      "o060240100042": "בִלְעָ֑ם"
+     },
+     "lexemes": {
+      "o060240100042": "hbo:1109"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Balaam",
+     "label": {
+      "en": "Balaam"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Balaam.s.o060240100052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:10",
+     "words": [
+      "o060240100052"
+     ],
+     "check": {
+      "o060240100052": "יְבָ֤רֶךְ"
+     },
+     "lexemes": {
+      "o060240100052": "hbo:1288"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Balaam",
+     "label": {
+      "en": "Balaam"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240100082",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:10",
+     "words": [
+      "o060240100082"
+     ],
+     "check": {
+      "o060240100082": "אַצִּ֥ל"
+     },
+     "lexemes": {
+      "o060240100082": "hbo:5337"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240110011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:11",
+     "first": "o060240110011",
+     "last": "o060240110203",
+     "check": {
+      "o060240110011": "וַ",
+      "o060240110203": "כֶֽם"
+     },
+     "lexemes": {
+      "o060240110011": "hbo:2050b",
+      "o060240110203": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240110012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110012"
+     ],
+     "check": {
+      "o060240110012": "תַּעַבְר֣וּ"
+     },
+     "lexemes": {
+      "o060240110012": "hbo:5674"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jordan.e.o060240110032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110032"
+     ],
+     "check": {
+      "o060240110032": "יַּרְדֵּן֮"
+     },
+     "lexemes": {
+      "o060240110032": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jordan",
+     "label": {
+      "en": "Jordan River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240110042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110042"
+     ],
+     "check": {
+      "o060240110042": "תָּבֹ֣אוּ"
+     },
+     "lexemes": {
+      "o060240110042": "hbo:0935"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060240110061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110061"
+     ],
+     "check": {
+      "o060240110061": "יְרִיחוֹ֒"
+     },
+     "lexemes": {
+      "o060240110061": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060240110101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110101"
+     ],
+     "check": {
+      "o060240110101": "יְ֠רִיחוֹ"
+     },
+     "lexemes": {
+      "o060240110101": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Amorites.e.o060240110112",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110112"
+     ],
+     "check": {
+      "o060240110112": "אֱמֹרִ֨י"
+     },
+     "lexemes": {
+      "o060240110112": "hbo:0567"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Amorites",
+     "label": {
+      "en": "Amorites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Perizzites.e.o060240110123",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110123"
+     ],
+     "check": {
+      "o060240110123": "פְּרִזִּ֜י"
+     },
+     "lexemes": {
+      "o060240110123": "hbo:6522"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Perizzites",
+     "label": {
+      "en": "Perizzites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Canaan.e.o060240110133",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110133"
+     ],
+     "check": {
+      "o060240110133": "כְּנַעֲנִ֗י"
+     },
+     "lexemes": {
+      "o060240110133": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Canaan",
+     "label": {
+      "en": "Canaanites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Canaan.e.o060240110133",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110133"
+     ],
+     "check": {
+      "o060240110133": "כְּנַעֲנִ֗י"
+     },
+     "lexemes": {
+      "o060240110133": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Canaan",
+     "label": {
+      "en": "Canaan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Hittite.e.o060240110143",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110143"
+     ],
+     "check": {
+      "o060240110143": "חִתִּי֙"
+     },
+     "lexemes": {
+      "o060240110143": "hbo:2850"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Hittite",
+     "label": {
+      "en": "Hittites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Heth.e.o060240110143",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110143"
+     ],
+     "check": {
+      "o060240110143": "חִתִּי֙"
+     },
+     "lexemes": {
+      "o060240110143": "hbo:2850"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Heth",
+     "label": {
+      "en": "Heth"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Girgashites.e.o060240110153",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110153"
+     ],
+     "check": {
+      "o060240110153": "גִּרְגָּשִׁ֔י"
+     },
+     "lexemes": {
+      "o060240110153": "hbo:1622"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Girgashites",
+     "label": {
+      "en": "Girgashites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Hivites.e.o060240110162",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110162"
+     ],
+     "check": {
+      "o060240110162": "חִוִּ֖י"
+     },
+     "lexemes": {
+      "o060240110162": "hbo:2340"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Hivites",
+     "label": {
+      "en": "Hivites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Jebusites.e.o060240110173",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110173"
+     ],
+     "check": {
+      "o060240110173": "יְבוּסִ֑י"
+     },
+     "lexemes": {
+      "o060240110173": "hbo:2983"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Jebusites",
+     "label": {
+      "en": "Jebusites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240110182",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:11",
+     "words": [
+      "o060240110182"
+     ],
+     "check": {
+      "o060240110182": "אֶתֵּ֥ן"
+     },
+     "lexemes": {
+      "o060240110182": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240120011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:12",
+     "first": "o060240120011",
+     "last": "o060240120143",
+     "check": {
+      "o060240120011": "וָ",
+      "o060240120143": "ךָ"
+     },
+     "lexemes": {
+      "o060240120011": "hbo:2050b",
+      "o060240120143": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240120012",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:12",
+     "words": [
+      "o060240120012"
+     ],
+     "check": {
+      "o060240120012": "אֶשְׁלַ֤ח"
+     },
+     "lexemes": {
+      "o060240120012": "hbo:7971"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/fauna.Hornet.e.o060240120042",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:12",
+     "words": [
+      "o060240120042"
+     ],
+     "check": {
+      "o060240120042": "צִּרְעָ֔ה"
+     },
+     "lexemes": {
+      "o060240120042": "hbo:6880"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Hornet",
+     "label": {
+      "en": "Hornet"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/fauna.Hornet.s.o060240120052",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:12",
+     "words": [
+      "o060240120052"
+     ],
+     "check": {
+      "o060240120052": "תְּגָ֤רֶשׁ"
+     },
+     "lexemes": {
+      "o060240120052": "hbo:1644"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Hornet",
+     "label": {
+      "en": "Hornet"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Amorites.e.o060240120102",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:12",
+     "words": [
+      "o060240120102"
+     ],
+     "check": {
+      "o060240120102": "אֱמֹרִ֑י"
+     },
+     "lexemes": {
+      "o060240120102": "hbo:0567"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Amorites",
+     "label": {
+      "en": "Amorites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.Sword.e.o060240120122",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:12",
+     "words": [
+      "o060240120122",
+      "o060240120123"
+     ],
+     "check": {
+      "o060240120122": "חַרְבְּ",
+      "o060240120123": "ךָ֖"
+     },
+     "lexemes": {
+      "o060240120122": "hbo:2719",
+      "o060240120123": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Sword",
+     "label": {
+      "en": "Sword"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.Bow.e.o060240120142",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:12",
+     "words": [
+      "o060240120142",
+      "o060240120143"
+     ],
+     "check": {
+      "o060240120142": "קַשְׁתֶּֽ",
+      "o060240120143": "ךָ"
+     },
+     "lexemes": {
+      "o060240120142": "hbo:7198",
+      "o060240120143": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Bow",
+     "label": {
+      "en": "Bow"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240130011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:13",
+     "first": "o060240130011",
+     "last": "o060240130201",
+     "check": {
+      "o060240130011": "וָ",
+      "o060240130201": "אֹכְלִֽים"
+     },
+     "lexemes": {
+      "o060240130011": "hbo:2050b",
+      "o060240130201": "hbo:0398"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240130012",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:13",
+     "words": [
+      "o060240130012"
+     ],
+     "check": {
+      "o060240130012": "אֶתֵּ֨ן"
+     },
+     "lexemes": {
+      "o060240130012": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240130061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:13",
+     "words": [
+      "o060240130061"
+     ],
+     "check": {
+      "o060240130061": "יָגַ֣עְתָּ"
+     },
+     "lexemes": {
+      "o060240130061": "hbo:3021"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240130111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:13",
+     "words": [
+      "o060240130111"
+     ],
+     "check": {
+      "o060240130111": "בְנִיתֶ֔ם"
+     },
+     "lexemes": {
+      "o060240130111": "hbo:1129"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240130122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:13",
+     "words": [
+      "o060240130122"
+     ],
+     "check": {
+      "o060240130122": "תֵּשְׁב֖וּ"
+     },
+     "lexemes": {
+      "o060240130122": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/flora.Vine.e.o060240130141",
+   "motivation": "identifying",
+   "category": [
+    "acai:flora"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:13",
+     "words": [
+      "o060240130141"
+     ],
+     "check": {
+      "o060240130141": "כְּרָמִ֤ים"
+     },
+     "lexemes": {
+      "o060240130141": "hbo:3754"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:flora:Vine",
+     "label": {
+      "en": "Vine"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/flora.OliveTree.e.o060240130152",
+   "motivation": "identifying",
+   "category": [
+    "acai:flora"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:13",
+     "words": [
+      "o060240130152"
+     ],
+     "check": {
+      "o060240130152": "זֵיתִים֙"
+     },
+     "lexemes": {
+      "o060240130152": "hbo:2132"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:flora:OliveTree",
+     "label": {
+      "en": "Olive Tree"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240130181",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:13",
+     "words": [
+      "o060240130181"
+     ],
+     "check": {
+      "o060240130181": "נְטַעְתֶּ֔ם"
+     },
+     "lexemes": {
+      "o060240130181": "hbo:5193"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.p.o060240130191",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:13",
+     "words": [
+      "o060240130191"
+     ],
+     "check": {
+      "o060240130191": "אַתֶּ֖ם"
+     },
+     "lexemes": {
+      "o060240130191": "hbo:0859a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240140011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:14-15",
+     "first": "o060240140011",
+     "last": "o060240150351",
+     "check": {
+      "o060240140011": "וְ",
+      "o060240150351": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060240140011": "hbo:2050b",
+      "o060240150351": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240140021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:14",
+     "words": [
+      "o060240140021"
+     ],
+     "check": {
+      "o060240140021": "יְר֧אוּ"
+     },
+     "lexemes": {
+      "o060240140021": "hbo:3372"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240140041",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:14",
+     "words": [
+      "o060240140041"
+     ],
+     "check": {
+      "o060240140041": "יְהוָ֛ה"
+     },
+     "lexemes": {
+      "o060240140041": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240140052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:14",
+     "words": [
+      "o060240140052"
+     ],
+     "check": {
+      "o060240140052": "עִבְד֥וּ"
+     },
+     "lexemes": {
+      "o060240140052": "hbo:5647"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240140092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:14",
+     "words": [
+      "o060240140092"
+     ],
+     "check": {
+      "o060240140092": "הָסִ֣ירוּ"
+     },
+     "lexemes": {
+      "o060240140092": "hbo:5493"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240140111",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:14",
+     "words": [
+      "o060240140111"
+     ],
+     "check": {
+      "o060240140111": "אֱלֹהִ֗ים"
+     },
+     "lexemes": {
+      "o060240140111": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Euphrates.e.o060240140162",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:14",
+     "words": [
+      "o060240140162"
+     ],
+     "check": {
+      "o060240140162": "נָּהָר֙"
+     },
+     "lexemes": {
+      "o060240140162": "hbo:5104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Euphrates",
+     "label": {
+      "en": "Euphrates River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Egypt.e.o060240140173",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:14",
+     "words": [
+      "o060240140173"
+     ],
+     "check": {
+      "o060240140173": "מִצְרַ֔יִם"
+     },
+     "lexemes": {
+      "o060240140173": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Egypt",
+     "label": {
+      "en": "Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240140182",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:14",
+     "words": [
+      "o060240140182"
+     ],
+     "check": {
+      "o060240140182": "עִבְד֖וּ"
+     },
+     "lexemes": {
+      "o060240140182": "hbo:5647"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240140201",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:14",
+     "words": [
+      "o060240140201"
+     ],
+     "check": {
+      "o060240140201": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060240140201": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240150042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150042"
+     ],
+     "check": {
+      "o060240150042": "עֲבֹ֣ד"
+     },
+     "lexemes": {
+      "o060240150042": "hbo:5647"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240150061",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150061"
+     ],
+     "check": {
+      "o060240150061": "יְהוָ֗ה"
+     },
+     "lexemes": {
+      "o060240150061": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240150071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150071"
+     ],
+     "check": {
+      "o060240150071": "בַּחֲר֨וּ"
+     },
+     "lexemes": {
+      "o060240150071": "hbo:0977"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060240150121",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150121"
+     ],
+     "check": {
+      "o060240150121": "תַעֲבֹדוּ"
+     },
+     "lexemes": {
+      "o060240150121": "hbo:5647"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240150151",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150151"
+     ],
+     "check": {
+      "o060240150151": "אֱלֹהִ֞ים"
+     },
+     "lexemes": {
+      "o060240150151": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Euphrates.e.o060240150222",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150222"
+     ],
+     "check": {
+      "o060240150222": "נָּהָ֔ר"
+     },
+     "lexemes": {
+      "o060240150222": "hbo:5104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Euphrates",
+     "label": {
+      "en": "Euphrates River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240150251",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150251"
+     ],
+     "check": {
+      "o060240150251": "אֱלֹהֵ֣י"
+     },
+     "lexemes": {
+      "o060240150251": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Amorites.e.o060240150262",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150262"
+     ],
+     "check": {
+      "o060240150262": "אֱמֹרִ֔י"
+     },
+     "lexemes": {
+      "o060240150262": "hbo:0567"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Amorites",
+     "label": {
+      "en": "Amorites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.p.o060240150281",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150281"
+     ],
+     "check": {
+      "o060240150281": "אַתֶּ֖ם"
+     },
+     "lexemes": {
+      "o060240150281": "hbo:0859a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.p.o060240150312",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150312"
+     ],
+     "check": {
+      "o060240150312": "אָנֹכִ֣י"
+     },
+     "lexemes": {
+      "o060240150312": "hbo:0595"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240150351",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:15",
+     "words": [
+      "o060240150351"
+     ],
+     "check": {
+      "o060240150351": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060240150351": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Israel.q.o060240160041",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:16-18",
+     "first": "o060240160041",
+     "last": "o060240180182",
+     "check": {
+      "o060240160041": "חָלִ֣ילָ",
+      "o060240180182": "נוּ"
+     },
+     "lexemes": {
+      "o060240160041": "hbo:2486",
+      "o060240180182": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:group:Israel",
+     "label": {
+      "en": "Israelites"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240160081",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:16",
+     "words": [
+      "o060240160081"
+     ],
+     "check": {
+      "o060240160081": "יְהוָ֑ה"
+     },
+     "lexemes": {
+      "o060240160081": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240160101",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:16",
+     "words": [
+      "o060240160101"
+     ],
+     "check": {
+      "o060240160101": "אֱלֹהִ֥ים"
+     },
+     "lexemes": {
+      "o060240160101": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240170021",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:17",
+     "words": [
+      "o060240170021",
+      "o060240170031"
+     ],
+     "check": {
+      "o060240170021": "יְהוָ֣ה",
+      "o060240170031": "אֱלֹהֵ֔י"
+     },
+     "lexemes": {
+      "o060240170021": "hbo:3068",
+      "o060240170031": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.p.o060240170041",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:17",
+     "words": [
+      "o060240170041"
+     ],
+     "check": {
+      "o060240170041": "הוּא֩"
+     },
+     "lexemes": {
+      "o060240170041": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240170052",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:17",
+     "words": [
+      "o060240170052"
+     ],
+     "check": {
+      "o060240170052": "מַּעֲלֶ֨ה"
+     },
+     "lexemes": {
+      "o060240170052": "hbo:5927"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Egypt.e.o060240170101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:17",
+     "words": [
+      "o060240170101"
+     ],
+     "check": {
+      "o060240170101": "מִצְרַ֖יִם"
+     },
+     "lexemes": {
+      "o060240170101": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Egypt",
+     "label": {
+      "en": "Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240170141",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:17",
+     "words": [
+      "o060240170141"
+     ],
+     "check": {
+      "o060240170141": "עָשָׂ֣ה"
+     },
+     "lexemes": {
+      "o060240170141": "hbo:6213"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240170202",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:17",
+     "words": [
+      "o060240170202"
+     ],
+     "check": {
+      "o060240170202": "יִּשְׁמְרֵ֗"
+     },
+     "lexemes": {
+      "o060240170202": "hbo:8104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240180021",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:18",
+     "words": [
+      "o060240180021"
+     ],
+     "check": {
+      "o060240180021": "יְהוָ֜ה"
+     },
+     "lexemes": {
+      "o060240180021": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Amorites.e.o060240180072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:18",
+     "words": [
+      "o060240180072"
+     ],
+     "check": {
+      "o060240180072": "אֱמֹרִ֛י"
+     },
+     "lexemes": {
+      "o060240180072": "hbo:0567"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Amorites",
+     "label": {
+      "en": "Amorites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Amorites.s.o060240180081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:18",
+     "words": [
+      "o060240180081"
+     ],
+     "check": {
+      "o060240180081": "יֹשֵׁ֥ב"
+     },
+     "lexemes": {
+      "o060240180081": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Amorites",
+     "label": {
+      "en": "Amorites"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240180151",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:18",
+     "words": [
+      "o060240180151"
+     ],
+     "check": {
+      "o060240180151": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060240180151": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.p.o060240180171",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:18",
+     "words": [
+      "o060240180171"
+     ],
+     "check": {
+      "o060240180171": "ה֖וּא"
+     },
+     "lexemes": {
+      "o060240180171": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240180181",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:18",
+     "words": [
+      "o060240180181"
+     ],
+     "check": {
+      "o060240180181": "אֱלֹהֵֽי"
+     },
+     "lexemes": {
+      "o060240180181": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240190021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:19",
+     "words": [
+      "o060240190021"
+     ],
+     "check": {
+      "o060240190021": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060240190021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240190051",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:19-20",
+     "first": "o060240190051",
+     "last": "o060240200162",
+     "check": {
+      "o060240190051": "לֹ֤א",
+      "o060240200162": "כֶֽם"
+     },
+     "lexemes": {
+      "o060240190051": "hbo:3808",
+      "o060240200162": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240190091",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:19",
+     "words": [
+      "o060240190091"
+     ],
+     "check": {
+      "o060240190091": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060240190091": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240190111",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:19",
+     "words": [
+      "o060240190111"
+     ],
+     "check": {
+      "o060240190111": "אֱלֹהִ֥ים"
+     },
+     "lexemes": {
+      "o060240190111": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.p.o060240190131",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:19",
+     "words": [
+      "o060240190131"
+     ],
+     "check": {
+      "o060240190131": "ה֑וּא"
+     },
+     "lexemes": {
+      "o060240190131": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240190141",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:19",
+     "words": [
+      "o060240190141"
+     ],
+     "check": {
+      "o060240190141": "אֵֽל"
+     },
+     "lexemes": {
+      "o060240190141": "hbo:0410"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.p.o060240190161",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:19",
+     "words": [
+      "o060240190161"
+     ],
+     "check": {
+      "o060240190161": "ה֔וּא"
+     },
+     "lexemes": {
+      "o060240190161": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240190181",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:19",
+     "words": [
+      "o060240190181"
+     ],
+     "check": {
+      "o060240190181": "יִשָּׂ֥א"
+     },
+     "lexemes": {
+      "o060240190181": "hbo:5375"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240200041",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:20",
+     "words": [
+      "o060240200041"
+     ],
+     "check": {
+      "o060240200041": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060240200041": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240200061",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:20",
+     "words": [
+      "o060240200061"
+     ],
+     "check": {
+      "o060240200061": "אֱלֹהֵ֣י"
+     },
+     "lexemes": {
+      "o060240200061": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240200082",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:20",
+     "words": [
+      "o060240200082"
+     ],
+     "check": {
+      "o060240200082": "שָׁ֨ב"
+     },
+     "lexemes": {
+      "o060240200082": "hbo:7725"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240200092",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:20",
+     "words": [
+      "o060240200092"
+     ],
+     "check": {
+      "o060240200092": "הֵרַ֤ע"
+     },
+     "lexemes": {
+      "o060240200092": "hbo:7489"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240200112",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:20",
+     "words": [
+      "o060240200112"
+     ],
+     "check": {
+      "o060240200112": "כִלָּ֣ה"
+     },
+     "lexemes": {
+      "o060240200112": "hbo:3615"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240200151",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:20",
+     "words": [
+      "o060240200151"
+     ],
+     "check": {
+      "o060240200151": "הֵיטִ֥יב"
+     },
+     "lexemes": {
+      "o060240200151": "hbo:3190"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240210041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:21",
+     "words": [
+      "o060240210041"
+     ],
+     "check": {
+      "o060240210041": "יְהוֹשֻׁ֑עַ"
+     },
+     "lexemes": {
+      "o060240210041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Israel.q.o060240210051",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:21",
+     "first": "o060240210051",
+     "last": "o060240210091",
+     "check": {
+      "o060240210051": "לֹ֕א",
+      "o060240210091": "נַעֲבֹֽד"
+     },
+     "lexemes": {
+      "o060240210051": "hbo:3808",
+      "o060240210091": "hbo:5647"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:group:Israel",
+     "label": {
+      "en": "Israelites"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240210081",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:21",
+     "words": [
+      "o060240210081"
+     ],
+     "check": {
+      "o060240210081": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060240210081": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240220021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:22",
+     "words": [
+      "o060240220021"
+     ],
+     "check": {
+      "o060240220021": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060240220021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240220051",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:22",
+     "first": "o060240220051",
+     "last": "o060240220142",
+     "check": {
+      "o060240220051": "עֵדִ֤ים",
+      "o060240220142": "עֲבֹ֣ד"
+     },
+     "lexemes": {
+      "o060240220051": "hbo:5707",
+      "o060240220142": "hbo:5647"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240220131",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:22",
+     "words": [
+      "o060240220131"
+     ],
+     "check": {
+      "o060240220131": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060240220131": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Israel.q.o060240220171",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:22",
+     "words": [
+      "o060240220171"
+     ],
+     "check": {
+      "o060240220171": "עֵדִֽים"
+     },
+     "lexemes": {
+      "o060240220171": "hbo:5707"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:group:Israel",
+     "label": {
+      "en": "Israelites"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240230011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:23",
+     "first": "o060240230011",
+     "last": "o060240230141",
+     "check": {
+      "o060240230011": "וְ",
+      "o060240230141": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060240230011": "hbo:2050b",
+      "o060240230141": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240230041",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:23",
+     "words": [
+      "o060240230041"
+     ],
+     "check": {
+      "o060240230041": "אֱלֹהֵ֥י"
+     },
+     "lexemes": {
+      "o060240230041": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240230121",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:23",
+     "words": [
+      "o060240230121",
+      "o060240230131"
+     ],
+     "check": {
+      "o060240230121": "יְהוָ֖ה",
+      "o060240230131": "אֱלֹהֵ֥י"
+     },
+     "lexemes": {
+      "o060240230121": "hbo:3068",
+      "o060240230131": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240230141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:23",
+     "words": [
+      "o060240230141"
+     ],
+     "check": {
+      "o060240230141": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060240230141": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240240041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:24",
+     "words": [
+      "o060240240041"
+     ],
+     "check": {
+      "o060240240041": "יְהוֹשֻׁ֑עַ"
+     },
+     "lexemes": {
+      "o060240240041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240240061",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:24",
+     "words": [
+      "o060240240061",
+      "o060240240071"
+     ],
+     "check": {
+      "o060240240061": "יְהוָ֤ה",
+      "o060240240071": "אֱלֹהֵ֨י"
+     },
+     "lexemes": {
+      "o060240240061": "hbo:3068",
+      "o060240240071": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Israel.q.o060240240061",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:24",
+     "first": "o060240240061",
+     "last": "o060240240101",
+     "check": {
+      "o060240240061": "יְהוָ֤ה",
+      "o060240240101": "נִשְׁמָֽע"
+     },
+     "lexemes": {
+      "o060240240061": "hbo:3068",
+      "o060240240101": "hbo:8085"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:group:Israel",
+     "label": {
+      "en": "Israelites"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240250021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:25",
+     "words": [
+      "o060240250021"
+     ],
+     "check": {
+      "o060240250021": "יְהוֹשֻׁ֧עַ"
+     },
+     "lexemes": {
+      "o060240250021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060240250072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:25",
+     "words": [
+      "o060240250072"
+     ],
+     "check": {
+      "o060240250072": "יָּ֥שֶׂם"
+     },
+     "lexemes": {
+      "o060240250072": "hbo:7760"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Shechem.e.o060240250112",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:25",
+     "words": [
+      "o060240250112"
+     ],
+     "check": {
+      "o060240250112": "שְׁכֶֽם"
+     },
+     "lexemes": {
+      "o060240250112": "hbo:7927a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shechem",
+     "label": {
+      "en": "Shechem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240260021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:26",
+     "words": [
+      "o060240260021"
+     ],
+     "check": {
+      "o060240260021": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060240260021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.Scroll.e.o060240260062",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:26",
+     "words": [
+      "o060240260062"
+     ],
+     "check": {
+      "o060240260062": "סֵ֖פֶר"
+     },
+     "lexemes": {
+      "o060240260062": "hbo:5612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Scroll",
+     "label": {
+      "en": "Scroll"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240260081",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:26",
+     "words": [
+      "o060240260081"
+     ],
+     "check": {
+      "o060240260081": "אֱלֹהִ֑ים"
+     },
+     "lexemes": {
+      "o060240260081": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060240260092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:26",
+     "words": [
+      "o060240260092"
+     ],
+     "check": {
+      "o060240260092": "יִּקַּח֙"
+     },
+     "lexemes": {
+      "o060240260092": "hbo:3947"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060240260122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:26",
+     "words": [
+      "o060240260122"
+     ],
+     "check": {
+      "o060240260122": "יְקִימֶ֣"
+     },
+     "lexemes": {
+      "o060240260122": "hbo:6965"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/flora.Terebinth.e.o060240260152",
+   "motivation": "identifying",
+   "category": [
+    "acai:flora"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:26",
+     "words": [
+      "o060240260152"
+     ],
+     "check": {
+      "o060240260152": "אַלָּ֔ה"
+     },
+     "lexemes": {
+      "o060240260152": "hbo:0427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:flora:Terebinth",
+     "label": {
+      "en": "Terebinth"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240260181",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:26",
+     "words": [
+      "o060240260181"
+     ],
+     "check": {
+      "o060240260181": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060240260181": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240270021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:27",
+     "words": [
+      "o060240270021"
+     ],
+     "check": {
+      "o060240270021": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060240270021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060240270061",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 24:27",
+     "first": "o060240270061",
+     "last": "o060240270273",
+     "check": {
+      "o060240270061": "הִנֵּ֨ה",
+      "o060240270273": "כֶֽם"
+     },
+     "lexemes": {
+      "o060240270061": "hbo:2009",
+      "o060240270273": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240270181",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:27",
+     "words": [
+      "o060240270181"
+     ],
+     "check": {
+      "o060240270181": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060240270181": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240270201",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:27",
+     "words": [
+      "o060240270201"
+     ],
+     "check": {
+      "o060240270201": "דִּבֶּ֖ר"
+     },
+     "lexemes": {
+      "o060240270201": "hbo:1696"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240270272",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:27",
+     "words": [
+      "o060240270272"
+     ],
+     "check": {
+      "o060240270272": "אלֹהֵי"
+     },
+     "lexemes": {
+      "o060240270272": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240280021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:28",
+     "words": [
+      "o060240280021"
+     ],
+     "check": {
+      "o060240280021": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060240280021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240290061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:29",
+     "words": [
+      "o060240290061"
+     ],
+     "check": {
+      "o060240290061": "יְהוֹשֻׁ֥עַ"
+     },
+     "lexemes": {
+      "o060240290061": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Nun.e.o060240290081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:29",
+     "words": [
+      "o060240290081"
+     ],
+     "check": {
+      "o060240290081": "נ֖וּן"
+     },
+     "lexemes": {
+      "o060240290081": "hbo:5126"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Nun",
+     "label": {
+      "en": "Nun"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240290101",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:29",
+     "words": [
+      "o060240290101"
+     ],
+     "check": {
+      "o060240290101": "יְהוָ֑ה"
+     },
+     "lexemes": {
+      "o060240290101": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Timnath-heres.e.o060240300052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:30",
+     "words": [
+      "o060240300052",
+      "o060240300061"
+     ],
+     "check": {
+      "o060240300052": "תִמְנַת",
+      "o060240300061": "סֶ֖רַח"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Timnath-heres",
+     "label": {
+      "en": "Timnath-heres"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Ephraim.e.o060240300091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:30",
+     "words": [
+      "o060240300091"
+     ],
+     "check": {
+      "o060240300091": "אֶפְרָ֑יִם"
+     },
+     "lexemes": {
+      "o060240300091": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Ephraim",
+     "label": {
+      "en": "Tribe of Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Ephraim.e.o060240300091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:30",
+     "words": [
+      "o060240300091"
+     ],
+     "check": {
+      "o060240300091": "אֶפְרָ֑יִם"
+     },
+     "lexemes": {
+      "o060240300091": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Ephraim",
+     "label": {
+      "en": "Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gaash.e.o060240300121",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:30",
+     "words": [
+      "o060240300121"
+     ],
+     "check": {
+      "o060240300121": "גָּֽעַשׁ"
+     },
+     "lexemes": {
+      "o060240300121": "hbo:1608"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gaash",
+     "label": {
+      "en": "Gaash"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240310021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:31",
+     "words": [
+      "o060240310021"
+     ],
+     "check": {
+      "o060240310021": "יִשְׂרָאֵל֙"
+     },
+     "lexemes": {
+      "o060240310021": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240310041",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:31",
+     "words": [
+      "o060240310041"
+     ],
+     "check": {
+      "o060240310041": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060240310041": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240310071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:31",
+     "words": [
+      "o060240310071"
+     ],
+     "check": {
+      "o060240310071": "יְהוֹשֻׁ֑עַ"
+     },
+     "lexemes": {
+      "o060240310071": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060240310151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:31",
+     "words": [
+      "o060240310151"
+     ],
+     "check": {
+      "o060240310151": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060240310151": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060240310211",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:31",
+     "words": [
+      "o060240310211"
+     ],
+     "check": {
+      "o060240310211": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060240310211": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060240310231",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:31",
+     "words": [
+      "o060240310231"
+     ],
+     "check": {
+      "o060240310231": "עָשָׂ֖ה"
+     },
+     "lexemes": {
+      "o060240310231": "hbo:6213"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240310242",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:31",
+     "words": [
+      "o060240310242"
+     ],
+     "check": {
+      "o060240310242": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060240310242": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joseph.10.e.o060240320031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:32",
+     "words": [
+      "o060240320031"
+     ],
+     "check": {
+      "o060240320031": "י֠וֹסֵף"
+     },
+     "lexemes": {
+      "o060240320031": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240320071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:32",
+     "words": [
+      "o060240320071"
+     ],
+     "check": {
+      "o060240320071": "יִשְׂרָאֵ֥ל"
+     },
+     "lexemes": {
+      "o060240320071": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Egypt.e.o060240320082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:32",
+     "words": [
+      "o060240320082"
+     ],
+     "check": {
+      "o060240320082": "מִּצְרַיִם֮"
+     },
+     "lexemes": {
+      "o060240320082": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Egypt",
+     "label": {
+      "en": "Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Shechem.e.o060240320102",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:32",
+     "words": [
+      "o060240320102"
+     ],
+     "check": {
+      "o060240320102": "שְׁכֶם֒"
+     },
+     "lexemes": {
+      "o060240320102": "hbo:7927a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shechem",
+     "label": {
+      "en": "Shechem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060240320151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:32",
+     "words": [
+      "o060240320151"
+     ],
+     "check": {
+      "o060240320151": "יַעֲקֹ֛ב"
+     },
+     "lexemes": {
+      "o060240320151": "hbo:3290"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Hamor.e.o060240320181",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:32",
+     "words": [
+      "o060240320181"
+     ],
+     "check": {
+      "o060240320181": "חֲמ֥וֹר"
+     },
+     "lexemes": {
+      "o060240320181": "hbo:2544"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Hamor",
+     "label": {
+      "en": "Hamor"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Shechem.e.o060240320201",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:32",
+     "words": [
+      "o060240320201"
+     ],
+     "check": {
+      "o060240320201": "שְׁכֶ֖ם"
+     },
+     "lexemes": {
+      "o060240320201": "hbo:7927"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shechem",
+     "label": {
+      "en": "Shechem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.PieceOfMoney.e.o060240320221",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:32",
+     "words": [
+      "o060240320221"
+     ],
+     "check": {
+      "o060240320221": "קְשִׂיטָ֑ה"
+     },
+     "lexemes": {
+      "o060240320221": "hbo:7192"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:PieceOfMoney",
+     "label": {
+      "en": "Piece of Money"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joseph.10.e.o060240320251",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:32",
+     "words": [
+      "o060240320251"
+     ],
+     "check": {
+      "o060240320251": "יוֹסֵ֖ף"
+     },
+     "lexemes": {
+      "o060240320251": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Eleazar.2.e.o060240330012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:33",
+     "words": [
+      "o060240330012"
+     ],
+     "check": {
+      "o060240330012": "אֶלְעָזָ֥ר"
+     },
+     "lexemes": {
+      "o060240330012": "hbo:0499"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Eleazar.2",
+     "label": {
+      "en": "Eleazar (Son of Aaron)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Aaron.e.o060240330031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:33",
+     "words": [
+      "o060240330031"
+     ],
+     "check": {
+      "o060240330031": "אַהֲרֹ֖ן"
+     },
+     "lexemes": {
+      "o060240330031": "hbo:0175"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Aaron",
+     "label": {
+      "en": "Aaron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gibeah.2.e.o060240330072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:33",
+     "words": [
+      "o060240330072"
+     ],
+     "check": {
+      "o060240330072": "גִבְעַת֙"
+     },
+     "lexemes": {
+      "o060240330072": "hbo:1389"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gibeah.2",
+     "label": {
+      "en": "Gibeah (of Phinehas)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Phinehas.e.o060240330081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:33",
+     "words": [
+      "o060240330081"
+     ],
+     "check": {
+      "o060240330081": "פִּֽינְחָ֣ס"
+     },
+     "lexemes": {
+      "o060240330081": "hbo:6372"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Phinehas",
+     "label": {
+      "en": "Phinehas"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gibeah.2.s.o060240330111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:33",
+     "words": [
+      "o060240330111"
+     ],
+     "check": {
+      "o060240330111": "נִתַּן"
+     },
+     "lexemes": {
+      "o060240330111": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gibeah.2",
+     "label": {
+      "en": "Gibeah (of Phinehas)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Ephraim.e.o060240330141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:33",
+     "words": [
+      "o060240330141"
+     ],
+     "check": {
+      "o060240330141": "אֶפְרָֽיִם"
+     },
+     "lexemes": {
+      "o060240330141": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Ephraim",
+     "label": {
+      "en": "Tribe of Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Ephraim.e.o060240330141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 24:33",
+     "words": [
+      "o060240330141"
+     ],
+     "check": {
+      "o060240330141": "אֶפְרָֽיִם"
+     },
+     "lexemes": {
+      "o060240330141": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Ephraim",
+     "label": {
+      "en": "Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  }
+ ]
+}

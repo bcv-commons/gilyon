@@ -1,0 +1,3237 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/acai/jos014.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "ACAI entities in JOS 14",
+  "description": "The people, places, groups, deities, animals, plants and objects of JOS as the ACAI Biblical Entity Data identifies them, converted to Gilyon. Each annotation is one instance in the source and points at the same Hebrew words, by the same MACULA identifiers; nothing was derived. `source.field` names the list of the ACAI record the instance comes from: `explicit_instances` (the entity is named), `pronominal_referents` (a pronoun refers to it), `subject_referents` (it is the subject of this verb) or `speeches` (it speaks these words). The entity is in `links`, by its ACAI identifier, with its English label. Changes from the original: only the primary record of each entity is used; the key terms are left out; descriptions, relations between entities, coordinates and labels in other languages are not included; a word identifier that the pinned Hebrew text does not have is left out, and its instance is then anchored to the verse. Source: https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "ACAI Biblical Entity Data, copyright 2025 Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "ACAI Biblical Entity Data",
+   "url": "https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+   "date": "2026-12-08"
+  },
+  "generator": {
+   "name": "tools/convert_acai.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-09T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060140010051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:1",
+     "words": [
+      "o060140010051"
+     ],
+     "check": {
+      "o060140010051": "יִשְׂרָאֵ֖ל"
+     },
+     "lexemes": {
+      "o060140010051": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Canaan.e.o060140010071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:1",
+     "words": [
+      "o060140010071"
+     ],
+     "check": {
+      "o060140010071": "כְּנָ֑עַן"
+     },
+     "lexemes": {
+      "o060140010071": "hbo:3667"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Canaan",
+     "label": {
+      "en": "Canaan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Eleazar.2.e.o060140010111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:1",
+     "words": [
+      "o060140010111"
+     ],
+     "check": {
+      "o060140010111": "אֶלְעָזָ֤ר"
+     },
+     "lexemes": {
+      "o060140010111": "hbo:0499"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Eleazar.2",
+     "label": {
+      "en": "Eleazar (Son of Aaron)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060140010132",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:1",
+     "words": [
+      "o060140010132"
+     ],
+     "check": {
+      "o060140010132": "יהוֹשֻׁ֣עַ"
+     },
+     "lexemes": {
+      "o060140010132": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Nun.e.o060140010151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:1",
+     "words": [
+      "o060140010151"
+     ],
+     "check": {
+      "o060140010151": "נ֔וּן"
+     },
+     "lexemes": {
+      "o060140010151": "hbo:5126"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Nun",
+     "label": {
+      "en": "Nun"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060140010201",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:1",
+     "words": [
+      "o060140010201"
+     ],
+     "check": {
+      "o060140010201": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060140010201": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140020051",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:2",
+     "words": [
+      "o060140020051"
+     ],
+     "check": {
+      "o060140020051": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060140020051": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.e.o060140020071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:2",
+     "words": [
+      "o060140020071"
+     ],
+     "check": {
+      "o060140020071": "מֹשֶׁ֔ה"
+     },
+     "lexemes": {
+      "o060140020071": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.e.o060140030031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:3",
+     "words": [
+      "o060140030031"
+     ],
+     "check": {
+      "o060140030031": "מֹשֶׁ֜ה"
+     },
+     "lexemes": {
+      "o060140030031": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jordan.e.o060140030102",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:3",
+     "words": [
+      "o060140030102"
+     ],
+     "check": {
+      "o060140030102": "יַּרְדֵּ֑ן"
+     },
+     "lexemes": {
+      "o060140030102": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jordan",
+     "label": {
+      "en": "Jordan River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Levi.e.o060140030113",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:3",
+     "words": [
+      "o060140030113"
+     ],
+     "check": {
+      "o060140030113": "לְוִיִּ֔ם"
+     },
+     "lexemes": {
+      "o060140030113": "hbo:3881"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Levi",
+     "label": {
+      "en": "Tribe of Levi"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Levi.3.e.o060140030113",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:3",
+     "words": [
+      "o060140030113"
+     ],
+     "check": {
+      "o060140030113": "לְוִיִּ֔ם"
+     },
+     "lexemes": {
+      "o060140030113": "hbo:3881"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Levi.3",
+     "label": {
+      "en": "Levi"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.s.o060140030131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:3",
+     "words": [
+      "o060140030131"
+     ],
+     "check": {
+      "o060140030131": "נָתַ֥ן"
+     },
+     "lexemes": {
+      "o060140030131": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joseph.10.e.o060140040041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:4",
+     "words": [
+      "o060140040041"
+     ],
+     "check": {
+      "o060140040041": "יוֹסֵ֛ף"
+     },
+     "lexemes": {
+      "o060140040041": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Manasseh.e.o060140040071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:4",
+     "words": [
+      "o060140040071"
+     ],
+     "check": {
+      "o060140040071": "מְנַשֶּׁ֣ה"
+     },
+     "lexemes": {
+      "o060140040071": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Manasseh",
+     "label": {
+      "en": "Tribe of Manasseh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Manasseh.e.o060140040071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:4",
+     "words": [
+      "o060140040071"
+     ],
+     "check": {
+      "o060140040071": "מְנַשֶּׁ֣ה"
+     },
+     "lexemes": {
+      "o060140040071": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Manasseh",
+     "label": {
+      "en": "Manasseh (Son of Joseph)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Ephraim.e.o060140040082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:4",
+     "words": [
+      "o060140040082"
+     ],
+     "check": {
+      "o060140040082": "אֶפְרָ֑יִם"
+     },
+     "lexemes": {
+      "o060140040082": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Ephraim",
+     "label": {
+      "en": "Tribe of Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Ephraim.e.o060140040082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:4",
+     "words": [
+      "o060140040082"
+     ],
+     "check": {
+      "o060140040082": "אֶפְרָ֑יִם"
+     },
+     "lexemes": {
+      "o060140040082": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Ephraim",
+     "label": {
+      "en": "Ephraim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Levi.e.o060140040122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:4",
+     "words": [
+      "o060140040122"
+     ],
+     "check": {
+      "o060140040122": "לְוִיִּ֜ם"
+     },
+     "lexemes": {
+      "o060140040122": "hbo:3881"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Levi",
+     "label": {
+      "en": "Tribe of Levi"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Levi.3.e.o060140040122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:4",
+     "words": [
+      "o060140040122"
+     ],
+     "check": {
+      "o060140040122": "לְוִיִּ֜ם"
+     },
+     "lexemes": {
+      "o060140040122": "hbo:3881"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Levi.3",
+     "label": {
+      "en": "Levi"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140050031",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:5",
+     "words": [
+      "o060140050031"
+     ],
+     "check": {
+      "o060140050031": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060140050031": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.e.o060140050051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:5",
+     "words": [
+      "o060140050051"
+     ],
+     "check": {
+      "o060140050051": "מֹשֶׁ֔ה"
+     },
+     "lexemes": {
+      "o060140050051": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060140050091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:5",
+     "words": [
+      "o060140050091"
+     ],
+     "check": {
+      "o060140050091": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060140050091": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Judah.e.o060140060031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060031"
+     ],
+     "check": {
+      "o060140060031": "יְהוּדָ֤ה"
+     },
+     "lexemes": {
+      "o060140060031": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Judah",
+     "label": {
+      "en": "Tribe of Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Judah.4.e.o060140060031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060031"
+     ],
+     "check": {
+      "o060140060031": "יְהוּדָ֤ה"
+     },
+     "lexemes": {
+      "o060140060031": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Judah.4",
+     "label": {
+      "en": "Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060140060051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060051"
+     ],
+     "check": {
+      "o060140060051": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060140060051": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gilgal.2.e.o060140060062",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060062"
+     ],
+     "check": {
+      "o060140060062": "גִּלְגָּ֔ל"
+     },
+     "lexemes": {
+      "o060140060062": "hbo:1537"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gilgal.2",
+     "label": {
+      "en": "Gilgal (near Shechem)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.e.o060140060091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060091"
+     ],
+     "check": {
+      "o060140060091": "כָּלֵ֥ב"
+     },
+     "lexemes": {
+      "o060140060091": "hbo:3612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Jephunneh.e.o060140060111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060111"
+     ],
+     "check": {
+      "o060140060111": "יְפֻנֶּ֖ה"
+     },
+     "lexemes": {
+      "o060140060111": "hbo:3312"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Jephunneh",
+     "label": {
+      "en": "Jephunneh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Kenaz.e.o060140060122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060122"
+     ],
+     "check": {
+      "o060140060122": "קְּנִזִּ֑י"
+     },
+     "lexemes": {
+      "o060140060122": "hbo:7074"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Kenaz",
+     "label": {
+      "en": "Kenizzites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Kenaz.3.e.o060140060122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060122"
+     ],
+     "check": {
+      "o060140060122": "קְּנִזִּ֑י"
+     },
+     "lexemes": {
+      "o060140060122": "hbo:7074"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Kenaz.3",
+     "label": {
+      "en": "Kenaz"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.q.o060140060131",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 14:6-12",
+     "first": "o060140060131",
+     "last": "o060140120291",
+     "check": {
+      "o060140060131": "אַתָּ֣ה",
+      "o060140120291": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060140060131": "hbo:0859",
+      "o060140120291": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.p.o060140060131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060131"
+     ],
+     "check": {
+      "o060140060131": "אַתָּ֣ה"
+     },
+     "lexemes": {
+      "o060140060131": "hbo:0859"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140060191",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060191"
+     ],
+     "check": {
+      "o060140060191": "יְהוָ֜ה"
+     },
+     "lexemes": {
+      "o060140060191": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.e.o060140060211",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060211"
+     ],
+     "check": {
+      "o060140060211": "מֹשֶׁ֣ה"
+     },
+     "lexemes": {
+      "o060140060211": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140060232",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060232"
+     ],
+     "check": {
+      "o060140060232": "אֱלֹהִ֗ים"
+     },
+     "lexemes": {
+      "o060140060232": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kadesh-barnea.e.o060140060282",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:6",
+     "words": [
+      "o060140060282",
+      "o060140060291"
+     ],
+     "check": {
+      "o060140060282": "קָדֵ֥שׁ",
+      "o060140060291": "בַּרְנֵֽעַ"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kadesh-barnea",
+     "label": {
+      "en": "Kadesh-barnea"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.p.o060140070041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:7",
+     "words": [
+      "o060140070041"
+     ],
+     "check": {
+      "o060140070041": "אָנֹכִ֗י"
+     },
+     "lexemes": {
+      "o060140070041": "hbo:0595"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.e.o060140070061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:7",
+     "words": [
+      "o060140070061"
+     ],
+     "check": {
+      "o060140070061": "מֹשֶׁ֨ה"
+     },
+     "lexemes": {
+      "o060140070061": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140070081",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:7",
+     "words": [
+      "o060140070081"
+     ],
+     "check": {
+      "o060140070081": "יְהוָ֥ה"
+     },
+     "lexemes": {
+      "o060140070081": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kadesh-barnea.e.o060140070102",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:7",
+     "words": [
+      "o060140070102",
+      "o060140070111"
+     ],
+     "check": {
+      "o060140070102": "קָּדֵ֥שׁ",
+      "o060140070111": "בַּרְנֵ֖עַ"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kadesh-barnea",
+     "label": {
+      "en": "Kadesh-barnea"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060140070122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:7",
+     "words": [
+      "o060140070122"
+     ],
+     "check": {
+      "o060140070122": "רַגֵּ֣ל"
+     },
+     "lexemes": {
+      "o060140070122": "hbo:7270"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060140070152",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:7",
+     "words": [
+      "o060140070152"
+     ],
+     "check": {
+      "o060140070152": "אָשֵׁ֤ב"
+     },
+     "lexemes": {
+      "o060140070152": "hbo:7725"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.p.o060140080092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:8",
+     "words": [
+      "o060140080092"
+     ],
+     "check": {
+      "o060140080092": "אָנֹכִ֣י"
+     },
+     "lexemes": {
+      "o060140080092": "hbo:0595"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140080121",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:8",
+     "words": [
+      "o060140080121",
+      "o060140080131"
+     ],
+     "check": {
+      "o060140080121": "יְהוָ֥ה",
+      "o060140080131": "אֱלֹהָֽ"
+     },
+     "lexemes": {
+      "o060140080121": "hbo:3068",
+      "o060140080131": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.e.o060140090021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:9",
+     "words": [
+      "o060140090021"
+     ],
+     "check": {
+      "o060140090021": "מֹשֶׁ֗ה"
+     },
+     "lexemes": {
+      "o060140090021": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.s.o060140090052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:9",
+     "words": [
+      "o060140090052"
+     ],
+     "check": {
+      "o060140090052": "אמֹר֒"
+     },
+     "lexemes": {
+      "o060140090052": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060140090201",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:9",
+     "words": [
+      "o060140090201"
+     ],
+     "check": {
+      "o060140090201": "מִלֵּ֔אתָ"
+     },
+     "lexemes": {
+      "o060140090201": "hbo:4390"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140090221",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:9",
+     "words": [
+      "o060140090221",
+      "o060140090231"
+     ],
+     "check": {
+      "o060140090221": "יְהוָ֥ה",
+      "o060140090231": "אֱלֹהָֽ"
+     },
+     "lexemes": {
+      "o060140090221": "hbo:3068",
+      "o060140090231": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140100041",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:10",
+     "words": [
+      "o060140100041"
+     ],
+     "check": {
+      "o060140100041": "יְהוָ֣ה"
+     },
+     "lexemes": {
+      "o060140100041": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060140100071",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:10",
+     "words": [
+      "o060140100071"
+     ],
+     "check": {
+      "o060140100071": "דִּבֵּר֒"
+     },
+     "lexemes": {
+      "o060140100071": "hbo:1696"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140100141",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:10",
+     "words": [
+      "o060140100141"
+     ],
+     "check": {
+      "o060140100141": "יְהוָ֜ה"
+     },
+     "lexemes": {
+      "o060140100141": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.e.o060140100191",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:10",
+     "words": [
+      "o060140100191"
+     ],
+     "check": {
+      "o060140100191": "מֹשֶׁ֔ה"
+     },
+     "lexemes": {
+      "o060140100191": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060140100221",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:10",
+     "words": [
+      "o060140100221"
+     ],
+     "check": {
+      "o060140100221": "יִשְׂרָאֵ֖ל"
+     },
+     "lexemes": {
+      "o060140100221": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.p.o060140100261",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:10",
+     "words": [
+      "o060140100261"
+     ],
+     "check": {
+      "o060140100261": "אָנֹכִ֣י"
+     },
+     "lexemes": {
+      "o060140100261": "hbo:0595"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Moses.e.o060140110081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:11",
+     "words": [
+      "o060140110081"
+     ],
+     "check": {
+      "o060140110081": "מֹשֶׁ֔ה"
+     },
+     "lexemes": {
+      "o060140110081": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060140110143",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:11",
+     "words": [
+      "o060140110143"
+     ],
+     "check": {
+      "o060140110143": "צֵ֥את"
+     },
+     "lexemes": {
+      "o060140110143": "hbo:3318"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060140110153",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:11",
+     "words": [
+      "o060140110153"
+     ],
+     "check": {
+      "o060140110153": "בֽוֹא"
+     },
+     "lexemes": {
+      "o060140110153": "hbo:0935"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060140120021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:12",
+     "words": [
+      "o060140120021"
+     ],
+     "check": {
+      "o060140120021": "תְּנָ"
+     },
+     "lexemes": {
+      "o060140120021": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140120091",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:12",
+     "words": [
+      "o060140120091"
+     ],
+     "check": {
+      "o060140120091": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060140120091": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.p.o060140120131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:12",
+     "words": [
+      "o060140120131"
+     ],
+     "check": {
+      "o060140120131": "אַתָּֽה"
+     },
+     "lexemes": {
+      "o060140120131": "hbo:0859"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Anak.e.o060140120181",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:12",
+     "words": [
+      "o060140120181"
+     ],
+     "check": {
+      "o060140120181": "עֲנָקִ֣ים"
+     },
+     "lexemes": {
+      "o060140120181": "hbo:6062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Anak",
+     "label": {
+      "en": "Anakim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Anak.e.o060140120181",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:12",
+     "words": [
+      "o060140120181"
+     ],
+     "check": {
+      "o060140120181": "עֲנָקִ֣ים"
+     },
+     "lexemes": {
+      "o060140120181": "hbo:6062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Anak",
+     "label": {
+      "en": "Anak"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140120241",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:12",
+     "words": [
+      "o060140120241"
+     ],
+     "check": {
+      "o060140120241": "יְהוָ֤ה"
+     },
+     "lexemes": {
+      "o060140120241": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060140120262",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:12",
+     "words": [
+      "o060140120262"
+     ],
+     "check": {
+      "o060140120262": "ה֣וֹרַשְׁתִּ֔י"
+     },
+     "lexemes": {
+      "o060140120262": "hbo:3423"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140120291",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:12",
+     "words": [
+      "o060140120291"
+     ],
+     "check": {
+      "o060140120291": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060140120291": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060140130021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:13",
+     "words": [
+      "o060140130021"
+     ],
+     "check": {
+      "o060140130021": "יְהוֹשֻׁ֑עַ"
+     },
+     "lexemes": {
+      "o060140130021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060140130032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:13",
+     "words": [
+      "o060140130032"
+     ],
+     "check": {
+      "o060140130032": "יִּתֵּ֧ן"
+     },
+     "lexemes": {
+      "o060140130032": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.e.o060140130051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:13",
+     "words": [
+      "o060140130051"
+     ],
+     "check": {
+      "o060140130051": "חֶבְר֛וֹן"
+     },
+     "lexemes": {
+      "o060140130051": "hbo:2275"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.e.o060140130062",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:13",
+     "words": [
+      "o060140130062"
+     ],
+     "check": {
+      "o060140130062": "כָלֵ֥ב"
+     },
+     "lexemes": {
+      "o060140130062": "hbo:3612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Jephunneh.e.o060140130081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:13",
+     "words": [
+      "o060140130081"
+     ],
+     "check": {
+      "o060140130081": "יְפֻנֶּ֖ה"
+     },
+     "lexemes": {
+      "o060140130081": "hbo:3312"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Jephunneh",
+     "label": {
+      "en": "Jephunneh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.e.o060140140041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:14",
+     "words": [
+      "o060140140041"
+     ],
+     "check": {
+      "o060140140041": "חֶ֠בְרוֹן"
+     },
+     "lexemes": {
+      "o060140140041": "hbo:2275"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.e.o060140140052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:14",
+     "words": [
+      "o060140140052"
+     ],
+     "check": {
+      "o060140140052": "כָלֵ֨ב"
+     },
+     "lexemes": {
+      "o060140140052": "hbo:3612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Jephunneh.e.o060140140071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:14",
+     "words": [
+      "o060140140071"
+     ],
+     "check": {
+      "o060140140071": "יְפֻנֶּ֤ה"
+     },
+     "lexemes": {
+      "o060140140071": "hbo:3312"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Jephunneh",
+     "label": {
+      "en": "Jephunneh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Kenaz.e.o060140140082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:14",
+     "words": [
+      "o060140140082"
+     ],
+     "check": {
+      "o060140140082": "קְּנִזִּי֙"
+     },
+     "lexemes": {
+      "o060140140082": "hbo:7074"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Kenaz",
+     "label": {
+      "en": "Kenizzites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Kenaz.3.e.o060140140082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:14",
+     "words": [
+      "o060140140082"
+     ],
+     "check": {
+      "o060140140082": "קְּנִזִּי֙"
+     },
+     "lexemes": {
+      "o060140140082": "hbo:7074"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Kenaz.3",
+     "label": {
+      "en": "Kenaz"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060140140151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:14",
+     "words": [
+      "o060140140151"
+     ],
+     "check": {
+      "o060140140151": "מִלֵּ֔א"
+     },
+     "lexemes": {
+      "o060140140151": "hbo:4390"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060140140171",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:14",
+     "words": [
+      "o060140140171",
+      "o060140140181"
+     ],
+     "check": {
+      "o060140140171": "יְהוָ֖ה",
+      "o060140140181": "אֱלֹהֵ֥י"
+     },
+     "lexemes": {
+      "o060140140171": "hbo:3068",
+      "o060140140181": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060140140191",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:14",
+     "words": [
+      "o060140140191"
+     ],
+     "check": {
+      "o060140140191": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060140140191": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.e.o060140150021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:15",
+     "words": [
+      "o060140150021"
+     ],
+     "check": {
+      "o060140150021": "חֶבְר֤וֹן"
+     },
+     "lexemes": {
+      "o060140150021": "hbo:2275"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.e.o060140150041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:15",
+     "words": [
+      "o060140150041",
+      "o060140150051"
+     ],
+     "check": {
+      "o060140150041": "קִרְיַ֣ת",
+      "o060140150051": "אַרְבַּ֔ע"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Anak.e.o060140150082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:15",
+     "words": [
+      "o060140150082"
+     ],
+     "check": {
+      "o060140150082": "עֲנָקִ֖ים"
+     },
+     "lexemes": {
+      "o060140150082": "hbo:6062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Anak",
+     "label": {
+      "en": "Anakim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Anak.e.o060140150082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:15",
+     "words": [
+      "o060140150082"
+     ],
+     "check": {
+      "o060140150082": "עֲנָקִ֖ים"
+     },
+     "lexemes": {
+      "o060140150082": "hbo:6062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Anak",
+     "label": {
+      "en": "Anak"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.p.o060140150091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 14:15",
+     "words": [
+      "o060140150091"
+     ],
+     "check": {
+      "o060140150091": "ה֑וּא"
+     },
+     "lexemes": {
+      "o060140150091": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  }
+ ]
+}

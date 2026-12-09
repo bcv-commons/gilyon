@@ -321,7 +321,78 @@ written/read variant. Nothing below is decided.
   This was looked at, not measured against a reference. A note on a
   conjunction or an article lands on the nearest content word (§14).
 
-## 24. Not yet verified
+## 24. Findings from converting cross references and entity data
+
+Two more sources were converted for Joshua: the Treasury of Scripture
+Knowledge (`tools/convert_tsk.py`, collection `collections/eng_tsk/`) and the
+ACAI entity data (`tools/convert_acai.py`, collection `collections/acai/`).
+One rule of the specification was changed for them; the rest is not decided.
+
+- **An annotation whose content is its links needed a body.** §6.1 required
+  a body of everything but a highlight and a structure, while §10.1 says
+  that the entity of an `identifying` annotation and the other end of a
+  `linking` one are in `links`, and that the category of a `classifying` one
+  is in `category`. §6.1 now exempts those three when the links, or the
+  category, are present. This is a change to a requirement, made in the
+  drafting session and not reviewed. A collection can now have wording for
+  some of its annotations only.
+- **Words quoted from a translation.** The Treasury hangs its references on
+  words of the King James Version. Of 1,240 such groups in Joshua, 1,156 were
+  anchored through a machine word alignment of a printing of that version.
+  66 quotations are not in the verse of the printing used, and for 18 the
+  alignment links nothing. A second witness, the same version tagged with
+  Strong's numbers, agrees exactly for 806 anchors, in part for 169 and not
+  at all for 139. None of this was measured against anchors chosen by a
+  person.
+- **A quotation that is only a catchword.** Many groups quote the opening
+  words of a clause ("There shall", "I will not") and mean the clause. The
+  anchor covers the quoted words only. Most of the 139 disagreements are of
+  this kind.
+- **The quoted words are kept** in `source.quote`. They are words of a
+  translation, without a position in it, so §1.4 is kept; but they are what
+  a reader of the Treasury looks for, and the specification has no member
+  for them.
+- **Licence of anchors found through an alignment.** The Treasury is in the
+  public domain. Its anchors here rest on an alignment under CC BY 4.0, so
+  the collection is published under CC BY 4.0 with that credit. Whether an
+  anchor found through licensed data carries that licence is the same
+  question as for the first collection, and is open. The second witness is
+  distributed under the GPL; it decided grades, not anchors.
+- **One link per reference.** A list such as "Heb 3:5,6; 7:23,24" becomes
+  four links, since a reference names one verse or one range (Appendix B).
+  Joshua has 5,181. The references follow the verse numbering of the King
+  James Version; each link names a reference text with that numbering.
+- **Chapter summaries.** The Treasury opens each chapter with a list of its
+  sections. Each item is given as an annotation on its verses with the
+  section's title as wording. There is no category for a heading or an
+  outline, and the structures of §12 have none either.
+- **Nothing can be said about an entity itself.** ACAI describes each
+  entity, relates entities to each other, gives coordinates, and has labels
+  in twenty languages. An annotation needs a target in the text, and an
+  entity is not one. The conversion therefore holds the instances only, each
+  with the entity's identifier and English label, repeated on every
+  instance. A selector for an entity, as `Lexeme` is for a word of the
+  dictionary, would give descriptions a place and let them be translated as
+  bodies are.
+- **Kinds of entity.** `gilyon:entity` has person, place, group and event.
+  The source also has deities, animals, plants and objects; they are given
+  with a vocabulary of their own (`acai:deity`).
+- **Status of anchors taken over.** The instances are marked `authored`,
+  because the source names these very words. How the source came to name
+  them, by hand or by software, is not known here, and the status does not
+  say.
+- **Identifiers the pinned text lacks.** Two word identifiers of the source
+  are not in the word table used (the hidden article of §23). Their instance
+  is anchored to the verse.
+- **Greek.** ACAI names New Testament words by the identifiers of MACULA
+  Greek SBLGNT; the default Greek base text here is Nestle 1904 (§2). No New
+  Testament book was converted.
+- **The example script uses a frozen alignment.** `show_in_edition` reads
+  bcv-commons/compact-alignments, which gets no further updates. Its
+  successor, part-alignments, also links function words, which would remove
+  the nearest-content-word step (§14).
+
+## 25. Not yet verified
 
 - The status of the USFM Scripture Referencing Standard: its file says 1.0,
   its roadmap says "In Discussion".

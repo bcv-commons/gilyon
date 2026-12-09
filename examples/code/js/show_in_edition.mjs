@@ -178,6 +178,22 @@ function place(selector, aligned) {
 }
 
 /** The first line of a note, for a one-line listing. */
+/** What the annotation links to (spec §11): an entity, or Scripture references. */
+function linked(ann, limit = 6) {
+  const out = [];
+  for (const rel of new Set((ann.links || []).map((link) => link.rel))) {
+    const ends = ann.links.filter((link) => link.rel === rel).map((link) => {
+      let label = link.label;
+      if (label && typeof label === 'object') label = label.en || Object.values(label)[0];
+      const end = link.entity || link.url || link.target?.selector?.ref || '';
+      return label ? `${label} (${end})` : end;
+    });
+    const more = ends.length > limit ? ` and ${ends.length - limit} more` : '';
+    out.push(`${rel}: ${ends.slice(0, limit).join('; ')}${more}`);
+  }
+  return out;
+}
+
 function short(value, limit = 200) {
   const line = (value.split('\n').map((ln) => ln.trim()).find((ln) => ln) || '').replace(/^[# ]+|[# ]+$/g, '').trim();
   if (line.length <= limit) return line;
@@ -238,7 +254,8 @@ for (const ann of annotations) {
   for (const target of gilyon.targets(ann)) {
     const selector = target.selector || {};
     const [where, position, how] = place(selector, aligned);
-    const wording = (ann.body || []).map((b) => short(b.value)).join(' / ') || '(no wording published)';
+    const wording = [...(ann.body || []).map((b) => short(b.value)), ...linked(ann)].join(' / ')
+      || '(no wording published)';
     const status = target.anchoring?.status ?? '';
     if (where === null) { elsewhere.push(`${how}: ${wording}`); continue; }
     const [c, v] = editionPlace(vmap, book, ...where);

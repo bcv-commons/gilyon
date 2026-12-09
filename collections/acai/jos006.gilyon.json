@@ -1,0 +1,4190 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/acai/jos006.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "ACAI entities in JOS 6",
+  "description": "The people, places, groups, deities, animals, plants and objects of JOS as the ACAI Biblical Entity Data identifies them, converted to Gilyon. Each annotation is one instance in the source and points at the same Hebrew words, by the same MACULA identifiers; nothing was derived. `source.field` names the list of the ACAI record the instance comes from: `explicit_instances` (the entity is named), `pronominal_referents` (a pronoun refers to it), `subject_referents` (it is the subject of this verb) or `speeches` (it speaks these words). The entity is in `links`, by its ACAI identifier, with its English label. Changes from the original: only the primary record of each entity is used; the key terms are left out; descriptions, relations between entities, coordinates and labels in other languages are not included; a word identifier that the pinned Hebrew text does not have is left out, and its instance is then anchored to the verse. Source: https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "ACAI Biblical Entity Data, copyright 2025 Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "ACAI Biblical Entity Data",
+   "url": "https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+   "date": "2026-12-08"
+  },
+  "generator": {
+   "name": "tools/convert_acai.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-09T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060060010012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:1",
+     "words": [
+      "o060060010012"
+     ],
+     "check": {
+      "o060060010012": "ירִיחוֹ֙"
+     },
+     "lexemes": {
+      "o060060010012": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060060010061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:1",
+     "words": [
+      "o060060010061"
+     ],
+     "check": {
+      "o060060010061": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060060010061": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060020021",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:2",
+     "words": [
+      "o060060020021"
+     ],
+     "check": {
+      "o060060020021": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060060020021": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060020041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:2",
+     "words": [
+      "o060060020041"
+     ],
+     "check": {
+      "o060060020041": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060060020041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.q.o060060020051",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 6:2-5",
+     "first": "o060060020051",
+     "last": "o060060050221",
+     "check": {
+      "o060060020051": "רְאֵה֙",
+      "o060060050221": "נֶגְדּֽ"
+     },
+     "lexemes": {
+      "o060060020051": "hbo:7200",
+      "o060060050221": "hbo:5048"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060020051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:2",
+     "words": [
+      "o060060020051"
+     ],
+     "check": {
+      "o060060020051": "רְאֵה֙"
+     },
+     "lexemes": {
+      "o060060020051": "hbo:7200"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.s.o060060020061",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:2",
+     "words": [
+      "o060060020061"
+     ],
+     "check": {
+      "o060060020061": "נָתַ֣תִּי"
+     },
+     "lexemes": {
+      "o060060020061": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060060020091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:2",
+     "words": [
+      "o060060020091"
+     ],
+     "check": {
+      "o060060020091": "יְרִיח֖וֹ"
+     },
+     "lexemes": {
+      "o060060020091": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060030012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:3",
+     "words": [
+      "o060060030012"
+     ],
+     "check": {
+      "o060060030012": "סַבֹּתֶ֣ם"
+     },
+     "lexemes": {
+      "o060060030012": "hbo:5437"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060030071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:3",
+     "words": [
+      "o060060030071"
+     ],
+     "check": {
+      "o060060030071": "הַקֵּ֥יף"
+     },
+     "lexemes": {
+      "o060060030071": "hbo:5362a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060030131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:3",
+     "words": [
+      "o060060030131"
+     ],
+     "check": {
+      "o060060030131": "תַעֲשֶׂ֖ה"
+     },
+     "lexemes": {
+      "o060060030131": "hbo:6213"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060040051",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:4",
+     "words": [
+      "o060060040051"
+     ],
+     "check": {
+      "o060060040051": "שׁוֹפְר֤וֹת"
+     },
+     "lexemes": {
+      "o060060040051": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060040062",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:4",
+     "words": [
+      "o060060040062"
+     ],
+     "check": {
+      "o060060040062": "יּֽוֹבְלִים֙"
+     },
+     "lexemes": {
+      "o060060040062": "hbo:3104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060040082",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:4",
+     "words": [
+      "o060060040082"
+     ],
+     "check": {
+      "o060060040082": "אָר֔וֹן"
+     },
+     "lexemes": {
+      "o060060040082": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060040111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:4",
+     "words": [
+      "o060060040111"
+     ],
+     "check": {
+      "o060060040111": "תָּסֹ֥בּוּ"
+     },
+     "lexemes": {
+      "o060060040111": "hbo:5437"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060040182",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:4",
+     "words": [
+      "o060060040182"
+     ],
+     "check": {
+      "o060060040182": "שּׁוֹפָרֽוֹת"
+     },
+     "lexemes": {
+      "o060060040182": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060050032",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:5",
+     "words": [
+      "o060060050032"
+     ],
+     "check": {
+      "o060060050032": "קֶ֣רֶן"
+     },
+     "lexemes": {
+      "o060060050032": "hbo:7161"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060050042",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:5",
+     "words": [
+      "o060060050042"
+     ],
+     "check": {
+      "o060060050042": "יּוֹבֵ֗ל"
+     },
+     "lexemes": {
+      "o060060050042": "hbo:3104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060050092",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:5",
+     "words": [
+      "o060060050092"
+     ],
+     "check": {
+      "o060060050092": "שּׁוֹפָ֔ר"
+     },
+     "lexemes": {
+      "o060060050092": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060060021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:6",
+     "words": [
+      "o060060060021"
+     ],
+     "check": {
+      "o060060060021": "יְהוֹשֻׁ֤עַ"
+     },
+     "lexemes": {
+      "o060060060021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Nun.e.o060060060041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:6",
+     "words": [
+      "o060060060041"
+     ],
+     "check": {
+      "o060060060041": "נוּן֙"
+     },
+     "lexemes": {
+      "o060060060041": "hbo:5126"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Nun",
+     "label": {
+      "en": "Nun"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060060072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:6",
+     "words": [
+      "o060060060072"
+     ],
+     "check": {
+      "o060060060072": "יֹּ֣אמֶר"
+     },
+     "lexemes": {
+      "o060060060072": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060060060091",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 6:6",
+     "first": "o060060060091",
+     "last": "o060060060211",
+     "check": {
+      "o060060060091": "שְׂא֖וּ",
+      "o060060060211": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060060060091": "hbo:5375",
+      "o060060060211": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060060111",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:6",
+     "words": [
+      "o060060060111"
+     ],
+     "check": {
+      "o060060060111": "אֲר֣וֹן"
+     },
+     "lexemes": {
+      "o060060060111": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060060171",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:6",
+     "words": [
+      "o060060060171"
+     ],
+     "check": {
+      "o060060060171": "שֽׁוֹפְרוֹת֙"
+     },
+     "lexemes": {
+      "o060060060171": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060060181",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:6",
+     "words": [
+      "o060060060181"
+     ],
+     "check": {
+      "o060060060181": "יוֹבְלִ֔ים"
+     },
+     "lexemes": {
+      "o060060060181": "hbo:3104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060060201",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:6",
+     "words": [
+      "o060060060201"
+     ],
+     "check": {
+      "o060060060201": "אֲר֥וֹן"
+     },
+     "lexemes": {
+      "o060060060201": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060060211",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:6",
+     "words": [
+      "o060060060211"
+     ],
+     "check": {
+      "o060060060211": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060060060211": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060070022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:7",
+     "words": [
+      "o060060070022"
+     ],
+     "check": {
+      "o060060070022": "יֹּ֨אמֶר֙"
+     },
+     "lexemes": {
+      "o060060070022": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060060070051",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 6:7",
+     "first": "o060060070051",
+     "last": "o060060070131",
+     "check": {
+      "o060060070051": "עִבְר֖וּ",
+      "o060060070131": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060060070051": "hbo:5674",
+      "o060060070131": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060070121",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:7",
+     "words": [
+      "o060060070121"
+     ],
+     "check": {
+      "o060060070121": "אֲר֥וֹן"
+     },
+     "lexemes": {
+      "o060060070121": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060070131",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:7",
+     "words": [
+      "o060060070131"
+     ],
+     "check": {
+      "o060060070131": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060060070131": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060080031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:8",
+     "words": [
+      "o060060080031"
+     ],
+     "check": {
+      "o060060080031": "יְהוֹשֻׁעַ֮"
+     },
+     "lexemes": {
+      "o060060080031": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060080101",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:8",
+     "words": [
+      "o060060080101"
+     ],
+     "check": {
+      "o060060080101": "שׁוֹפְר֤וֹת"
+     },
+     "lexemes": {
+      "o060060080101": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060080112",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:8",
+     "words": [
+      "o060060080112"
+     ],
+     "check": {
+      "o060060080112": "יּֽוֹבְלִים֙"
+     },
+     "lexemes": {
+      "o060060080112": "hbo:3104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060080131",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:8",
+     "words": [
+      "o060060080131"
+     ],
+     "check": {
+      "o060060080131": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060060080131": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060080162",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:8",
+     "words": [
+      "o060060080162"
+     ],
+     "check": {
+      "o060060080162": "שּֽׁוֹפָר֑וֹת"
+     },
+     "lexemes": {
+      "o060060080162": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060080172",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:8",
+     "words": [
+      "o060060080172"
+     ],
+     "check": {
+      "o060060080172": "אֲרוֹן֙"
+     },
+     "lexemes": {
+      "o060060080172": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060080191",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:8",
+     "words": [
+      "o060060080191"
+     ],
+     "check": {
+      "o060060080191": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060060080191": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060090072",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:9",
+     "words": [
+      "o060060090072"
+     ],
+     "check": {
+      "o060060090072": "שּֽׁוֹפָר֑וֹת"
+     },
+     "lexemes": {
+      "o060060090072": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060090112",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:9",
+     "words": [
+      "o060060090112"
+     ],
+     "check": {
+      "o060060090112": "אָר֔וֹן"
+     },
+     "lexemes": {
+      "o060060090112": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060090142",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:9",
+     "words": [
+      "o060060090142"
+     ],
+     "check": {
+      "o060060090142": "שּׁוֹפָרֽוֹת"
+     },
+     "lexemes": {
+      "o060060090142": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060100041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:10",
+     "words": [
+      "o060060100041"
+     ],
+     "check": {
+      "o060060100041": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060060100041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060100052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:10",
+     "words": [
+      "o060060100052"
+     ],
+     "check": {
+      "o060060100052": "אמֹ֗ר"
+     },
+     "lexemes": {
+      "o060060100052": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060060100061",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 6:10",
+     "first": "o060060100061",
+     "last": "o060060100212",
+     "check": {
+      "o060060100061": "לֹ֤א",
+      "o060060100212": "הֲרִיעֹתֶֽם"
+     },
+     "lexemes": {
+      "o060060100061": "hbo:3808",
+      "o060060100212": "hbo:7321"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060110012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:11",
+     "words": [
+      "o060060110012"
+     ],
+     "check": {
+      "o060060110012": "יַּסֵּ֤ב"
+     },
+     "lexemes": {
+      "o060060110012": "hbo:5437"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060110021",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:11",
+     "words": [
+      "o060060110021"
+     ],
+     "check": {
+      "o060060110021": "אֲרוֹן"
+     },
+     "lexemes": {
+      "o060060110021": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060110031",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:11",
+     "words": [
+      "o060060110031"
+     ],
+     "check": {
+      "o060060110031": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060060110031": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.s.o060060110061",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:11",
+     "words": [
+      "o060060110061"
+     ],
+     "check": {
+      "o060060110061": "הַקֵּ֖ף"
+     },
+     "lexemes": {
+      "o060060110061": "hbo:5362a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060120021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:12",
+     "words": [
+      "o060060120021"
+     ],
+     "check": {
+      "o060060120021": "יְהוֹשֻׁ֖עַ"
+     },
+     "lexemes": {
+      "o060060120021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060120071",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:12",
+     "words": [
+      "o060060120071"
+     ],
+     "check": {
+      "o060060120071": "אֲר֥וֹן"
+     },
+     "lexemes": {
+      "o060060120071": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060120081",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:12",
+     "words": [
+      "o060060120081"
+     ],
+     "check": {
+      "o060060120081": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060060120081": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060130051",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:13",
+     "words": [
+      "o060060130051"
+     ],
+     "check": {
+      "o060060130051": "שׁוֹפְר֜וֹת"
+     },
+     "lexemes": {
+      "o060060130051": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060130062",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:13",
+     "words": [
+      "o060060130062"
+     ],
+     "check": {
+      "o060060130062": "יֹּבְלִ֗ים"
+     },
+     "lexemes": {
+      "o060060130062": "hbo:3104"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060130081",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:13",
+     "words": [
+      "o060060130081"
+     ],
+     "check": {
+      "o060060130081": "אֲר֣וֹן"
+     },
+     "lexemes": {
+      "o060060130081": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060130091",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:13",
+     "words": [
+      "o060060130091"
+     ],
+     "check": {
+      "o060060130091": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060060130091": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060130132",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:13",
+     "words": [
+      "o060060130132"
+     ],
+     "check": {
+      "o060060130132": "שּׁוֹפָר֑וֹת"
+     },
+     "lexemes": {
+      "o060060130132": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.ArkOfTheCovenant.e.o060060130201",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:13",
+     "words": [
+      "o060060130201"
+     ],
+     "check": {
+      "o060060130201": "אֲר֣וֹן"
+     },
+     "lexemes": {
+      "o060060130201": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060130211",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:13",
+     "words": [
+      "o060060130211"
+     ],
+     "check": {
+      "o060060130211": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060060130211": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060130252",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:13",
+     "words": [
+      "o060060130252"
+     ],
+     "check": {
+      "o060060130252": "שּׁוֹפָרֽוֹת"
+     },
+     "lexemes": {
+      "o060060130252": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060160062",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:16",
+     "words": [
+      "o060060160062"
+     ],
+     "check": {
+      "o060060160062": "שּׁוֹפָר֑וֹת"
+     },
+     "lexemes": {
+      "o060060160062": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060160081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:16",
+     "words": [
+      "o060060160081"
+     ],
+     "check": {
+      "o060060160081": "יְהוֹשֻׁ֤עַ"
+     },
+     "lexemes": {
+      "o060060160081": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060060160111",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 6:16-19",
+     "first": "o060060160111",
+     "last": "o060060190121",
+     "check": {
+      "o060060160111": "הָרִ֔יעוּ",
+      "o060060190121": "יָבֽוֹא"
+     },
+     "lexemes": {
+      "o060060160111": "hbo:7321",
+      "o060060190121": "hbo:0935"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060160141",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:16",
+     "words": [
+      "o060060160141"
+     ],
+     "check": {
+      "o060060160141": "יְהוָ֛ה"
+     },
+     "lexemes": {
+      "o060060160141": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060170082",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:17",
+     "words": [
+      "o060060170082"
+     ],
+     "check": {
+      "o060060170082": "יהוָ֑ה"
+     },
+     "lexemes": {
+      "o060060170082": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Rahab.e.o060060170101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:17",
+     "words": [
+      "o060060170101"
+     ],
+     "check": {
+      "o060060170101": "רָחָ֨ב"
+     },
+     "lexemes": {
+      "o060060170101": "hbo:7343"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Rahab.p.o060060170131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:17",
+     "words": [
+      "o060060170131"
+     ],
+     "check": {
+      "o060060170131": "הִ֚יא"
+     },
+     "lexemes": {
+      "o060060170131": "hbo:1931a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.House.e.o060060170172",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:17",
+     "words": [
+      "o060060170172"
+     ],
+     "check": {
+      "o060060170172": "בַּ֔יִת"
+     },
+     "lexemes": {
+      "o060060170172": "hbo:1004"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:House",
+     "label": {
+      "en": "House"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Rahab.s.o060060170191",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:17",
+     "words": [
+      "o060060170191"
+     ],
+     "check": {
+      "o060060170191": "הֶחְבְּאַ֔תָה"
+     },
+     "lexemes": {
+      "o060060170191": "hbo:2244"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Angel.e.o060060170212",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:17",
+     "words": [
+      "o060060170212"
+     ],
+     "check": {
+      "o060060170212": "מַּלְאָכִ֖ים"
+     },
+     "lexemes": {
+      "o060060170212": "hbo:4397"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Angel",
+     "label": {
+      "en": "An Angel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060170231",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:17",
+     "words": [
+      "o060060170231"
+     ],
+     "check": {
+      "o060060170231": "שָׁלָֽחְנוּ"
+     },
+     "lexemes": {
+      "o060060170231": "hbo:7971"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060060180141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:18",
+     "words": [
+      "o060060180141"
+     ],
+     "check": {
+      "o060060180141": "יִשְׂרָאֵל֙"
+     },
+     "lexemes": {
+      "o060060180141": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.Money.e.o060060190021",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:19",
+     "words": [
+      "o060060190021"
+     ],
+     "check": {
+      "o060060190021": "כֶּ֣סֶף"
+     },
+     "lexemes": {
+      "o060060190021": "hbo:3701"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Money",
+     "label": {
+      "en": "Money"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.Money.p.o060060190081",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:19",
+     "words": [
+      "o060060190081"
+     ],
+     "check": {
+      "o060060190081": "ה֖וּא"
+     },
+     "lexemes": {
+      "o060060190081": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Money",
+     "label": {
+      "en": "Money"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060190092",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:19",
+     "words": [
+      "o060060190092"
+     ],
+     "check": {
+      "o060060190092": "יהוָ֑ה"
+     },
+     "lexemes": {
+      "o060060190092": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060190111",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:19",
+     "words": [
+      "o060060190111"
+     ],
+     "check": {
+      "o060060190111": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060060190111": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.Money.s.o060060190121",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:19",
+     "words": [
+      "o060060190121"
+     ],
+     "check": {
+      "o060060190121": "יָבֽוֹא"
+     },
+     "lexemes": {
+      "o060060190121": "hbo:0935"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Money",
+     "label": {
+      "en": "Money"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060200042",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:20",
+     "words": [
+      "o060060200042"
+     ],
+     "check": {
+      "o060060200042": "שֹּֽׁפָר֑וֹת"
+     },
+     "lexemes": {
+      "o060060200042": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.RamsHorn.e.o060060200102",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:20",
+     "words": [
+      "o060060200102"
+     ],
+     "check": {
+      "o060060200102": "שּׁוֹפָ֗ר"
+     },
+     "lexemes": {
+      "o060060200102": "hbo:7782"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:RamsHorn",
+     "label": {
+      "en": "Rams Horn"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/fauna.Bull.e.o060060210131",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:21",
+     "words": [
+      "o060060210131"
+     ],
+     "check": {
+      "o060060210131": "שׁ֥וֹר"
+     },
+     "lexemes": {
+      "o060060210131": "hbo:7794"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Bull",
+     "label": {
+      "en": "Cattle"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/fauna.Lamb.e.o060060210142",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:21",
+     "words": [
+      "o060060210142"
+     ],
+     "check": {
+      "o060060210142": "שֶׂ֛ה"
+     },
+     "lexemes": {
+      "o060060210142": "hbo:7716"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Lamb",
+     "label": {
+      "en": "Sheep"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/fauna.Donkey.e.o060060210152",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:21",
+     "words": [
+      "o060060210152"
+     ],
+     "check": {
+      "o060060210152": "חֲמ֖וֹר"
+     },
+     "lexemes": {
+      "o060060210152": "hbo:2543"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Donkey",
+     "label": {
+      "en": "Donkey"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.Sword.e.o060060210171",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:21",
+     "words": [
+      "o060060210171"
+     ],
+     "check": {
+      "o060060210171": "חָֽרֶב"
+     },
+     "lexemes": {
+      "o060060210171": "hbo:2719"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Sword",
+     "label": {
+      "en": "Sword"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060220071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:22",
+     "words": [
+      "o060060220071"
+     ],
+     "check": {
+      "o060060220071": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060060220071": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060060220081",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 6:22",
+     "first": "o060060220081",
+     "last": "o060060220222",
+     "check": {
+      "o060060220081": "בֹּ֖אוּ",
+      "o060060220222": "הּ"
+     },
+     "lexemes": {
+      "o060060220081": "hbo:0935",
+      "o060060220222": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.House.e.o060060220091",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:22",
+     "words": [
+      "o060060220091"
+     ],
+     "check": {
+      "o060060220091": "בֵּית"
+     },
+     "lexemes": {
+      "o060060220091": "hbo:1004"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:House",
+     "label": {
+      "en": "House"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Rahab.e.o060060230061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:23",
+     "words": [
+      "o060060230061"
+     ],
+     "check": {
+      "o060060230061": "רָ֠חָב"
+     },
+     "lexemes": {
+      "o060060230061": "hbo:7343"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060060230241",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:23",
+     "words": [
+      "o060060230241"
+     ],
+     "check": {
+      "o060060230241": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060060230241": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060060240021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:24",
+     "words": [
+      "o060060240021"
+     ],
+     "check": {
+      "o060060240021": "שָׂרְפ֥וּ"
+     },
+     "lexemes": {
+      "o060060240021": "hbo:8313"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.Money.e.o060060240082",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:24",
+     "words": [
+      "o060060240082"
+     ],
+     "check": {
+      "o060060240082": "כֶּ֣סֶף"
+     },
+     "lexemes": {
+      "o060060240082": "hbo:3701"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Money",
+     "label": {
+      "en": "Money"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.s.o060060240131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:24",
+     "words": [
+      "o060060240131"
+     ],
+     "check": {
+      "o060060240131": "נָתְנ֖וּ"
+     },
+     "lexemes": {
+      "o060060240131": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/realia.House.e.o060060240151",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:24",
+     "words": [
+      "o060060240151"
+     ],
+     "check": {
+      "o060060240151": "בֵּית"
+     },
+     "lexemes": {
+      "o060060240151": "hbo:1004"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:House",
+     "label": {
+      "en": "House"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060240161",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:24",
+     "words": [
+      "o060060240161"
+     ],
+     "check": {
+      "o060060240161": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060060240161": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Rahab.e.o060060250021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:25",
+     "words": [
+      "o060060250021"
+     ],
+     "check": {
+      "o060060250021": "רָחָ֣ב"
+     },
+     "lexemes": {
+      "o060060250021": "hbo:7343"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060250121",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:25",
+     "words": [
+      "o060060250121"
+     ],
+     "check": {
+      "o060060250121": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060060250121": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Rahab.s.o060060250132",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:25",
+     "words": [
+      "o060060250132"
+     ],
+     "check": {
+      "o060060250132": "תֵּ֨שֶׁב֙"
+     },
+     "lexemes": {
+      "o060060250132": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Israel.e.o060060250151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:25",
+     "words": [
+      "o060060250151"
+     ],
+     "check": {
+      "o060060250151": "יִשְׂרָאֵ֔ל"
+     },
+     "lexemes": {
+      "o060060250151": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Israel",
+     "label": {
+      "en": "Israel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Rahab.s.o060060250201",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:25",
+     "words": [
+      "o060060250201"
+     ],
+     "check": {
+      "o060060250201": "הֶחְבִּ֨יאָה֙"
+     },
+     "lexemes": {
+      "o060060250201": "hbo:2244"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Angel.e.o060060250222",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:25",
+     "words": [
+      "o060060250222"
+     ],
+     "check": {
+      "o060060250222": "מַּלְאָכִ֔ים"
+     },
+     "lexemes": {
+      "o060060250222": "hbo:4397"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Angel",
+     "label": {
+      "en": "An Angel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060250251",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:25",
+     "words": [
+      "o060060250251"
+     ],
+     "check": {
+      "o060060250251": "יְהוֹשֻׁ֖עַ"
+     },
+     "lexemes": {
+      "o060060250251": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060060250281",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:25",
+     "words": [
+      "o060060250281"
+     ],
+     "check": {
+      "o060060250281": "יְרִיחֽוֹ"
+     },
+     "lexemes": {
+      "o060060250281": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060260021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:26",
+     "words": [
+      "o060060260021"
+     ],
+     "check": {
+      "o060060260021": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060060260021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060060260052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:26",
+     "words": [
+      "o060060260052"
+     ],
+     "check": {
+      "o060060260052": "אמֹ֑ר"
+     },
+     "lexemes": {
+      "o060060260052": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.q.o060060260061",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 6:26",
+     "first": "o060060260061",
+     "last": "o060060260222",
+     "check": {
+      "o060060260061": "אָר֨וּר",
+      "o060060260222": "הָ"
+     },
+     "lexemes": {
+      "o060060260061": "hbo:0779",
+      "o060060260222": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060260091",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:26",
+     "words": [
+      "o060060260091"
+     ],
+     "check": {
+      "o060060260091": "יְהוָ֗ה"
+     },
+     "lexemes": {
+      "o060060260091": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.p.o060060260152",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:26",
+     "words": [
+      "o060060260152"
+     ],
+     "check": {
+      "o060060260152": "זֹּאת֙"
+     },
+     "lexemes": {
+      "o060060260152": "hbo:2063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jericho.e.o060060260171",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:26",
+     "words": [
+      "o060060260171"
+     ],
+     "check": {
+      "o060060260171": "יְרִיח֔וֹ"
+     },
+     "lexemes": {
+      "o060060260171": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060060270021",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:27",
+     "words": [
+      "o060060270021"
+     ],
+     "check": {
+      "o060060270021": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060060270021": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060060270041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 6:27",
+     "words": [
+      "o060060270041"
+     ],
+     "check": {
+      "o060060270041": "יְהוֹשֻׁ֑עַ"
+     },
+     "lexemes": {
+      "o060060270041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  }
+ ]
+}

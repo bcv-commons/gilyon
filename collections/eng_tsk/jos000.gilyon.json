@@ -1,0 +1,55 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/eng_tsk/jos000.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Treasury of Scripture Knowledge on JOS",
+  "description": "The cross references and notes on JOS of the Treasury of Scripture Knowledge, converted to Gilyon. The Treasury hangs each group of references on a few words of the King James Version. Changes from the original: those words are replaced by the identifiers of the Hebrew words they render in the MACULA Hebrew text, found by software and not reviewed (method aligned-quote/1: the words are located in a printing of the King James Version and followed through the word alignment of bcv-commons/part-alignments, edition eng_cpb, revision c985ce1e82a2); the quoted words are kept in `source.quote`; references are written out in full and given as structured links, one per verse or verse range, in the verse numbering of the King James Version; the markers \"See on\" and \"*marg.\" are dropped; the summary at the head of each chapter is given as one annotation per item. The wording of the notes is otherwise unchanged. An anchor graded \"high\" was also confirmed by the Strong's numbers of the quoted words. Source: https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=TSK",
+  "license": "CC-BY-4.0",
+  "attribution": "Treasury of Scripture Knowledge (London: Samuel Bagster, about 1830), public domain; text of the CrossWire SWORD module TSK 1.4. Anchors found with bcv-commons/part-alignments (CC BY 4.0), which builds on MACULA Hebrew (Clear Bible, CC BY 4.0). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Treasury of Scripture Knowledge (CrossWire SWORD module TSK 1.4)",
+   "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=TSK",
+   "date": "2001-12-15"
+  },
+  "generator": {
+   "name": "tools/convert_tsk.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-09T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  },
+  "ref": {
+   "role": "reference",
+   "versification": "eng"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.remarks",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/introduction"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Passage",
+     "ref": "JOS"
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   }
+  }
+ ]
+}

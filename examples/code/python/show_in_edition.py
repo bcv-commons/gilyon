@@ -208,6 +208,22 @@ def short(value, limit=200):
     return line if len(line) <= limit else line[:limit].rsplit(" ", 1)[0] + " …"
 
 
+def linked(ann, limit=6):
+    """What the annotation links to (spec §11): an entity, or Scripture references."""
+    out = []
+    for rel in dict.fromkeys(link["rel"] for link in ann.get("links", [])):
+        ends = []
+        for link in (ln for ln in ann["links"] if ln["rel"] == rel):
+            label = link.get("label")
+            if isinstance(label, dict):
+                label = label.get("en") or next(iter(label.values()))
+            end = link.get("entity") or link.get("url") or link.get("target", {}).get("selector", {}).get("ref", "")
+            ends.append(f"{label} ({end})" if label else end)
+        more = f" and {len(ends) - limit} more" if len(ends) > limit else ""
+        out.append(f"{rel}: " + "; ".join(ends[:limit]) + more)
+    return out
+
+
 def with_marks(text, marks):
     """The verse text with a mark after each token position (-1: before the first word; None: at the end)."""
     written = tokenize_written(text)
@@ -257,7 +273,8 @@ def main():
         for target in gilyon.targets(ann):
             selector = target.get("selector", {})
             where, position, how = place(selector, aligned)
-            wording = " / ".join(short(b["value"]) for b in ann.get("body", [])) or "(no wording published)"
+            wording = " / ".join([short(b["value"]) for b in ann.get("body", [])] + linked(ann)) \
+                or "(no wording published)"
             status = target.get("anchoring", {}).get("status", "")
             if where is None:
                 elsewhere.append(f"{how}: {wording}")

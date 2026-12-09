@@ -22,6 +22,15 @@
       "implementation": "tools/convert_tn.py",
       "tiers": { "high": [], "medium": ["KETIV"] },
       "notes": "Converts unfoldingWord Translation Notes anchors. Vowel points are compared, cantillation is not. KETIV: a quoted word written without vowels (the written form, where the base text has the form that is read) was matched by its place among the other quoted words."
+    },
+    {
+      "id": "aligned-quote/1",
+      "title": "Words quoted from a translation, followed through a word alignment to the words they render",
+      "definition": "Find the quoted words in the verse of a named edition of the translation, after its text has been checked against the fingerprint the alignment was made on; take the base-text words whose stems the alignment links to those words, or any linked part where no stem is linked. Where the quotation stands more than once in the verse, take the first place after the previous quotation of the same verse.",
+      "yields": ["Words", "Range", "Composite"],
+      "implementation": "tools/convert_tsk.py",
+      "tiers": { "high": [], "medium": ["STRONGS_PARTLY", "REPEATED"], "low": ["STRONGS_DIFFER"] },
+      "notes": "Converts the Treasury of Scripture Knowledge, whose references hang on words of the King James Version. Alignment: bcv-commons/part-alignments, a machine alignment. The grade comes from a second witness, an edition of the same translation tagged with Strong's numbers: high = the words found have exactly the Strong's numbers of the quoted words and the quotation stands once in the verse; STRONGS_PARTLY = some numbers agree; STRONGS_DIFFER = none agree; medium without detail = no second witness for these words. Unresolved: NOT_IN_TEXT (the quoted words are not in the verse of the edition used), NOT_ALIGNED (the alignment links none of them). The quoted words are kept in source.quote."
     }
   ]
 }

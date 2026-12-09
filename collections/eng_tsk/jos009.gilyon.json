@@ -1,0 +1,4602 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/eng_tsk/jos009.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Treasury of Scripture Knowledge on JOS 9",
+  "description": "The cross references and notes on JOS of the Treasury of Scripture Knowledge, converted to Gilyon. The Treasury hangs each group of references on a few words of the King James Version. Changes from the original: those words are replaced by the identifiers of the Hebrew words they render in the MACULA Hebrew text, found by software and not reviewed (method aligned-quote/1: the words are located in a printing of the King James Version and followed through the word alignment of bcv-commons/part-alignments, edition eng_cpb, revision c985ce1e82a2); the quoted words are kept in `source.quote`; references are written out in full and given as structured links, one per verse or verse range, in the verse numbering of the King James Version; the markers \"See on\" and \"*marg.\" are dropped; the summary at the head of each chapter is given as one annotation per item. The wording of the notes is otherwise unchanged. An anchor graded \"high\" was also confirmed by the Strong's numbers of the quoted words. Source: https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=TSK",
+  "license": "CC-BY-4.0",
+  "attribution": "Treasury of Scripture Knowledge (London: Samuel Bagster, about 1830), public domain; text of the CrossWire SWORD module TSK 1.4. Anchors found with bcv-commons/part-alignments (CC BY 4.0), which builds on MACULA Hebrew (Clear Bible, CC BY 4.0). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Treasury of Scripture Knowledge (CrossWire SWORD module TSK 1.4)",
+   "url": "https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=TSK",
+   "date": "2001-12-15"
+  },
+  "generator": {
+   "name": "tools/convert_tsk.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-09T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  },
+  "ref": {
+   "role": "reference",
+   "versification": "eng"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.outline.1",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/introduction"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Passage",
+     "ref": "JOS 9:1-2"
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.outline.3",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/introduction"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Passage",
+     "ref": "JOS 9:3-21"
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.outline.22",
+   "motivation": "describing",
+   "category": [
+    "gilyon:note/introduction"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Passage",
+     "ref": "JOS 9:22-27"
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.1.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:1",
+     "words": [
+      "o060090010031",
+      "o060090010042"
+     ],
+     "check": {
+      "o060090010031": "כָּֽל",
+      "o060090010042": "מְּלָכִ֡ים"
+     },
+     "lexemes": {
+      "o060090010031": "hbo:3605",
+      "o060090010042": "hbo:4428"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "STRONGS_PARTLY"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:1"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 10:2-5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 10:23"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 10:28-39"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 11:1-5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 11:10"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 11:11"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 12:7-24"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "all the kings"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.1.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:1",
+     "words": [
+      "o060090010061",
+      "o060090010071"
+     ],
+     "check": {
+      "o060090010061": "בְּ",
+      "o060090010071": "הַ"
+     },
+     "lexemes": {
+      "o060090010061": "hbo:0871a",
+      "o060090010071": "hbo:1886a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:1"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 1:15"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 3:17"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 5:1"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 22:4"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 22:7"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 4:49"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "on this"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.1.3",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:1",
+     "words": [
+      "o060090010132"
+     ],
+     "check": {
+      "o060090010132": "גָּד֔וֹל"
+     },
+     "lexemes": {
+      "o060090010132": "hbo:1419"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:1"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 1:4"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 15:12"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 23:4"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NUM 34:6"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "of the great"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.1.4",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:1",
+     "words": [
+      "o060090010162"
+     ],
+     "check": {
+      "o060090010162": "לְּבָנ֑וֹן"
+     },
+     "lexemes": {
+      "o060090010162": "hbo:3844"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:1"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 11:17"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 12:7"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 13:5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 3:25"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Lebanon"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.1.5",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:1",
+     "words": [
+      "o060090010172"
+     ],
+     "check": {
+      "o060090010172": "חִתִּי֙"
+     },
+     "lexemes": {
+      "o060090010172": "hbo:2850"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:1"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 24:11"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 15:18-21"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 3:17"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 23:23"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 23:31"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 34:11"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 7:1"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Hittite"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.2.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:2",
+     "words": [
+      "o060090020012"
+     ],
+     "check": {
+      "o060090020012": "יִּֽתְקַבְּצ֣וּ"
+     },
+     "lexemes": {
+      "o060090020012": "hbo:6908"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:2"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CH 20:1-30"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 2:1"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 2:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 83:2-8"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PRO 11:21"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 8:9"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 8:10"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 8:12"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 54:15"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOL 3:9-13"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ACT 4:26-28"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "REV 16:14"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "REV 20:8"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "REV 20:9"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "gathered"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.2.2",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Passage",
+     "ref": "JOS 9:2"
+    },
+    "anchoring": {
+     "status": "unresolved",
+     "detail": "NOT_ALIGNED"
+    }
+   },
+   "source": {
+    "quote": "accord"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.3.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:3",
+     "words": [
+      "o060090030021"
+     ],
+     "check": {
+      "o060090030021": "גִבְע֜וֹן"
+     },
+     "lexemes": {
+      "o060090030021": "hbo:1391"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:3"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:17"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 10:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2SA 21:1"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2SA 21:2"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Gibeon"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.3.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:3",
+     "words": [
+      "o060090030082"
+     ],
+     "check": {
+      "o060090030082": "ירִיח֖וֹ"
+     },
+     "lexemes": {
+      "o060090030082": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:3"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 6:1-27"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 8:1-35"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Jericho"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.4.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:4",
+     "words": [
+      "o060090040012",
+      "o060090040042"
+     ],
+     "check": {
+      "o060090040012": "יַּעֲשׂ֤וּ",
+      "o060090040042": "עָרְמָ֔ה"
+     },
+     "lexemes": {
+      "o060090040012": "hbo:6213",
+      "o060090040042": "hbo:6195"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:4"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 34:13"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1KI 20:31-33"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "MAT 10:16"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "LUK 16:8"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "work wilily"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.4.2",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/study"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:4",
+     "words": [
+      "o060090040062"
+     ],
+     "check": {
+      "o060090040062": "יִּצְטַיָּ֑רוּ"
+     },
+     "lexemes": {
+      "o060090040062": "hbo:6718b"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:4"
+    }
+   },
+   "source": {
+    "quote": "ambassadors"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.4.3",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also",
+    "gilyon:note/study"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:4",
+     "words": [
+      "o060090040112",
+      "o060090040121"
+     ],
+     "check": {
+      "o060090040112": "נֹאד֥וֹת",
+      "o060090040121": "יַ֨יִן֙"
+     },
+     "lexemes": {
+      "o060090040112": "hbo:4997",
+      "o060090040121": "hbo:3196"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:4"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 119:83"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "MAT 9:17"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "MRK 2:22"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "LUK 5:37"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "LUK 5:38"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "wine bottles"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.5.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:5",
+     "words": [
+      "o060090050012",
+      "o060090050021"
+     ],
+     "check": {
+      "o060090050012": "נְעָל֨וֹת",
+      "o060090050021": "בָּל֤וֹת"
+     },
+     "lexemes": {
+      "o060090050012": "hbo:5275",
+      "o060090050021": "hbo:1087"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:5"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:13"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 29:5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 33:25"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "LUK 15:22"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "old shoes"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.5.2",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/study"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:5",
+     "words": [
+      "o060090050032"
+     ],
+     "check": {
+      "o060090050032": "מְטֻלָּאוֹת֙"
+     },
+     "lexemes": {
+      "o060090050032": "hbo:2921"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:5"
+    }
+   },
+   "source": {
+    "quote": "clouted"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.6.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:6",
+     "words": [
+      "o060090060052"
+     ],
+     "check": {
+      "o060090060052": "מַּחֲנֶ֖ה"
+     },
+     "lexemes": {
+      "o060090060052": "hbo:4264"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:6"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 5:10"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 10:43"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "the camp"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.6.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:6",
+     "words": [
+      "o060090060141"
+     ],
+     "check": {
+      "o060090060141": "בָּ֔אנוּ"
+     },
+     "lexemes": {
+      "o060090060141": "hbo:0935"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:6"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:9"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 20:11-15"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1KI 8:41"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2KI 20:14"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "We be"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.6.3",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/study"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:6",
+     "words": [
+      "o060090060161"
+     ],
+     "check": {
+      "o060090060161": "כִּרְתוּ"
+     },
+     "lexemes": {
+      "o060090060161": "hbo:3772"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "STRONGS_PARTLY"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:6"
+    }
+   },
+   "source": {
+    "quote": "make ye"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.7.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:7",
+     "words": [
+      "o060090070062"
+     ],
+     "check": {
+      "o060090070062": "חִוִּ֑י"
+     },
+     "lexemes": {
+      "o060090070062": "hbo:2340"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:7"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 11:19"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 10:17"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 34:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 3:8"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Hivites"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.7.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:7",
+     "words": [
+      "o060090070112"
+     ],
+     "check": {
+      "o060090070112": "אֵ֖יךְ"
+     },
+     "lexemes": {
+      "o060090070112": "hbo:0349"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:7"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 23:31-33"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 34:12"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NUM 33:52"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 7:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 7:3"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 20:16"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JDG 2:2"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "how shall"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.8.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Passage",
+     "ref": "JOS 9:8"
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:11"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:23"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:25"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:27"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 9:25"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 9:26"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 20:11"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1KI 9:20"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1KI 9:21"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2KI 10:5"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.9.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:9",
+     "words": [
+      "o060090090031",
+      "o060090090041"
+     ],
+     "check": {
+      "o060090090031": "מֵ",
+      "o060090090041": "רְחוֹקָ֤ה"
+     },
+     "lexemes": {
+      "o060090090031": "hbo:4480",
+      "o060090090041": "hbo:7350"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:9"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 20:15"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "From a"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.9.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:9",
+     "words": [
+      "o060090090081"
+     ],
+     "check": {
+      "o060090090081": "לְ"
+     },
+     "lexemes": {
+      "o060090090081": "hbo:3807a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:9"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1KI 8:41"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CH 6:32"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CH 6:33"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NEH 9:5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 72:19"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 83:18"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 148:13"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 55:5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ACT 8:7"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "because"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.9.3",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:9",
+     "words": [
+      "o060090090121"
+     ],
+     "check": {
+      "o060090090121": "שָׁמַ֣עְנוּ"
+     },
+     "lexemes": {
+      "o060090090121": "hbo:8085"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:9"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:24"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 2:9"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 2:10"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 9:16"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 15:14"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NUM 14:15"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 66:19"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "we have"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.10.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:10",
+     "words": [
+      "o060090100052",
+      "o060090100061"
+     ],
+     "check": {
+      "o060090100052": "שְׁנֵי֙",
+      "o060090100061": "מַלְכֵ֣י"
+     },
+     "lexemes": {
+      "o060090100052": "hbo:8147",
+      "o060090100061": "hbo:4428"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:10"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NUM 21:24-35"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 2:30-37"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 3:1-7"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "two kings"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.10.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:10",
+     "words": [
+      "o060090100182"
+     ],
+     "check": {
+      "o060090100182": "עַשְׁתָּרֽוֹת"
+     },
+     "lexemes": {
+      "o060090100182": "hbo:6252"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:10"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 12:4"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 1:4"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1CH 6:71"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Ashtaroth"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.11.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:11",
+     "words": [
+      "o060090110031"
+     ],
+     "check": {
+      "o060090110031": "זְֽקֵינֵי"
+     },
+     "lexemes": {
+      "o060090110031": "hbo:2205"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:11"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EST 8:17"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "our elders"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.11.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:11",
+     "words": [
+      "o060090110081"
+     ],
+     "check": {
+      "o060090110081": "קְח֨וּ"
+     },
+     "lexemes": {
+      "o060090110081": "hbo:3947"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:11"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 1:11"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "MAT 10:9"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "MAT 10:10"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "LUK 9:3"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Take"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.11.3",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also",
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:11",
+     "words": [
+      "o060090110091",
+      "o060090110093"
+     ],
+     "check": {
+      "o060090110091": "בְ",
+      "o060090110093": "כֶ֤ם"
+     },
+     "lexemes": {
+      "o060090110091": "hbo:0871a",
+      "o060090110093": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:11"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 43:12"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "with you"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.11.4",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:11",
+     "words": [
+      "o060090110092",
+      "o060090110171"
+     ],
+     "check": {
+      "o060090110092": "יֶדְ",
+      "o060090110171": "אֲנַ֔חְנוּ"
+     },
+     "lexemes": {
+      "o060090110092": "hbo:3027",
+      "o060090110171": "hbo:0587"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:11"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:8"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EST 8:17"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "We are your"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.12.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:12",
+     "words": [
+      "o060090120021"
+     ],
+     "check": {
+      "o060090120021": "לַחְמֵ֗"
+     },
+     "lexemes": {
+      "o060090120021": "hbo:3899"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:12"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:4"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:5"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "our bread"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.14.1",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/alternative"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:14",
+     "words": [
+      "o060090140012",
+      "o060090140022",
+      "o060090140032"
+     ],
+     "check": {
+      "o060090140012": "יִּקְח֥וּ",
+      "o060090140022": "אֲנָשִׁ֖ים",
+      "o060090140032": "צֵּידָ֑"
+     },
+     "lexemes": {
+      "o060090140012": "hbo:3947",
+      "o060090140022": "hbo:0376",
+      "o060090140032": "hbo:6718a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "STRONGS_PARTLY"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:14"
+    }
+   },
+   "source": {
+    "quote": "the men took of their victuals"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.14.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:14",
+     "words": [
+      "o060090140071",
+      "o060090140081"
+     ],
+     "check": {
+      "o060090140071": "לֹ֥א",
+      "o060090140081": "שָׁאָֽלוּ"
+     },
+     "lexemes": {
+      "o060090140071": "hbo:3808",
+      "o060090140081": "hbo:7592"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "STRONGS_PARTLY"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:14"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 28:30"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NUM 27:21"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JDG 1:1"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JDG 20:18"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JDG 20:28"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1SA 14:18"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1SA 14:19"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1SA 22:10"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1SA 23:9-12"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1SA 30:7"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1SA 30:8"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2SA 2:1"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2SA 5:19"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1CH 10:13"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1CH 10:14"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EZR 8:21"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PRO 3:5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PRO 3:6"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 30:1"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 30:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JAS 1:5"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "asked not"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.15.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:15",
+     "words": [
+      "o060090150012",
+      "o060090150041"
+     ],
+     "check": {
+      "o060090150012": "יַּ֨עַשׂ",
+      "o060090150041": "שָׁל֔וֹם"
+     },
+     "lexemes": {
+      "o060090150012": "hbo:6213",
+      "o060090150041": "hbo:7965"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:15"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 2:12-19"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 6:22-25"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 11:19"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 20:10"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 20:11"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2SA 21:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JER 18:7"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JER 18:8"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "made peace"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.15.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:15",
+     "words": [
+      "o060090150091",
+      "o060090150092"
+     ],
+     "check": {
+      "o060090150091": "וַ",
+      "o060090150092": "יִּשָּׁבְע֣וּ"
+     },
+     "lexemes": {
+      "o060090150091": "hbo:2050b",
+      "o060090150092": "hbo:7650"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:15"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2SA 21:2"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "and the"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.16.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:16",
+     "words": [
+      "o060090160102"
+     ],
+     "check": {
+      "o060090160102": "יִּשְׁמְע֗וּ"
+     },
+     "lexemes": {
+      "o060090160102": "hbo:8085"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:16"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PRO 12:19"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "that they heard"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.17.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:17",
+     "words": [
+      "o060090170101"
+     ],
+     "check": {
+      "o060090170101": "גִּבְע֣וֹן"
+     },
+     "lexemes": {
+      "o060090170101": "hbo:1391"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:17"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 10:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 18:25-28"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1CH 21:29"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CH 1:3"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EZR 2:25"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NEH 7:29"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Gibeon"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.17.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:17",
+     "words": [
+      "o060090170132",
+      "o060090170141"
+     ],
+     "check": {
+      "o060090170132": "קִרְיַ֥ת",
+      "o060090170141": "יְעָרִֽים"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:17"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 15:9"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 15:60"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 18:14"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1SA 7:1"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1CH 13:5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1CH 13:6"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CH 1:4"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Kirjath-jearim"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.18.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:18",
+     "words": [
+      "o060090180061"
+     ],
+     "check": {
+      "o060090180061": "נִשְׁבְּע֤וּ"
+     },
+     "lexemes": {
+      "o060090180061": "hbo:7650"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:18"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2SA 21:7"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 15:4"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ECC 5:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ECC 5:6"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ECC 9:2"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "had sworn"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.19.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:19",
+     "words": [
+      "o060090190071"
+     ],
+     "check": {
+      "o060090190071": "אֲנַ֨חְנוּ֙"
+     },
+     "lexemes": {
+      "o060090190071": "hbo:0587"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:19"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:20"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ECC 8:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ECC 9:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JER 4:2"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "We have"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.20.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:20",
+     "words": [
+      "o060090200062",
+      "o060090200091"
+     ],
+     "check": {
+      "o060090200062": "לֹֽא",
+      "o060090200091": "קֶ֔צֶף"
+     },
+     "lexemes": {
+      "o060090200062": "hbo:3808",
+      "o060090200091": "hbo:7110"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "STRONGS_PARTLY"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:20"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2SA 21:1-6"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CH 36:13"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PRO 20:25"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EZK 17:12-21"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ZEC 5:3"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ZEC 5:4"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "MAL 3:5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ROM 1:31"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1TI 1:10"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "lest wrath"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.21.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:21",
+     "words": [
+      "o060090210041"
+     ],
+     "check": {
+      "o060090210041": "יִֽחְי֑וּ"
+     },
+     "lexemes": {
+      "o060090210041": "hbo:2421"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "REPEATED"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:21"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:23"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:27"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 29:11"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CH 2:17"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CH 2:18"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "let them"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.21.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:21",
+     "words": [
+      "o060090210152"
+     ],
+     "check": {
+      "o060090210152": "נְּשִׂיאִֽים"
+     },
+     "lexemes": {
+      "o060090210152": "hbo:5387"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:21"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:15"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "as the princes"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.22.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:22",
+     "words": [
+      "o060090220072"
+     ],
+     "check": {
+      "o060090220072": "מָּה֩"
+     },
+     "lexemes": {
+      "o060090220072": "hbo:4100"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:22"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 3:13"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 3:14"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 27:35"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 27:36"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 27:41-45"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 29:25"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CO 11:3"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "Wherefore"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.22.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:22",
+     "words": [
+      "o060090220121"
+     ],
+     "check": {
+      "o060090220121": "אֲנַ֤חְנוּ"
+     },
+     "lexemes": {
+      "o060090220121": "hbo:0587"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:22"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:6"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:9"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:10"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "We are"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.22.3",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:22",
+     "words": [
+      "o060090220152",
+      "o060090220171"
+     ],
+     "check": {
+      "o060090220152": "אַתֶּ֖ם",
+      "o060090220171": "יֹשְׁבִֽים"
+     },
+     "lexemes": {
+      "o060090220152": "hbo:0859a",
+      "o060090220171": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "STRONGS_PARTLY"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:22"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:16"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "ye dwell"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.23.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also",
+    "gilyon:note/study"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:23",
+     "words": [
+      "o060090230021"
+     ],
+     "check": {
+      "o060090230021": "אֲרוּרִ֣ים"
+     },
+     "lexemes": {
+      "o060090230021": "hbo:0779"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:23"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 9:25"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 9:26"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "LEV 27:28"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "LEV 27:29"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "cursed"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.23.2",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:23",
+     "words": [
+      "o060090230042",
+      "o060090230051"
+     ],
+     "check": {
+      "o060090230042": "לֹֽא",
+      "o060090230051": "יִכָּרֵ֨ת"
+     },
+     "lexemes": {
+      "o060090230042": "hbo:3808",
+      "o060090230051": "hbo:3772"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "STRONGS_PARTLY"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:23"
+    }
+   },
+   "source": {
+    "quote": "none of you be freed"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.23.3",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also",
+    "gilyon:note/study"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:23",
+     "words": [
+      "o060090230082"
+     ],
+     "check": {
+      "o060090230082": "חֹטְבֵ֥י"
+     },
+     "lexemes": {
+      "o060090230082": "hbo:2404"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:23"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:21"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:27"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "hewers"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.24.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:24",
+     "words": [
+      "o060090240121"
+     ],
+     "check": {
+      "o060090240121": "יְהוָ֤ה"
+     },
+     "lexemes": {
+      "o060090240121": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:24"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 23:31-33"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NUM 33:51"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NUM 33:52"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NUM 33:55"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NUM 33:56"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 7:1"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 7:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 7:23"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 7:24"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 20:15-17"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "the Lord"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.24.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:24",
+     "words": [
+      "o060090240291"
+     ],
+     "check": {
+      "o060090240291": "מְאֹ֤ד"
+     },
+     "lexemes": {
+      "o060090240291": "hbo:3966"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:24"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EXO 15:14-16"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOB 2:4"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "MAT 10:28"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "we were sore"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.25.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:25",
+     "words": [
+      "o060090250022"
+     ],
+     "check": {
+      "o060090250022": "נ֣וּ"
+     },
+     "lexemes": {
+      "o060090250022": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "low",
+     "detail": "STRONGS_DIFFER"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:25"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "GEN 16:6"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JDG 8:15"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2SA 24:14"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 47:6"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JER 26:14"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JER 38:5"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "we are"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.25.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:25",
+     "words": [
+      "o060090250062"
+     ],
+     "check": {
+      "o060090250062": "עֵינֶ֛י"
+     },
+     "lexemes": {
+      "o060090250062": "hbo:5869"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:25"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JDG 10:15"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1SA 3:18"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "MAT 11:26"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "as it seemeth"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.26.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Passage",
+     "ref": "JOS 9:26"
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:26"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.27.1",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also",
+    "gilyon:note/literal"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:27",
+     "words": [
+      "o060090270012"
+     ],
+     "check": {
+      "o060090270012": "יִּתְּנֵ֨"
+     },
+     "lexemes": {
+      "o060090270012": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "STRONGS_PARTLY"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:27"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:21"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 9:23"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "1CH 9:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EZR 2:43"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "EZR 8:20"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NEH 7:60"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "NEH 11:3"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "made them"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/eng_tsk/a/JOS.9.27.2",
+   "motivation": "linking",
+   "category": [
+    "gilyon:crossref/see-also"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 9:27",
+     "words": [
+      "o060090270151",
+      "o060090270162"
+     ],
+     "check": {
+      "o060090270151": "אֶל",
+      "o060090270162": "מָּק֖וֹם"
+     },
+     "lexemes": {
+      "o060090270151": "hbo:0413",
+      "o060090270162": "hbo:4725"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "aligned-quote/1",
+     "tier": "medium",
+     "detail": "STRONGS_PARTLY"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 9:27"
+    }
+   },
+   "links": [
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "JOS 18:1"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 12:5"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 16:2"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 16:6"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "DEU 16:16"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "2CH 6:6"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 78:68"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 132:13"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "PSA 132:14"
+      }
+     }
+    },
+    {
+     "rel": "crossReference",
+     "target": {
+      "text": "ref",
+      "selector": {
+       "type": "Passage",
+       "ref": "ISA 14:32"
+      }
+     }
+    }
+   ],
+   "source": {
+    "quote": "in the place"
+   }
+  }
+ ]
+}

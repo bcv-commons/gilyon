@@ -1,0 +1,9375 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/acai/jos015.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "ACAI entities in JOS 15",
+  "description": "The people, places, groups, deities, animals, plants and objects of JOS as the ACAI Biblical Entity Data identifies them, converted to Gilyon. Each annotation is one instance in the source and points at the same Hebrew words, by the same MACULA identifiers; nothing was derived. `source.field` names the list of the ACAI record the instance comes from: `explicit_instances` (the entity is named), `pronominal_referents` (a pronoun refers to it), `subject_referents` (it is the subject of this verb) or `speeches` (it speaks these words). The entity is in `links`, by its ACAI identifier, with its English label. Changes from the original: only the primary record of each entity is used; the key terms are left out; descriptions, relations between entities, coordinates and labels in other languages are not included; a word identifier that the pinned Hebrew text does not have is left out, and its instance is then anchored to the verse. Source: https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "ACAI Biblical Entity Data, copyright 2025 Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "ACAI Biblical Entity Data",
+   "url": "https://github.com/BibleAquifer/ACAI/tree/c50565436b5ee0cae4a2e392ab7990be45a876bc",
+   "date": "2026-12-08"
+  },
+  "generator": {
+   "name": "tools/convert_acai.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-09T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Judah.e.o060150010051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:1",
+     "words": [
+      "o060150010051"
+     ],
+     "check": {
+      "o060150010051": "יְהוּדָ֖ה"
+     },
+     "lexemes": {
+      "o060150010051": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Judah",
+     "label": {
+      "en": "Tribe of Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Judah.4.e.o060150010051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:1",
+     "words": [
+      "o060150010051"
+     ],
+     "check": {
+      "o060150010051": "יְהוּדָ֖ה"
+     },
+     "lexemes": {
+      "o060150010051": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Judah.4",
+     "label": {
+      "en": "Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Edom.e.o060150010091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:1",
+     "words": [
+      "o060150010091"
+     ],
+     "check": {
+      "o060150010091": "אֱד֧וֹם"
+     },
+     "lexemes": {
+      "o060150010091": "hbo:0123"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Edom",
+     "label": {
+      "en": "Edom"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Zin.e.o060150010111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:1",
+     "words": [
+      "o060150010111"
+     ],
+     "check": {
+      "o060150010111": "צִ֛ן"
+     },
+     "lexemes": {
+      "o060150010111": "hbo:6790"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Zin",
+     "label": {
+      "en": "Wilderness of Zin"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.SaltSea.e.o060150020072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:2",
+     "words": [
+      "o060150020072"
+     ],
+     "check": {
+      "o060150020072": "מֶּ֑לַח"
+     },
+     "lexemes": {
+      "o060150020072": "hbo:4417"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:SaltSea",
+     "label": {
+      "en": "Dead Sea"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/fauna.Scorpion.e.o060150030042",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:3",
+     "words": [
+      "o060150030042",
+      "o060150030051"
+     ],
+     "check": {
+      "o060150030042": "מַעֲלֵ֤ה",
+      "o060150030051": "עַקְרַבִּים֙"
+     },
+     "lexemes": {
+      "o060150030042": "hbo:4608",
+      "o060150030051": "hbo:6137"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Scorpion",
+     "label": {
+      "en": "Scorpion"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Akrabbim.e.o060150030051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:3",
+     "words": [
+      "o060150030051"
+     ],
+     "check": {
+      "o060150030051": "עַקְרַבִּים֙"
+     },
+     "lexemes": {
+      "o060150030051": "hbo:6137"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Akrabbim",
+     "label": {
+      "en": "Akrabbim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Zin.e.o060150030071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:3",
+     "words": [
+      "o060150030071"
+     ],
+     "check": {
+      "o060150030071": "צִ֔נָ"
+     },
+     "lexemes": {
+      "o060150030071": "hbo:6790"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Zin",
+     "label": {
+      "en": "Wilderness of Zin"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kadesh-barnea.e.o060150030102",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:3",
+     "words": [
+      "o060150030102",
+      "o060150030111"
+     ],
+     "check": {
+      "o060150030102": "קָדֵ֣שׁ",
+      "o060150030111": "בַּרְנֵ֑עַ"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kadesh-barnea",
+     "label": {
+      "en": "Kadesh-barnea"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hazor.e.o060150030131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:3",
+     "words": [
+      "o060150030131"
+     ],
+     "check": {
+      "o060150030131": "חֶצְרוֹן֙"
+     },
+     "lexemes": {
+      "o060150030131": "hbo:2696a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Addar.e.o060150030151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:3",
+     "words": [
+      "o060150030151"
+     ],
+     "check": {
+      "o060150030151": "אַדָּ֔רָ"
+     },
+     "lexemes": {
+      "o060150030151": "hbo:0146a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Addar",
+     "label": {
+      "en": "Addar"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Karka.e.o060150030172",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:3",
+     "words": [
+      "o060150030172"
+     ],
+     "check": {
+      "o060150030172": "קַּרְקָֽעָ"
+     },
+     "lexemes": {
+      "o060150030172": "hbo:7173"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Karka",
+     "label": {
+      "en": "Karka"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Azmon.e.o060150040021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:4",
+     "words": [
+      "o060150040021"
+     ],
+     "check": {
+      "o060150040021": "עַצְמ֗וֹנָ"
+     },
+     "lexemes": {
+      "o060150040021": "hbo:6111"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Azmon",
+     "label": {
+      "en": "Azmon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.BrookOfEgypt.e.o060150040041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:4",
+     "words": [
+      "o060150040041",
+      "o060150040051"
+     ],
+     "check": {
+      "o060150040041": "נַ֣חַל",
+      "o060150040051": "מִצְרַ֔יִם"
+     },
+     "lexemes": {
+      "o060150040041": "hbo:5158",
+      "o060150040051": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:BrookOfEgypt",
+     "label": {
+      "en": "Brook of Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.SaltSea.e.o060150050042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:5",
+     "words": [
+      "o060150050042"
+     ],
+     "check": {
+      "o060150050042": "מֶּ֔לַח"
+     },
+     "lexemes": {
+      "o060150050042": "hbo:4417"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:SaltSea",
+     "label": {
+      "en": "Dead Sea"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jordan.e.o060150050072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:5",
+     "words": [
+      "o060150050072"
+     ],
+     "check": {
+      "o060150050072": "יַּרְדֵּ֑ן"
+     },
+     "lexemes": {
+      "o060150050072": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jordan",
+     "label": {
+      "en": "Jordan River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jordan.e.o060150050142",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:5",
+     "words": [
+      "o060150050142"
+     ],
+     "check": {
+      "o060150050142": "יַּרְדֵּֽן"
+     },
+     "lexemes": {
+      "o060150050142": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jordan",
+     "label": {
+      "en": "Jordan River"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-hoglah.e.o060150060031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:6",
+     "words": [
+      "o060150060031",
+      "o060150060041"
+     ],
+     "check": {
+      "o060150060031": "בֵּ֣ית",
+      "o060150060041": "חָגְלָ֔ה"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-hoglah",
+     "label": {
+      "en": "Beth-hoglah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-arabah.e.o060150060072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:6",
+     "words": [
+      "o060150060072",
+      "o060150060081"
+     ],
+     "check": {
+      "o060150060072": "בֵ֣ית",
+      "o060150060081": "הָעֲרָבָ֑ה"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-arabah",
+     "label": {
+      "en": "Beth-arabah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Bohan.e.o060150060121",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:6",
+     "words": [
+      "o060150060121"
+     ],
+     "check": {
+      "o060150060121": "בֹּ֖הַן"
+     },
+     "lexemes": {
+      "o060150060121": "hbo:0932"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Bohan",
+     "label": {
+      "en": "Bohan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Reuben.e.o060150060141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:6",
+     "words": [
+      "o060150060141"
+     ],
+     "check": {
+      "o060150060141": "רְאוּבֵֽן"
+     },
+     "lexemes": {
+      "o060150060141": "hbo:7205"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Reuben",
+     "label": {
+      "en": "Tribe of Reuben"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Reuben.e.o060150060141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:6",
+     "words": [
+      "o060150060141"
+     ],
+     "check": {
+      "o060150060141": "רְאוּבֵֽן"
+     },
+     "lexemes": {
+      "o060150060141": "hbo:7205"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Reuben",
+     "label": {
+      "en": "Reuben"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Debir.2.e.o060150070031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:7",
+     "words": [
+      "o060150070031"
+     ],
+     "check": {
+      "o060150070031": "דְּבִרָ"
+     },
+     "lexemes": {
+      "o060150070031": "hbo:1688"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Debir.2",
+     "label": {
+      "en": "Debir (above Achor Valley)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.AchorValley.e.o060150070042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:7",
+     "words": [
+      "o060150070042",
+      "o060150070051"
+     ],
+     "check": {
+      "o060150070042": "עֵ֣מֶק",
+      "o060150070051": "עָכוֹר֒"
+     },
+     "lexemes": {
+      "o060150070042": "hbo:6010",
+      "o060150070051": "hbo:5911"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:AchorValley",
+     "label": {
+      "en": "Valley of Achor"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gilgal.2.e.o060150070092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:7",
+     "words": [
+      "o060150070092"
+     ],
+     "check": {
+      "o060150070092": "גִּלְגָּ֗ל"
+     },
+     "lexemes": {
+      "o060150070092": "hbo:1537"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gilgal.2",
+     "label": {
+      "en": "Gilgal (near Shechem)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Adummim.e.o060150070131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:7",
+     "words": [
+      "o060150070131"
+     ],
+     "check": {
+      "o060150070131": "אֲדֻמִּ֔ים"
+     },
+     "lexemes": {
+      "o060150070131": "hbo:0131"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Adummim",
+     "label": {
+      "en": "Ascent of Adummim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.En-shemesh.e.o060150070211",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:7",
+     "words": [
+      "o060150070211",
+      "o060150070221"
+     ],
+     "check": {
+      "o060150070211": "עֵ֣ין",
+      "o060150070221": "שֶׁ֔מֶשׁ"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:En-shemesh",
+     "label": {
+      "en": "En-shemesh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.En-rogel.e.o060150070261",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:7",
+     "words": [
+      "o060150070261",
+      "o060150070271"
+     ],
+     "check": {
+      "o060150070261": "עֵ֥ין",
+      "o060150070271": "רֹגֵֽל"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:En-rogel",
+     "label": {
+      "en": "En-rogel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.HinnomValley.e.o060150080031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:8",
+     "words": [
+      "o060150080031",
+      "o060150080041",
+      "o060150080051"
+     ],
+     "check": {
+      "o060150080031": "גֵּ֣י",
+      "o060150080041": "בֶן",
+      "o060150080051": "הִנֹּ֗ם"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:HinnomValley",
+     "label": {
+      "en": "Valley of Hinnom"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jerusalem.e.o060150080082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:8",
+     "words": [
+      "o060150080082"
+     ],
+     "check": {
+      "o060150080082": "יְבוּסִי֙"
+     },
+     "lexemes": {
+      "o060150080082": "hbo:2983"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jerusalem",
+     "label": {
+      "en": "Jerusalem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jerusalem.e.o060150080111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:8",
+     "words": [
+      "o060150080111"
+     ],
+     "check": {
+      "o060150080111": "יְרֽוּשָׁלִָ֑ם"
+     },
+     "lexemes": {
+      "o060150080111": "hbo:3389"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jerusalem",
+     "label": {
+      "en": "Jerusalem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.HinnomValley.e.o060150080201",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:8",
+     "words": [
+      "o060150080201",
+      "o060150080211"
+     ],
+     "check": {
+      "o060150080201": "גֵֽי",
+      "o060150080211": "הִנֹּם֙"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:HinnomValley",
+     "label": {
+      "en": "Valley of Hinnom"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.RephaimValley.e.o060150080251",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:8",
+     "words": [
+      "o060150080251",
+      "o060150080261"
+     ],
+     "check": {
+      "o060150080251": "עֵֽמֶק",
+      "o060150080261": "רְפָאִ֖ים"
+     },
+     "lexemes": {
+      "o060150080251": "hbo:6010",
+      "o060150080261": "hbo:7497a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:RephaimValley",
+     "label": {
+      "en": "Valley of Rephaim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Nephtoah.e.o060150090081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:9",
+     "words": [
+      "o060150090081"
+     ],
+     "check": {
+      "o060150090081": "נֶפְתּ֔וֹחַ"
+     },
+     "lexemes": {
+      "o060150090081": "hbo:5318"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Nephtoah",
+     "label": {
+      "en": "Waters of Nephtoah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.EphronMount.e.o060150090131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:9",
+     "words": [
+      "o060150090131"
+     ],
+     "check": {
+      "o060150090131": "עֶפְר֑וֹן"
+     },
+     "lexemes": {
+      "o060150090131": "hbo:6085a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:EphronMount",
+     "label": {
+      "en": "Mount Ephron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kiriath-jearim.e.o060150090161",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:9",
+     "words": [
+      "o060150090161"
+     ],
+     "check": {
+      "o060150090161": "בַּעֲלָ֔ה"
+     },
+     "lexemes": {
+      "o060150090161": "hbo:1173"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kiriath-jearim",
+     "label": {
+      "en": "Kiriath-jearim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kiriath-jearim.p.o060150090171",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:9",
+     "words": [
+      "o060150090171"
+     ],
+     "check": {
+      "o060150090171": "הִ֖יא"
+     },
+     "lexemes": {
+      "o060150090171": "hbo:1931a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kiriath-jearim",
+     "label": {
+      "en": "Kiriath-jearim"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kiriath-jearim.e.o060150090181",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:9",
+     "words": [
+      "o060150090181",
+      "o060150090191"
+     ],
+     "check": {
+      "o060150090181": "קִרְיַ֥ת",
+      "o060150090191": "יְעָרִֽים"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kiriath-jearim",
+     "label": {
+      "en": "Kiriath-jearim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kiriath-jearim.e.o060150100032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:10",
+     "words": [
+      "o060150100032"
+     ],
+     "check": {
+      "o060150100032": "בַּעֲלָ֥ה"
+     },
+     "lexemes": {
+      "o060150100032": "hbo:1173"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kiriath-jearim",
+     "label": {
+      "en": "Kiriath-jearim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.SeirMount.2.e.o060150100071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:10",
+     "words": [
+      "o060150100071"
+     ],
+     "check": {
+      "o060150100071": "שֵׂעִ֔יר"
+     },
+     "lexemes": {
+      "o060150100071": "hbo:8165a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:SeirMount.2",
+     "label": {
+      "en": "Mount Seir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Chesalon.e.o060150100121",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:10",
+     "words": [
+      "o060150100121"
+     ],
+     "check": {
+      "o060150100121": "יְעָרִ֛ים"
+     },
+     "lexemes": {
+      "o060150100121": "hbo:3297"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Chesalon",
+     "label": {
+      "en": "Chesalon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Chesalon.p.o060150100141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:10",
+     "words": [
+      "o060150100141"
+     ],
+     "check": {
+      "o060150100141": "הִ֣יא"
+     },
+     "lexemes": {
+      "o060150100141": "hbo:1931a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Chesalon",
+     "label": {
+      "en": "Chesalon"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Chesalon.e.o060150100151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:10",
+     "words": [
+      "o060150100151"
+     ],
+     "check": {
+      "o060150100151": "כְסָל֑וֹן"
+     },
+     "lexemes": {
+      "o060150100151": "hbo:3693"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Chesalon",
+     "label": {
+      "en": "Chesalon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-shemesh.e.o060150100171",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:10",
+     "words": [
+      "o060150100171",
+      "o060150100181"
+     ],
+     "check": {
+      "o060150100171": "בֵּֽית",
+      "o060150100181": "שֶׁ֖מֶשׁ"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-shemesh",
+     "label": {
+      "en": "Beth-shemesh (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Timnah.e.o060150100201",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:10",
+     "words": [
+      "o060150100201"
+     ],
+     "check": {
+      "o060150100201": "תִּמְנָֽה"
+     },
+     "lexemes": {
+      "o060150100201": "hbo:8553"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Timnah",
+     "label": {
+      "en": "Timnah (near Enaim)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ekron.e.o060150110051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:11",
+     "words": [
+      "o060150110051"
+     ],
+     "check": {
+      "o060150110051": "עֶקְרוֹן֮"
+     },
+     "lexemes": {
+      "o060150110051": "hbo:6138"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ekron",
+     "label": {
+      "en": "Ekron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Shikkeron.e.o060150110091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:11",
+     "words": [
+      "o060150110091"
+     ],
+     "check": {
+      "o060150110091": "שִׁכְּר֔וֹנָ"
+     },
+     "lexemes": {
+      "o060150110091": "hbo:7942"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shikkeron",
+     "label": {
+      "en": "Shikkeron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.BaalahMount.e.o060150110122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:11",
+     "words": [
+      "o060150110122"
+     ],
+     "check": {
+      "o060150110122": "בַּעֲלָ֖ה"
+     },
+     "lexemes": {
+      "o060150110122": "hbo:1173"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:BaalahMount",
+     "label": {
+      "en": "Mount Baalah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jabneel.e.o060150110141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:11",
+     "words": [
+      "o060150110141"
+     ],
+     "check": {
+      "o060150110141": "יַבְנְאֵ֑ל"
+     },
+     "lexemes": {
+      "o060150110141": "hbo:2995"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jabneel",
+     "label": {
+      "en": "Jabneel (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.GreatSea.e.o060150120042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:12",
+     "words": [
+      "o060150120042"
+     ],
+     "check": {
+      "o060150120042": "גָּד֖וֹל"
+     },
+     "lexemes": {
+      "o060150120042": "hbo:1419"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:GreatSea",
+     "label": {
+      "en": "Mediterranean Sea"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Judah.e.o060150120091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:12",
+     "words": [
+      "o060150120091"
+     ],
+     "check": {
+      "o060150120091": "יְהוּדָ֛ה"
+     },
+     "lexemes": {
+      "o060150120091": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Judah",
+     "label": {
+      "en": "Tribe of Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Judah.4.e.o060150120091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:12",
+     "words": [
+      "o060150120091"
+     ],
+     "check": {
+      "o060150120091": "יְהוּדָ֛ה"
+     },
+     "lexemes": {
+      "o060150120091": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Judah.4",
+     "label": {
+      "en": "Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.e.o060150130013",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130013"
+     ],
+     "check": {
+      "o060150130013": "כָלֵ֣ב"
+     },
+     "lexemes": {
+      "o060150130013": "hbo:3612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Jephunneh.e.o060150130031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130031"
+     ],
+     "check": {
+      "o060150130031": "יְפֻנֶּ֗ה"
+     },
+     "lexemes": {
+      "o060150130031": "hbo:3312"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Jephunneh",
+     "label": {
+      "en": "Jephunneh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.s.o060150130041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130041"
+     ],
+     "check": {
+      "o060150130041": "נָ֤תַן"
+     },
+     "lexemes": {
+      "o060150130041": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Judah.e.o060150130081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130081"
+     ],
+     "check": {
+      "o060150130081": "יְהוּדָ֔ה"
+     },
+     "lexemes": {
+      "o060150130081": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Judah",
+     "label": {
+      "en": "Tribe of Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Judah.4.e.o060150130081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130081"
+     ],
+     "check": {
+      "o060150130081": "יְהוּדָ֔ה"
+     },
+     "lexemes": {
+      "o060150130081": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Judah.4",
+     "label": {
+      "en": "Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/deity.Lord.e.o060150130111",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130111"
+     ],
+     "check": {
+      "o060150130111": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060150130111": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Joshua.2.e.o060150130122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130122"
+     ],
+     "check": {
+      "o060150130122": "יהוֹשֻׁ֑עַ"
+     },
+     "lexemes": {
+      "o060150130122": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.e.o060150130141",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130141",
+      "o060150130151"
+     ],
+     "check": {
+      "o060150130141": "קִרְיַ֥ת",
+      "o060150130151": "אַרְבַּ֛ע"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Anak.e.o060150130172",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130172"
+     ],
+     "check": {
+      "o060150130172": "עֲנָ֖ק"
+     },
+     "lexemes": {
+      "o060150130172": "hbo:6062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Anak",
+     "label": {
+      "en": "Anak"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.p.o060150130181",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130181"
+     ],
+     "check": {
+      "o060150130181": "הִ֥יא"
+     },
+     "lexemes": {
+      "o060150130181": "hbo:1931a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.e.o060150130191",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:13",
+     "words": [
+      "o060150130191"
+     ],
+     "check": {
+      "o060150130191": "חֶבְרֽוֹן"
+     },
+     "lexemes": {
+      "o060150130191": "hbo:2275"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.e.o060150140031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:14",
+     "words": [
+      "o060150140031"
+     ],
+     "check": {
+      "o060150140031": "כָּלֵ֔ב"
+     },
+     "lexemes": {
+      "o060150140031": "hbo:3612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Anak.e.o060150140072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:14",
+     "words": [
+      "o060150140072"
+     ],
+     "check": {
+      "o060150140072": "עֲנָ֑ק"
+     },
+     "lexemes": {
+      "o060150140072": "hbo:6062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Anak",
+     "label": {
+      "en": "Anak"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Sheshai.e.o060150140091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:14",
+     "words": [
+      "o060150140091"
+     ],
+     "check": {
+      "o060150140091": "שֵׁשַׁ֤י"
+     },
+     "lexemes": {
+      "o060150140091": "hbo:8344"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Sheshai",
+     "label": {
+      "en": "Sheshai"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Ahiman.e.o060150140111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:14",
+     "words": [
+      "o060150140111"
+     ],
+     "check": {
+      "o060150140111": "אֲחִימַן֙"
+     },
+     "lexemes": {
+      "o060150140111": "hbo:0289"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Ahiman",
+     "label": {
+      "en": "Ahiman"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Talmai.e.o060150140131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:14",
+     "words": [
+      "o060150140131"
+     ],
+     "check": {
+      "o060150140131": "תַּלְמַ֔י"
+     },
+     "lexemes": {
+      "o060150140131": "hbo:8526"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Talmai",
+     "label": {
+      "en": "Talmai"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Anak.e.o060150140152",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:14",
+     "words": [
+      "o060150140152"
+     ],
+     "check": {
+      "o060150140152": "עֲנָֽק"
+     },
+     "lexemes": {
+      "o060150140152": "hbo:6062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Anak",
+     "label": {
+      "en": "Anak"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060150150012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:15",
+     "words": [
+      "o060150150012"
+     ],
+     "check": {
+      "o060150150012": "יַּ֣עַל"
+     },
+     "lexemes": {
+      "o060150150012": "hbo:5927"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Debir.e.o060150150051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:15",
+     "words": [
+      "o060150150051"
+     ],
+     "check": {
+      "o060150150051": "דְּבִ֑ר"
+     },
+     "lexemes": {
+      "o060150150051": "hbo:1688"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Debir",
+     "label": {
+      "en": "Debir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Debir.e.o060150150071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:15",
+     "words": [
+      "o060150150071"
+     ],
+     "check": {
+      "o060150150071": "דְּבִ֥ר"
+     },
+     "lexemes": {
+      "o060150150071": "hbo:1688"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Debir",
+     "label": {
+      "en": "Debir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Debir.e.o060150150091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:15",
+     "words": [
+      "o060150150091",
+      "o060150150101"
+     ],
+     "check": {
+      "o060150150091": "קִרְיַת",
+      "o060150150101": "סֵֽפֶר"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Debir",
+     "label": {
+      "en": "Debir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.e.o060150160021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:16",
+     "words": [
+      "o060150160021"
+     ],
+     "check": {
+      "o060150160021": "כָּלֵ֔ב"
+     },
+     "lexemes": {
+      "o060150160021": "hbo:3612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.q.o060150160031",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 15:16",
+     "first": "o060150160031",
+     "last": "o060150160132",
+     "check": {
+      "o060150160031": "אֲשֶׁר",
+      "o060150160132": "י"
+     },
+     "lexemes": {
+      "o060150160031": "hbo:0834",
+      "o060150160132": "hbo:2967a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Debir.e.o060150160061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:16",
+     "words": [
+      "o060150160061",
+      "o060150160071"
+     ],
+     "check": {
+      "o060150160061": "קִרְיַת",
+      "o060150160071": "סֵ֖פֶר"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Debir",
+     "label": {
+      "en": "Debir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060150160092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:16",
+     "words": [
+      "o060150160092"
+     ],
+     "check": {
+      "o060150160092": "נָתַ֥תִּי"
+     },
+     "lexemes": {
+      "o060150160092": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Achsah.e.o060150160121",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:16",
+     "words": [
+      "o060150160121"
+     ],
+     "check": {
+      "o060150160121": "עַכְסָ֥ה"
+     },
+     "lexemes": {
+      "o060150160121": "hbo:5915"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Achsah",
+     "label": {
+      "en": "Achsah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Othniel.e.o060150170021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:17",
+     "words": [
+      "o060150170021"
+     ],
+     "check": {
+      "o060150170021": "עָתְנִיאֵ֥ל"
+     },
+     "lexemes": {
+      "o060150170021": "hbo:6274"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Othniel",
+     "label": {
+      "en": "Othniel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Kenaz.3.e.o060150170041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:17",
+     "words": [
+      "o060150170041"
+     ],
+     "check": {
+      "o060150170041": "קְנַ֖ז"
+     },
+     "lexemes": {
+      "o060150170041": "hbo:7073"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Kenaz.3",
+     "label": {
+      "en": "Kenaz"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.e.o060150170061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:17",
+     "words": [
+      "o060150170061"
+     ],
+     "check": {
+      "o060150170061": "כָלֵ֑ב"
+     },
+     "lexemes": {
+      "o060150170061": "hbo:3612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060150170072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:17",
+     "words": [
+      "o060150170072"
+     ],
+     "check": {
+      "o060150170072": "יִּתֶּן"
+     },
+     "lexemes": {
+      "o060150170072": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Achsah.e.o060150170101",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:17",
+     "words": [
+      "o060150170101"
+     ],
+     "check": {
+      "o060150170101": "עַכְסָ֥ה"
+     },
+     "lexemes": {
+      "o060150170101": "hbo:5915"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Achsah",
+     "label": {
+      "en": "Achsah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Achsah.s.o060150180032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:18",
+     "words": [
+      "o060150180032"
+     ],
+     "check": {
+      "o060150180032": "תְּסִיתֵ֨"
+     },
+     "lexemes": {
+      "o060150180032": "hbo:5496"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Achsah",
+     "label": {
+      "en": "Achsah"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Othniel.s.o060150180042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:18",
+     "words": [
+      "o060150180042"
+     ],
+     "check": {
+      "o060150180042": "שְׁא֤וֹל"
+     },
+     "lexemes": {
+      "o060150180042": "hbo:7592"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Othniel",
+     "label": {
+      "en": "Othniel"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Achsah.s.o060150180082",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:18",
+     "words": [
+      "o060150180082"
+     ],
+     "check": {
+      "o060150180082": "תִּצְנַ֖ח"
+     },
+     "lexemes": {
+      "o060150180082": "hbo:6795"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Achsah",
+     "label": {
+      "en": "Achsah"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/fauna.Donkey.e.o060150180102",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:18",
+     "words": [
+      "o060150180102"
+     ],
+     "check": {
+      "o060150180102": "חֲמ֑וֹר"
+     },
+     "lexemes": {
+      "o060150180102": "hbo:2543"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Donkey",
+     "label": {
+      "en": "Donkey"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.e.o060150180131",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:18",
+     "words": [
+      "o060150180131"
+     ],
+     "check": {
+      "o060150180131": "כָּלֵ֖ב"
+     },
+     "lexemes": {
+      "o060150180131": "hbo:3612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.q.o060150180141",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:18",
+     "words": [
+      "o060150180141",
+      "o060150180151",
+      "o060150180152"
+     ],
+     "check": {
+      "o060150180141": "מַה",
+      "o060150180151": "לָּֽ",
+      "o060150180152": "ךְ"
+     },
+     "lexemes": {
+      "o060150180141": "hbo:4100",
+      "o060150180151": "hbo:3807a",
+      "o060150180152": "hbo:3509c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Achsah.s.o060150190012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:19",
+     "words": [
+      "o060150190012"
+     ],
+     "check": {
+      "o060150190012": "תֹּ֜אמֶר"
+     },
+     "lexemes": {
+      "o060150190012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Achsah",
+     "label": {
+      "en": "Achsah"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Achsah.q.o060150190021",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 15:19",
+     "first": "o060150190021",
+     "last": "o060150190121",
+     "check": {
+      "o060150190021": "תְּנָ",
+      "o060150190121": "מָ֑יִם"
+     },
+     "lexemes": {
+      "o060150190021": "hbo:5414",
+      "o060150190121": "hbo:4325"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Achsah",
+     "label": {
+      "en": "Achsah"
+     }
+    }
+   ],
+   "source": {
+    "field": "speeches",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060150190021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:19",
+     "words": [
+      "o060150190021"
+     ],
+     "check": {
+      "o060150190021": "תְּנָ"
+     },
+     "lexemes": {
+      "o060150190021": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Negeb.e.o060150190072",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:19",
+     "words": [
+      "o060150190072"
+     ],
+     "check": {
+      "o060150190072": "נֶּ֨גֶב֙"
+     },
+     "lexemes": {
+      "o060150190072": "hbo:5045"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Negeb",
+     "label": {
+      "en": "Negev"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060150190081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:19",
+     "words": [
+      "o060150190081"
+     ],
+     "check": {
+      "o060150190081": "נְתַתָּ֔"
+     },
+     "lexemes": {
+      "o060150190081": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060150190092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:19",
+     "words": [
+      "o060150190092"
+     ],
+     "check": {
+      "o060150190092": "נָתַתָּ֥ה"
+     },
+     "lexemes": {
+      "o060150190092": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Caleb.s.o060150190132",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:19",
+     "words": [
+      "o060150190132"
+     ],
+     "check": {
+      "o060150190132": "יִּתֶּן"
+     },
+     "lexemes": {
+      "o060150190132": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Judah.e.o060150200051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:20",
+     "words": [
+      "o060150200051"
+     ],
+     "check": {
+      "o060150200051": "יְהוּדָ֖ה"
+     },
+     "lexemes": {
+      "o060150200051": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Judah",
+     "label": {
+      "en": "Tribe of Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Judah.4.e.o060150200051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:20",
+     "words": [
+      "o060150200051"
+     ],
+     "check": {
+      "o060150200051": "יְהוּדָ֖ה"
+     },
+     "lexemes": {
+      "o060150200051": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Judah.4",
+     "label": {
+      "en": "Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Judah.e.o060150210061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:21",
+     "words": [
+      "o060150210061"
+     ],
+     "check": {
+      "o060150210061": "יְהוּדָ֔ה"
+     },
+     "lexemes": {
+      "o060150210061": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Judah",
+     "label": {
+      "en": "Tribe of Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Judah.4.e.o060150210061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:21",
+     "words": [
+      "o060150210061"
+     ],
+     "check": {
+      "o060150210061": "יְהוּדָ֔ה"
+     },
+     "lexemes": {
+      "o060150210061": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Judah.4",
+     "label": {
+      "en": "Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Edom.e.o060150210091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:21",
+     "words": [
+      "o060150210091"
+     ],
+     "check": {
+      "o060150210091": "אֱד֖וֹם"
+     },
+     "lexemes": {
+      "o060150210091": "hbo:0123"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Edom",
+     "label": {
+      "en": "Edom"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Negeb.e.o060150210102",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:21",
+     "words": [
+      "o060150210102"
+     ],
+     "check": {
+      "o060150210102": "נֶּ֑גְבָּ"
+     },
+     "lexemes": {
+      "o060150210102": "hbo:5045"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Negeb",
+     "label": {
+      "en": "Negev"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kabzeel.e.o060150210111",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:21",
+     "words": [
+      "o060150210111"
+     ],
+     "check": {
+      "o060150210111": "קַבְצְאֵ֥ל"
+     },
+     "lexemes": {
+      "o060150210111": "hbo:6909"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kabzeel",
+     "label": {
+      "en": "Kabzeel"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Eder.e.o060150210122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:21",
+     "words": [
+      "o060150210122"
+     ],
+     "check": {
+      "o060150210122": "עֵ֖דֶר"
+     },
+     "lexemes": {
+      "o060150210122": "hbo:5740a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Eder",
+     "label": {
+      "en": "Eder (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jagur.e.o060150210132",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:21",
+     "words": [
+      "o060150210132"
+     ],
+     "check": {
+      "o060150210132": "יָגֽוּר"
+     },
+     "lexemes": {
+      "o060150210132": "hbo:3017"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jagur",
+     "label": {
+      "en": "Jagur"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kinah.e.o060150220012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:22",
+     "words": [
+      "o060150220012"
+     ],
+     "check": {
+      "o060150220012": "קִינָ֥ה"
+     },
+     "lexemes": {
+      "o060150220012": "hbo:7016"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kinah",
+     "label": {
+      "en": "Kinah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Dimonah.e.o060150220022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:22",
+     "words": [
+      "o060150220022"
+     ],
+     "check": {
+      "o060150220022": "דִֽימוֹנָ֖ה"
+     },
+     "lexemes": {
+      "o060150220022": "hbo:1776"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Dimonah",
+     "label": {
+      "en": "Dimonah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Adadah.e.o060150220032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:22",
+     "words": [
+      "o060150220032"
+     ],
+     "check": {
+      "o060150220032": "עַדְעָדָֽה"
+     },
+     "lexemes": {
+      "o060150220032": "hbo:5735"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Adadah",
+     "label": {
+      "en": "Adadah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kadesh-barnea.e.o060150230012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:23",
+     "words": [
+      "o060150230012"
+     ],
+     "check": {
+      "o060150230012": "קֶ֥דֶשׁ"
+     },
+     "lexemes": {
+      "o060150230012": "hbo:6943"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kadesh-barnea",
+     "label": {
+      "en": "Kadesh-barnea"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hazor.2.e.o060150230022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:23",
+     "words": [
+      "o060150230022"
+     ],
+     "check": {
+      "o060150230022": "חָצ֖וֹר"
+     },
+     "lexemes": {
+      "o060150230022": "hbo:2674"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor.2",
+     "label": {
+      "en": "Hazor (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ithnan.e.o060150230032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:23",
+     "words": [
+      "o060150230032"
+     ],
+     "check": {
+      "o060150230032": "יִתְנָֽן"
+     },
+     "lexemes": {
+      "o060150230032": "hbo:3497"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ithnan",
+     "label": {
+      "en": "Ithnan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ziph.e.o060150240011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:24",
+     "words": [
+      "o060150240011"
+     ],
+     "check": {
+      "o060150240011": "זִ֥יף"
+     },
+     "lexemes": {
+      "o060150240011": "hbo:2128"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ziph",
+     "label": {
+      "en": "Ziph (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Telem.e.o060150240022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:24",
+     "words": [
+      "o060150240022"
+     ],
+     "check": {
+      "o060150240022": "טֶ֖לֶם"
+     },
+     "lexemes": {
+      "o060150240022": "hbo:2928a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Telem",
+     "label": {
+      "en": "Telem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Baalath-beer.e.o060150240032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:24",
+     "words": [
+      "o060150240032"
+     ],
+     "check": {
+      "o060150240032": "בְעָלֽוֹת"
+     },
+     "lexemes": {
+      "o060150240032": "hbo:1175"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Baalath-beer",
+     "label": {
+      "en": "Baalath-beer"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hazor-hadattah.e.o060150250012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:25",
+     "words": [
+      "o060150250012",
+      "o060150250021"
+     ],
+     "check": {
+      "o060150250012": "חָצ֤וֹר",
+      "o060150250021": "חֲדַתָּה֙"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor-hadattah",
+     "label": {
+      "en": "Hazor-hadattah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kerioth-hezron.e.o060150250032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:25",
+     "words": [
+      "o060150250032",
+      "o060150250041"
+     ],
+     "check": {
+      "o060150250032": "קְרִיּ֔וֹת",
+      "o060150250041": "חֶצְר֖וֹן"
+     },
+     "lexemes": {
+      "o060150250032": "hbo:7152",
+      "o060150250041": "hbo:2696a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kerioth-hezron",
+     "label": {
+      "en": "Kerioth-hezron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hazor.3.e.o060150250061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:25",
+     "words": [
+      "o060150250061"
+     ],
+     "check": {
+      "o060150250061": "חָצֽוֹר"
+     },
+     "lexemes": {
+      "o060150250061": "hbo:2674"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor.3",
+     "label": {
+      "en": "Hazor"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Amam.e.o060150260011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:26",
+     "words": [
+      "o060150260011"
+     ],
+     "check": {
+      "o060150260011": "אֲמָ֥ם"
+     },
+     "lexemes": {
+      "o060150260011": "hbo:0538"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Amam",
+     "label": {
+      "en": "Amam"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Shema.e.o060150260022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:26",
+     "words": [
+      "o060150260022"
+     ],
+     "check": {
+      "o060150260022": "שְׁמַ֖ע"
+     },
+     "lexemes": {
+      "o060150260022": "hbo:8090"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shema",
+     "label": {
+      "en": "Shema"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Moladah.e.o060150260032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:26",
+     "words": [
+      "o060150260032"
+     ],
+     "check": {
+      "o060150260032": "מוֹלָדָֽה"
+     },
+     "lexemes": {
+      "o060150260032": "hbo:4137"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Moladah",
+     "label": {
+      "en": "Moladah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hazar-gaddah.e.o060150270012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:27",
+     "words": [
+      "o060150270012",
+      "o060150270021"
+     ],
+     "check": {
+      "o060150270012": "חֲצַ֥ר",
+      "o060150270021": "גַּדָּ֛ה"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazar-gaddah",
+     "label": {
+      "en": "Hazar-gaddah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Heshmon.e.o060150270032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:27",
+     "words": [
+      "o060150270032"
+     ],
+     "check": {
+      "o060150270032": "חֶשְׁמ֖וֹן"
+     },
+     "lexemes": {
+      "o060150270032": "hbo:2829"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Heshmon",
+     "label": {
+      "en": "Heshmon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-pelet.e.o060150270042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:27",
+     "words": [
+      "o060150270042",
+      "o060150270051"
+     ],
+     "check": {
+      "o060150270042": "בֵ֥ית",
+      "o060150270051": "פָּֽלֶט"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-pelet",
+     "label": {
+      "en": "Beth-pelet"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hazar-shual.e.o060150280012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:28",
+     "words": [
+      "o060150280012",
+      "o060150280021"
+     ],
+     "check": {
+      "o060150280012": "חֲצַ֥ר",
+      "o060150280021": "שׁוּעָ֛ל"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazar-shual",
+     "label": {
+      "en": "Hazar-shual"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beersheba.e.o060150280032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:28",
+     "words": [
+      "o060150280032",
+      "o060150280041"
+     ],
+     "check": {
+      "o060150280032": "בְאֵ֥ר",
+      "o060150280041": "שֶׁ֖בַע"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beersheba",
+     "label": {
+      "en": "Beersheba (in the Negev)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Biziothiah.e.o060150280052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:28",
+     "words": [
+      "o060150280052"
+     ],
+     "check": {
+      "o060150280052": "בִזְיוֹתְיָֽה"
+     },
+     "lexemes": {
+      "o060150280052": "hbo:0964"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Biziothiah",
+     "label": {
+      "en": "Biziothiah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Baalah.e.o060150290011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:29",
+     "words": [
+      "o060150290011"
+     ],
+     "check": {
+      "o060150290011": "בַּעֲלָ֥ה"
+     },
+     "lexemes": {
+      "o060150290011": "hbo:1173"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Baalah",
+     "label": {
+      "en": "Baalah (in the Negev)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Iim.e.o060150290022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:29",
+     "words": [
+      "o060150290022"
+     ],
+     "check": {
+      "o060150290022": "עִיִּ֖ים"
+     },
+     "lexemes": {
+      "o060150290022": "hbo:5864"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Iim",
+     "label": {
+      "en": "Iim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ezem.e.o060150290032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:29",
+     "words": [
+      "o060150290032"
+     ],
+     "check": {
+      "o060150290032": "עָֽצֶם"
+     },
+     "lexemes": {
+      "o060150290032": "hbo:6107"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ezem",
+     "label": {
+      "en": "Ezem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Eltolad.e.o060150300012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:30",
+     "words": [
+      "o060150300012"
+     ],
+     "check": {
+      "o060150300012": "אֶלְתּוֹלַ֥ד"
+     },
+     "lexemes": {
+      "o060150300012": "hbo:0513"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Eltolad",
+     "label": {
+      "en": "Eltolad"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Chesil.e.o060150300022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:30",
+     "words": [
+      "o060150300022"
+     ],
+     "check": {
+      "o060150300022": "כְסִ֖יל"
+     },
+     "lexemes": {
+      "o060150300022": "hbo:3686"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Chesil",
+     "label": {
+      "en": "Chesil"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Zephath.e.o060150300032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:30",
+     "words": [
+      "o060150300032"
+     ],
+     "check": {
+      "o060150300032": "חָרְמָֽה"
+     },
+     "lexemes": {
+      "o060150300032": "hbo:2767"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Zephath",
+     "label": {
+      "en": "Zephath"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ziklag.e.o060150310012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:31",
+     "words": [
+      "o060150310012"
+     ],
+     "check": {
+      "o060150310012": "צִֽקְלַ֥ג"
+     },
+     "lexemes": {
+      "o060150310012": "hbo:6860"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ziklag",
+     "label": {
+      "en": "Ziklag"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Madmannah.e.o060150310022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:31",
+     "words": [
+      "o060150310022"
+     ],
+     "check": {
+      "o060150310022": "מַדְמַנָּ֖ה"
+     },
+     "lexemes": {
+      "o060150310022": "hbo:4089"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Madmannah",
+     "label": {
+      "en": "Madmannah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Sansannah.e.o060150310032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:31",
+     "words": [
+      "o060150310032"
+     ],
+     "check": {
+      "o060150310032": "סַנְסַנָּֽה"
+     },
+     "lexemes": {
+      "o060150310032": "hbo:5578"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Sansannah",
+     "label": {
+      "en": "Sansannah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Lebaoth.e.o060150320012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:32",
+     "words": [
+      "o060150320012"
+     ],
+     "check": {
+      "o060150320012": "לְבָא֥וֹת"
+     },
+     "lexemes": {
+      "o060150320012": "hbo:3822"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Lebaoth",
+     "label": {
+      "en": "Lebaoth"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Sharuhen.e.o060150320022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:32",
+     "words": [
+      "o060150320022"
+     ],
+     "check": {
+      "o060150320022": "שִׁלְחִ֖ים"
+     },
+     "lexemes": {
+      "o060150320022": "hbo:7978"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Sharuhen",
+     "label": {
+      "en": "Sharuhen"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ain.2.e.o060150320032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:32",
+     "words": [
+      "o060150320032"
+     ],
+     "check": {
+      "o060150320032": "עַ֣יִן"
+     },
+     "lexemes": {
+      "o060150320032": "hbo:5871"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ain.2",
+     "label": {
+      "en": "Ain (of Simeon)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Shephelah.e.o060150330012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:33",
+     "words": [
+      "o060150330012"
+     ],
+     "check": {
+      "o060150330012": "שְּׁפֵלָ֑ה"
+     },
+     "lexemes": {
+      "o060150330012": "hbo:8219"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shephelah",
+     "label": {
+      "en": "Shephelah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Eshtaol.e.o060150330021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:33",
+     "words": [
+      "o060150330021"
+     ],
+     "check": {
+      "o060150330021": "אֶשְׁתָּא֥וֹל"
+     },
+     "lexemes": {
+      "o060150330021": "hbo:0847"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Eshtaol",
+     "label": {
+      "en": "Eshtaol"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Zorah.e.o060150330032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:33",
+     "words": [
+      "o060150330032"
+     ],
+     "check": {
+      "o060150330032": "צָרְעָ֖ה"
+     },
+     "lexemes": {
+      "o060150330032": "hbo:6881"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Zorah",
+     "label": {
+      "en": "Zorah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ashnah.e.o060150330042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:33",
+     "words": [
+      "o060150330042"
+     ],
+     "check": {
+      "o060150330042": "אַשְׁנָֽה"
+     },
+     "lexemes": {
+      "o060150330042": "hbo:0823"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ashnah",
+     "label": {
+      "en": "Ashnah (Joshua 15:33)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Zanoah.e.o060150340012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:34",
+     "words": [
+      "o060150340012"
+     ],
+     "check": {
+      "o060150340012": "זָנ֨וֹחַ֙"
+     },
+     "lexemes": {
+      "o060150340012": "hbo:2182"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Zanoah",
+     "label": {
+      "en": "Zanoah (in the Shephelah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.En-gannim.e.o060150340022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:34",
+     "words": [
+      "o060150340022",
+      "o060150340031"
+     ],
+     "check": {
+      "o060150340022": "עֵ֣ין",
+      "o060150340031": "גַּנִּ֔ים"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:En-gannim",
+     "label": {
+      "en": "En-gannim (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Tappuah.2.e.o060150340041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:34",
+     "words": [
+      "o060150340041"
+     ],
+     "check": {
+      "o060150340041": "תַּפּ֖וּחַ"
+     },
+     "lexemes": {
+      "o060150340041": "hbo:8599"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Tappuah.2",
+     "label": {
+      "en": "Tappuah (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Enam.e.o060150340053",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:34",
+     "words": [
+      "o060150340053"
+     ],
+     "check": {
+      "o060150340053": "עֵינָֽם"
+     },
+     "lexemes": {
+      "o060150340053": "hbo:5879a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Enam",
+     "label": {
+      "en": "Enam"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jarmuth.e.o060150350011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:35",
+     "words": [
+      "o060150350011"
+     ],
+     "check": {
+      "o060150350011": "יַרְמוּת֙"
+     },
+     "lexemes": {
+      "o060150350011": "hbo:3412"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jarmuth",
+     "label": {
+      "en": "Jarmuth (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Adullam.e.o060150350022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:35",
+     "words": [
+      "o060150350022"
+     ],
+     "check": {
+      "o060150350022": "עֲדֻלָּ֔ם"
+     },
+     "lexemes": {
+      "o060150350022": "hbo:5725"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Adullam",
+     "label": {
+      "en": "Adullam"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Socoh.e.o060150350031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:35",
+     "words": [
+      "o060150350031"
+     ],
+     "check": {
+      "o060150350031": "שׂוֹכֹ֖ה"
+     },
+     "lexemes": {
+      "o060150350031": "hbo:7755"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Socoh",
+     "label": {
+      "en": "Socoh (in the Shephelah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Azekah.e.o060150350042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:35",
+     "words": [
+      "o060150350042"
+     ],
+     "check": {
+      "o060150350042": "עֲזֵקָֽה"
+     },
+     "lexemes": {
+      "o060150350042": "hbo:5825"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Azekah",
+     "label": {
+      "en": "Azekah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Shaaraim.e.o060150360012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:36",
+     "words": [
+      "o060150360012"
+     ],
+     "check": {
+      "o060150360012": "שַׁעֲרַ֨יִם֙"
+     },
+     "lexemes": {
+      "o060150360012": "hbo:8189"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shaaraim",
+     "label": {
+      "en": "Shaaraim (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Adithaim.e.o060150360022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:36",
+     "words": [
+      "o060150360022"
+     ],
+     "check": {
+      "o060150360022": "עֲדִיתַ֔יִם"
+     },
+     "lexemes": {
+      "o060150360022": "hbo:5723"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Adithaim",
+     "label": {
+      "en": "Adithaim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gederah.e.o060150360033",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:36",
+     "words": [
+      "o060150360033"
+     ],
+     "check": {
+      "o060150360033": "גְּדֵרָ֖ה"
+     },
+     "lexemes": {
+      "o060150360033": "hbo:1449"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gederah",
+     "label": {
+      "en": "Gederah (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gederothaim.e.o060150360042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:36",
+     "words": [
+      "o060150360042"
+     ],
+     "check": {
+      "o060150360042": "גְדֵרֹתָ֑יִם"
+     },
+     "lexemes": {
+      "o060150360042": "hbo:1453"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gederothaim",
+     "label": {
+      "en": "Gederothaim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Zenan.e.o060150370011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:37",
+     "words": [
+      "o060150370011"
+     ],
+     "check": {
+      "o060150370011": "צְנָ֥ן"
+     },
+     "lexemes": {
+      "o060150370011": "hbo:6799"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Zenan",
+     "label": {
+      "en": "Zenan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hadashah.e.o060150370022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:37",
+     "words": [
+      "o060150370022"
+     ],
+     "check": {
+      "o060150370022": "חֲדָשָׁ֖ה"
+     },
+     "lexemes": {
+      "o060150370022": "hbo:2322"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hadashah",
+     "label": {
+      "en": "Hadashah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Migdal-gad.e.o060150370032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:37",
+     "words": [
+      "o060150370032",
+      "o060150370041"
+     ],
+     "check": {
+      "o060150370032": "מִגְדַּל",
+      "o060150370041": "גָּֽד"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Migdal-gad",
+     "label": {
+      "en": "Migdal-gad"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Dilean.e.o060150380012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:38",
+     "words": [
+      "o060150380012"
+     ],
+     "check": {
+      "o060150380012": "דִלְעָ֥ן"
+     },
+     "lexemes": {
+      "o060150380012": "hbo:1810"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Dilean",
+     "label": {
+      "en": "Dilan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Mizpeh.3.e.o060150380023",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:38",
+     "words": [
+      "o060150380023"
+     ],
+     "check": {
+      "o060150380023": "מִּצְפֶּ֖ה"
+     },
+     "lexemes": {
+      "o060150380023": "hbo:4708"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Mizpeh.3",
+     "label": {
+      "en": "Mizpeh (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Joktheel.e.o060150380032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:38",
+     "words": [
+      "o060150380032"
+     ],
+     "check": {
+      "o060150380032": "יָקְתְאֵֽל"
+     },
+     "lexemes": {
+      "o060150380032": "hbo:3371"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Joktheel",
+     "label": {
+      "en": "Joktheel (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Lachish.e.o060150390011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:39",
+     "words": [
+      "o060150390011"
+     ],
+     "check": {
+      "o060150390011": "לָכִ֥ישׁ"
+     },
+     "lexemes": {
+      "o060150390011": "hbo:3923"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Lachish",
+     "label": {
+      "en": "Lachish"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Bozkath.e.o060150390022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:39",
+     "words": [
+      "o060150390022"
+     ],
+     "check": {
+      "o060150390022": "בָצְקַ֖ת"
+     },
+     "lexemes": {
+      "o060150390022": "hbo:1218"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bozkath",
+     "label": {
+      "en": "Bozkath"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Eglon.e.o060150390032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:39",
+     "words": [
+      "o060150390032"
+     ],
+     "check": {
+      "o060150390032": "עֶגְלֽוֹן"
+     },
+     "lexemes": {
+      "o060150390032": "hbo:5700a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Eglon",
+     "label": {
+      "en": "Eglon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Cabbon.e.o060150400012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:40",
+     "words": [
+      "o060150400012"
+     ],
+     "check": {
+      "o060150400012": "כַבּ֥וֹן"
+     },
+     "lexemes": {
+      "o060150400012": "hbo:3522"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Cabbon",
+     "label": {
+      "en": "Cabbon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Lahmam.e.o060150400022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:40",
+     "words": [
+      "o060150400022"
+     ],
+     "check": {
+      "o060150400022": "לַחְמָ֖ס"
+     },
+     "lexemes": {
+      "o060150400022": "hbo:3903"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Lahmam",
+     "label": {
+      "en": "Lahmas"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Chitlish.e.o060150400032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:40",
+     "words": [
+      "o060150400032"
+     ],
+     "check": {
+      "o060150400032": "כִתְלִֽישׁ"
+     },
+     "lexemes": {
+      "o060150400032": "hbo:3798"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Chitlish",
+     "label": {
+      "en": "Chitlish"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gederoth.e.o060150410012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:41",
+     "words": [
+      "o060150410012"
+     ],
+     "check": {
+      "o060150410012": "גְדֵר֕וֹת"
+     },
+     "lexemes": {
+      "o060150410012": "hbo:1450"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gederoth",
+     "label": {
+      "en": "Gederoth"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-dagon.e.o060150410021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:41",
+     "words": [
+      "o060150410021",
+      "o060150410031"
+     ],
+     "check": {
+      "o060150410021": "בֵּית",
+      "o060150410031": "דָּג֥וֹן"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-dagon",
+     "label": {
+      "en": "Beth-dagon (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Naamah.e.o060150410042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:41",
+     "words": [
+      "o060150410042"
+     ],
+     "check": {
+      "o060150410042": "נַעֲמָ֖ה"
+     },
+     "lexemes": {
+      "o060150410042": "hbo:5279a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Naamah",
+     "label": {
+      "en": "Naamah (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Makkedah.e.o060150410052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:41",
+     "words": [
+      "o060150410052"
+     ],
+     "check": {
+      "o060150410052": "מַקֵּדָ֑ה"
+     },
+     "lexemes": {
+      "o060150410052": "hbo:4719"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Makkedah",
+     "label": {
+      "en": "Makkedah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Libnah.2.e.o060150420011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:42",
+     "words": [
+      "o060150420011"
+     ],
+     "check": {
+      "o060150420011": "לִבְנָ֥ה"
+     },
+     "lexemes": {
+      "o060150420011": "hbo:3841"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Libnah.2",
+     "label": {
+      "en": "Libnah (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ether.e.o060150420022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:42",
+     "words": [
+      "o060150420022"
+     ],
+     "check": {
+      "o060150420022": "עֶ֖תֶר"
+     },
+     "lexemes": {
+      "o060150420022": "hbo:6281"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ether",
+     "label": {
+      "en": "Ether (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ashan.e.o060150420032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:42",
+     "words": [
+      "o060150420032"
+     ],
+     "check": {
+      "o060150420032": "עָשָֽׁן"
+     },
+     "lexemes": {
+      "o060150420032": "hbo:6228"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ashan",
+     "label": {
+      "en": "Ashan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Iphtah.e.o060150430012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:43",
+     "words": [
+      "o060150430012"
+     ],
+     "check": {
+      "o060150430012": "יִפְתָּ֥ח"
+     },
+     "lexemes": {
+      "o060150430012": "hbo:3316a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Iphtah",
+     "label": {
+      "en": "Iphtah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ashnah.e.o060150430022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:43",
+     "words": [
+      "o060150430022"
+     ],
+     "check": {
+      "o060150430022": "אַשְׁנָ֖ה"
+     },
+     "lexemes": {
+      "o060150430022": "hbo:0823"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ashnah",
+     "label": {
+      "en": "Ashnah (Joshua 15:33)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Nezib.e.o060150430032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:43",
+     "words": [
+      "o060150430032"
+     ],
+     "check": {
+      "o060150430032": "נְצִֽיב"
+     },
+     "lexemes": {
+      "o060150430032": "hbo:5334"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Nezib",
+     "label": {
+      "en": "Nezib"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Keilah.e.o060150440012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:44",
+     "words": [
+      "o060150440012"
+     ],
+     "check": {
+      "o060150440012": "קְעִילָ֥ה"
+     },
+     "lexemes": {
+      "o060150440012": "hbo:7084"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Keilah",
+     "label": {
+      "en": "Keilah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Achzib.e.o060150440022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:44",
+     "words": [
+      "o060150440022"
+     ],
+     "check": {
+      "o060150440022": "אַכְזִ֖יב"
+     },
+     "lexemes": {
+      "o060150440022": "hbo:0392"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Achzib",
+     "label": {
+      "en": "Achzib (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Mareshah.e.o060150440032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:44",
+     "words": [
+      "o060150440032"
+     ],
+     "check": {
+      "o060150440032": "מָֽרֵאשָׁ֑ה"
+     },
+     "lexemes": {
+      "o060150440032": "hbo:4762a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Mareshah",
+     "label": {
+      "en": "Mareshah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ekron.e.o060150450011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:45",
+     "words": [
+      "o060150450011"
+     ],
+     "check": {
+      "o060150450011": "עֶקְר֥וֹן"
+     },
+     "lexemes": {
+      "o060150450011": "hbo:6138"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ekron",
+     "label": {
+      "en": "Ekron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ekron.e.o060150460012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:46",
+     "words": [
+      "o060150460012"
+     ],
+     "check": {
+      "o060150460012": "עֶקְר֖וֹן"
+     },
+     "lexemes": {
+      "o060150460012": "hbo:6138"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ekron",
+     "label": {
+      "en": "Ekron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ashdod.e.o060150460071",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:46",
+     "words": [
+      "o060150460071"
+     ],
+     "check": {
+      "o060150460071": "אַשְׁדּ֖וֹד"
+     },
+     "lexemes": {
+      "o060150460071": "hbo:0795"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ashdod",
+     "label": {
+      "en": "Ashdod"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ashdod.e.o060150470011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:47",
+     "words": [
+      "o060150470011"
+     ],
+     "check": {
+      "o060150470011": "אַשְׁדּ֞וֹד"
+     },
+     "lexemes": {
+      "o060150470011": "hbo:0795"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ashdod",
+     "label": {
+      "en": "Ashdod"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gaza.e.o060150470041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:47",
+     "words": [
+      "o060150470041"
+     ],
+     "check": {
+      "o060150470041": "עַזָּ֥ה"
+     },
+     "lexemes": {
+      "o060150470041": "hbo:5804"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gaza",
+     "label": {
+      "en": "Gaza"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.BrookOfEgypt.e.o060150470081",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:47",
+     "words": [
+      "o060150470081",
+      "o060150470091"
+     ],
+     "check": {
+      "o060150470081": "נַ֣חַל",
+      "o060150470091": "מִצְרָ֑יִם"
+     },
+     "lexemes": {
+      "o060150470081": "hbo:5158",
+      "o060150470091": "hbo:4714"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:BrookOfEgypt",
+     "label": {
+      "en": "Brook of Egypt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.GreatSea.e.o060150470122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:47",
+     "words": [
+      "o060150470122"
+     ],
+     "check": {
+      "o060150470122": "גָּד֖וֹל"
+     },
+     "lexemes": {
+      "o060150470122": "hbo:1419"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:GreatSea",
+     "label": {
+      "en": "Mediterranean Sea"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Shamir.e.o060150480021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:48",
+     "words": [
+      "o060150480021"
+     ],
+     "check": {
+      "o060150480021": "שָׁמִ֥יר"
+     },
+     "lexemes": {
+      "o060150480021": "hbo:8069a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shamir",
+     "label": {
+      "en": "Shamir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jattir.e.o060150480032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:48",
+     "words": [
+      "o060150480032"
+     ],
+     "check": {
+      "o060150480032": "יַתִּ֖יר"
+     },
+     "lexemes": {
+      "o060150480032": "hbo:3492"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jattir",
+     "label": {
+      "en": "Jattir"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Socoh.2.e.o060150480042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:48",
+     "words": [
+      "o060150480042"
+     ],
+     "check": {
+      "o060150480042": "שׂוֹכֹֽה"
+     },
+     "lexemes": {
+      "o060150480042": "hbo:7755"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Socoh.2",
+     "label": {
+      "en": "Socoh (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Dannah.e.o060150490012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:49",
+     "words": [
+      "o060150490012"
+     ],
+     "check": {
+      "o060150490012": "דַנָּ֥ה"
+     },
+     "lexemes": {
+      "o060150490012": "hbo:1837"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Dannah",
+     "label": {
+      "en": "Dannah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Debir.e.o060150490022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:49",
+     "words": [
+      "o060150490022",
+      "o060150490031"
+     ],
+     "check": {
+      "o060150490022": "קִרְיַת",
+      "o060150490031": "סַנָּ֖ה"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Debir",
+     "label": {
+      "en": "Debir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Debir.p.o060150490041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:49",
+     "words": [
+      "o060150490041"
+     ],
+     "check": {
+      "o060150490041": "הִ֥יא"
+     },
+     "lexemes": {
+      "o060150490041": "hbo:1931a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Debir",
+     "label": {
+      "en": "Debir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Debir.e.o060150490051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:49",
+     "words": [
+      "o060150490051"
+     ],
+     "check": {
+      "o060150490051": "דְבִֽר"
+     },
+     "lexemes": {
+      "o060150490051": "hbo:1688"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Debir",
+     "label": {
+      "en": "Debir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Anab.e.o060150500012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:50",
+     "words": [
+      "o060150500012"
+     ],
+     "check": {
+      "o060150500012": "עֲנָ֥ב"
+     },
+     "lexemes": {
+      "o060150500012": "hbo:6024"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Anab",
+     "label": {
+      "en": "Anab"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Eshtemoa.e.o060150500022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:50",
+     "words": [
+      "o060150500022"
+     ],
+     "check": {
+      "o060150500022": "אֶשְׁתְּמֹ֖ה"
+     },
+     "lexemes": {
+      "o060150500022": "hbo:0851"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Eshtemoa",
+     "label": {
+      "en": "Eshtemoa"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Anim.e.o060150500032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:50",
+     "words": [
+      "o060150500032"
+     ],
+     "check": {
+      "o060150500032": "עָנִֽים"
+     },
+     "lexemes": {
+      "o060150500032": "hbo:6044"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Anim",
+     "label": {
+      "en": "Anim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Goshen.2.e.o060150510012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:51",
+     "words": [
+      "o060150510012"
+     ],
+     "check": {
+      "o060150510012": "גֹ֥שֶׁן"
+     },
+     "lexemes": {
+      "o060150510012": "hbo:1657"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Goshen.2",
+     "label": {
+      "en": "Goshen (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Holon.e.o060150510022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:51",
+     "words": [
+      "o060150510022"
+     ],
+     "check": {
+      "o060150510022": "חֹלֹ֖ן"
+     },
+     "lexemes": {
+      "o060150510022": "hbo:2473"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Holon",
+     "label": {
+      "en": "Holon (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Giloh.e.o060150510032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:51",
+     "words": [
+      "o060150510032"
+     ],
+     "check": {
+      "o060150510032": "גִלֹ֑ה"
+     },
+     "lexemes": {
+      "o060150510032": "hbo:1542"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Giloh",
+     "label": {
+      "en": "Giloh"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Arab.e.o060150520011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:52",
+     "words": [
+      "o060150520011"
+     ],
+     "check": {
+      "o060150520011": "אֲרַ֥ב"
+     },
+     "lexemes": {
+      "o060150520011": "hbo:0694"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Arab",
+     "label": {
+      "en": "Arab"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Dumah.2.e.o060150520022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:52",
+     "words": [
+      "o060150520022"
+     ],
+     "check": {
+      "o060150520022": "רוּמָ֖ה"
+     },
+     "lexemes": {
+      "o060150520022": "hbo:7316"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Dumah.2",
+     "label": {
+      "en": "Dumah (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Eshan.e.o060150520032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:52",
+     "words": [
+      "o060150520032"
+     ],
+     "check": {
+      "o060150520032": "אֶשְׁעָֽן"
+     },
+     "lexemes": {
+      "o060150520032": "hbo:0824"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Eshan",
+     "label": {
+      "en": "Eshan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Janim.e.o060150530022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:53",
+     "words": [
+      "o060150530022"
+     ],
+     "check": {
+      "o060150530022": "יָנ֥וּם"
+     },
+     "lexemes": {
+      "o060150530022": "hbo:3241a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Janim",
+     "label": {
+      "en": "Janim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-tappuah.e.o060150530032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:53",
+     "words": [
+      "o060150530032",
+      "o060150530041"
+     ],
+     "check": {
+      "o060150530032": "בֵית",
+      "o060150530041": "תַּפּ֖וּחַ"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-tappuah",
+     "label": {
+      "en": "Beth-tappuah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Aphek.e.o060150530052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:53",
+     "words": [
+      "o060150530052"
+     ],
+     "check": {
+      "o060150530052": "אֲפֵֽקָה"
+     },
+     "lexemes": {
+      "o060150530052": "hbo:0664"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Aphek",
+     "label": {
+      "en": "Aphek (of Sharon)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Humtah.e.o060150540012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:54",
+     "words": [
+      "o060150540012"
+     ],
+     "check": {
+      "o060150540012": "חֻמְטָ֗ה"
+     },
+     "lexemes": {
+      "o060150540012": "hbo:2547"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Humtah",
+     "label": {
+      "en": "Humtah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.e.o060150540022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:54",
+     "words": [
+      "o060150540022",
+      "o060150540031"
+     ],
+     "check": {
+      "o060150540022": "קִרְיַ֥ת",
+      "o060150540031": "אַרְבַּ֛ע"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.p.o060150540041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:54",
+     "words": [
+      "o060150540041"
+     ],
+     "check": {
+      "o060150540041": "הִ֥יא"
+     },
+     "lexemes": {
+      "o060150540041": "hbo:1931a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Hebron.e.o060150540051",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:54",
+     "words": [
+      "o060150540051"
+     ],
+     "check": {
+      "o060150540051": "חֶבְר֖וֹן"
+     },
+     "lexemes": {
+      "o060150540051": "hbo:2275"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Zior.e.o060150540062",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:54",
+     "words": [
+      "o060150540062"
+     ],
+     "check": {
+      "o060150540062": "צִיעֹ֑ר"
+     },
+     "lexemes": {
+      "o060150540062": "hbo:6730"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Zior",
+     "label": {
+      "en": "Zior"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Maon.e.o060150550011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:55",
+     "words": [
+      "o060150550011"
+     ],
+     "check": {
+      "o060150550011": "מָע֥וֹן"
+     },
+     "lexemes": {
+      "o060150550011": "hbo:4584a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Maon",
+     "label": {
+      "en": "Maon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Carmel.e.o060150550021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:55",
+     "words": [
+      "o060150550021"
+     ],
+     "check": {
+      "o060150550021": "כַּרְמֶ֖ל"
+     },
+     "lexemes": {
+      "o060150550021": "hbo:3760"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Carmel",
+     "label": {
+      "en": "Carmel (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ziph.2.e.o060150550032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:55",
+     "words": [
+      "o060150550032"
+     ],
+     "check": {
+      "o060150550032": "זִ֥יף"
+     },
+     "lexemes": {
+      "o060150550032": "hbo:2128"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ziph.2",
+     "label": {
+      "en": "Wilderness of Ziph"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Juttah.e.o060150550042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:55",
+     "words": [
+      "o060150550042"
+     ],
+     "check": {
+      "o060150550042": "יוּטָּֽה"
+     },
+     "lexemes": {
+      "o060150550042": "hbo:3194"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Juttah",
+     "label": {
+      "en": "Juttah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jezreel.e.o060150560012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:56",
+     "words": [
+      "o060150560012"
+     ],
+     "check": {
+      "o060150560012": "יִזְרְעֶ֥אל"
+     },
+     "lexemes": {
+      "o060150560012": "hbo:3157a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jezreel",
+     "label": {
+      "en": "Jezreel (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jokdeam.e.o060150560022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:56",
+     "words": [
+      "o060150560022"
+     ],
+     "check": {
+      "o060150560022": "יָקְדְעָ֖ם"
+     },
+     "lexemes": {
+      "o060150560022": "hbo:3347"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jokdeam",
+     "label": {
+      "en": "Jokdeam"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Zanoah.2.e.o060150560032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:56",
+     "words": [
+      "o060150560032"
+     ],
+     "check": {
+      "o060150560032": "זָנֽוֹחַ"
+     },
+     "lexemes": {
+      "o060150560032": "hbo:2182"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Zanoah.2",
+     "label": {
+      "en": "Zanoah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kain.e.o060150570012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:57",
+     "words": [
+      "o060150570012"
+     ],
+     "check": {
+      "o060150570012": "קַּ֖יִן"
+     },
+     "lexemes": {
+      "o060150570012": "hbo:7014b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kain",
+     "label": {
+      "en": "Kain"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gibeah.e.o060150570021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:57",
+     "words": [
+      "o060150570021"
+     ],
+     "check": {
+      "o060150570021": "גִּבְעָ֣ה"
+     },
+     "lexemes": {
+      "o060150570021": "hbo:1390"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gibeah",
+     "label": {
+      "en": "Gibeah (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Timnah.2.e.o060150570032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:57",
+     "words": [
+      "o060150570032"
+     ],
+     "check": {
+      "o060150570032": "תִמְנָ֑ה"
+     },
+     "lexemes": {
+      "o060150570032": "hbo:8553"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Timnah.2",
+     "label": {
+      "en": "Timnah (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Halhul.e.o060150580011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:58",
+     "words": [
+      "o060150580011"
+     ],
+     "check": {
+      "o060150580011": "חַלְח֥וּל"
+     },
+     "lexemes": {
+      "o060150580011": "hbo:2478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Halhul",
+     "label": {
+      "en": "Halhul"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-zur.e.o060150580021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:58",
+     "words": [
+      "o060150580021",
+      "o060150580031"
+     ],
+     "check": {
+      "o060150580021": "בֵּֽית",
+      "o060150580031": "צ֖וּר"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-zur",
+     "label": {
+      "en": "Beth-zur"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Gedor.e.o060150580042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:58",
+     "words": [
+      "o060150580042"
+     ],
+     "check": {
+      "o060150580042": "גְדֽוֹר"
+     },
+     "lexemes": {
+      "o060150580042": "hbo:1446a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gedor",
+     "label": {
+      "en": "Gedor (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Maarath.e.o060150590012",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:59",
+     "words": [
+      "o060150590012"
+     ],
+     "check": {
+      "o060150590012": "מַעֲרָ֥ת"
+     },
+     "lexemes": {
+      "o060150590012": "hbo:4638"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Maarath",
+     "label": {
+      "en": "Maarath"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-anoth.e.o060150590022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:59",
+     "words": [
+      "o060150590022",
+      "o060150590031"
+     ],
+     "check": {
+      "o060150590022": "בֵית",
+      "o060150590031": "עֲנ֖וֹת"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-anoth",
+     "label": {
+      "en": "Beth-anoth"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Eltekon.e.o060150590042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:59",
+     "words": [
+      "o060150590042"
+     ],
+     "check": {
+      "o060150590042": "אֶלְתְּקֹ֑ן"
+     },
+     "lexemes": {
+      "o060150590042": "hbo:0515"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Eltekon",
+     "label": {
+      "en": "Eltekon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kiriath-jearim.e.o060150600011",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:60",
+     "words": [
+      "o060150600011",
+      "o060150600021"
+     ],
+     "check": {
+      "o060150600011": "קִרְיַת",
+      "o060150600021": "בַּ֗עַל"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kiriath-jearim",
+     "label": {
+      "en": "Kiriath-jearim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kiriath-jearim.p.o060150600031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:60",
+     "words": [
+      "o060150600031"
+     ],
+     "check": {
+      "o060150600031": "הִ֛יא"
+     },
+     "lexemes": {
+      "o060150600031": "hbo:1931a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kiriath-jearim",
+     "label": {
+      "en": "Kiriath-jearim"
+     }
+    }
+   ],
+   "source": {
+    "field": "pronominal_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Kiriath-jearim.e.o060150600041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:60",
+     "words": [
+      "o060150600041",
+      "o060150600051"
+     ],
+     "check": {
+      "o060150600041": "קִרְיַ֥ת",
+      "o060150600051": "יְעָרִ֖ים"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kiriath-jearim",
+     "label": {
+      "en": "Kiriath-jearim"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Ammon.e.o060150600063",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:60",
+     "words": [
+      "o060150600063"
+     ],
+     "check": {
+      "o060150600063": "רַבָּ֑ה"
+     },
+     "lexemes": {
+      "o060150600063": "hbo:7237"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ammon",
+     "label": {
+      "en": "Ammon"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Beth-arabah.e.o060150610021",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:61",
+     "words": [
+      "o060150610021",
+      "o060150610031"
+     ],
+     "check": {
+      "o060150610021": "בֵּ֚ית",
+      "o060150610031": "הָעֲרָבָ֔ה"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-arabah",
+     "label": {
+      "en": "Beth-arabah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Middin.e.o060150610041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:61",
+     "words": [
+      "o060150610041"
+     ],
+     "check": {
+      "o060150610041": "מִדִּ֖ין"
+     },
+     "lexemes": {
+      "o060150610041": "hbo:4081"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Middin",
+     "label": {
+      "en": "Middin"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Secacah.e.o060150610052",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:61",
+     "words": [
+      "o060150610052"
+     ],
+     "check": {
+      "o060150610052": "סְכָכָֽה"
+     },
+     "lexemes": {
+      "o060150610052": "hbo:5527"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Secacah",
+     "label": {
+      "en": "Secacah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Nibshan.e.o060150620013",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:62",
+     "words": [
+      "o060150620013"
+     ],
+     "check": {
+      "o060150620013": "נִּבְשָׁ֥ן"
+     },
+     "lexemes": {
+      "o060150620013": "hbo:5044"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Nibshan",
+     "label": {
+      "en": "Nibshan"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.CityOfSalt.e.o060150620032",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:62",
+     "words": [
+      "o060150620032"
+     ],
+     "check": {
+      "o060150620032": "מֶּ֖לַח"
+     },
+     "lexemes": {
+      "o060150620032": "hbo:4417"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:CityOfSalt",
+     "label": {
+      "en": "City of Salt"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Engedi.e.o060150620042",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:62",
+     "words": [
+      "o060150620042",
+      "o060150620051"
+     ],
+     "check": {
+      "o060150620042": "עֵ֣ין",
+      "o060150620051": "גֶּ֑דִי"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Engedi",
+     "label": {
+      "en": "En-gedi"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Jebusites.e.o060150630022",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:63",
+     "words": [
+      "o060150630022"
+     ],
+     "check": {
+      "o060150630022": "יְבוּסִי֙"
+     },
+     "lexemes": {
+      "o060150630022": "hbo:2983"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Jebusites",
+     "label": {
+      "en": "Jebusites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Jebusites.s.o060150630031",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:63",
+     "words": [
+      "o060150630031"
+     ],
+     "check": {
+      "o060150630031": "יוֹשְׁבֵ֣י"
+     },
+     "lexemes": {
+      "o060150630031": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Jebusites",
+     "label": {
+      "en": "Jebusites"
+     }
+    }
+   ],
+   "source": {
+    "field": "subject_referents"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jerusalem.e.o060150630041",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:63",
+     "words": [
+      "o060150630041"
+     ],
+     "check": {
+      "o060150630041": "יְרֽוּשָׁלִַ֔ם"
+     },
+     "lexemes": {
+      "o060150630041": "hbo:3389"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jerusalem",
+     "label": {
+      "en": "Jerusalem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Judah.e.o060150630091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:63",
+     "words": [
+      "o060150630091"
+     ],
+     "check": {
+      "o060150630091": "יְהוּדָ֖ה"
+     },
+     "lexemes": {
+      "o060150630091": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Judah",
+     "label": {
+      "en": "Tribe of Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Judah.4.e.o060150630091",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:63",
+     "words": [
+      "o060150630091"
+     ],
+     "check": {
+      "o060150630091": "יְהוּדָ֖ה"
+     },
+     "lexemes": {
+      "o060150630091": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Judah.4",
+     "label": {
+      "en": "Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Jebusites.e.o060150630122",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:63",
+     "words": [
+      "o060150630122"
+     ],
+     "check": {
+      "o060150630122": "יְבוּסִ֜י"
+     },
+     "lexemes": {
+      "o060150630122": "hbo:2983"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Jebusites",
+     "label": {
+      "en": "Jebusites"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/group.Judah.e.o060150630151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:63",
+     "words": [
+      "o060150630151"
+     ],
+     "check": {
+      "o060150630151": "יְהוּדָה֙"
+     },
+     "lexemes": {
+      "o060150630151": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Judah",
+     "label": {
+      "en": "Tribe of Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/person.Judah.4.e.o060150630151",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:63",
+     "words": [
+      "o060150630151"
+     ],
+     "check": {
+      "o060150630151": "יְהוּדָה֙"
+     },
+     "lexemes": {
+      "o060150630151": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Judah.4",
+     "label": {
+      "en": "Judah"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/acai/a/place.Jerusalem.e.o060150630162",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 15:63",
+     "words": [
+      "o060150630162"
+     ],
+     "check": {
+      "o060150630162": "יר֣וּשָׁלִַ֔ם"
+     },
+     "lexemes": {
+      "o060150630162": "hbo:3389"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jerusalem",
+     "label": {
+      "en": "Jerusalem"
+     }
+    }
+   ],
+   "source": {
+    "field": "explicit_instances"
+   }
+  }
+ ]
+}

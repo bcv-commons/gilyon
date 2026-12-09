@@ -43,6 +43,15 @@ BASE_ONLY = {"Words", "Range", "Point"}
 WARNINGS = []
 
 
+def needs_body(ann):
+    """Spec 6.1: not a highlight, not a structure, and not an annotation whose content is its links or its category."""
+    if "structure" in ann or ann["motivation"] == "highlighting":
+        return False
+    if ann["motivation"] == "classifying" and ann.get("category"):
+        return False
+    return not (ann["motivation"] in ("linking", "identifying") and ann.get("links"))
+
+
 def digest(value):
     return hashlib.sha256(value.encode("utf-8")).hexdigest()
 
@@ -234,7 +243,7 @@ def validate(path):
             if "body" in ann or any("body" in x for x in units + rels):
                 errors.append(f"{where}: body in a document that declares bodies 'separate'")
         else:
-            if "body" not in ann and "structure" not in ann and ann["motivation"] != "highlighting":
+            if "body" not in ann and needs_body(ann):
                 errors.append(f"{where}: no body")
             if "body" in ann:
                 check_bodies(ann["body"], where, errors)
@@ -379,7 +388,7 @@ def check_language_files(man, entry, doc, base, where, errors):
         loaded[tag] = bd
     if doc.get("bodies") != "separate":
         errors.append(f"{where}: {entry['path']} does not declare bodies 'separate'")
-    need = [a["id"] for a in doc["annotations"] if "structure" not in a and a["motivation"] != "highlighting"]
+    need = [a["id"] for a in doc["annotations"] if needs_body(a)]
     if source in loaded:
         have = {e["annotation"] for e in loaded[source]["entries"] if "unit" not in e}
         for a in need:

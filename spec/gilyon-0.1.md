@@ -340,7 +340,7 @@ readers and indexes only (§7.3).
 | `id` | MUST | string | IRI, globally unique and stable for the life of the annotation (§14.2). |
 | `motivation` | MUST | string | Why the annotation exists (§10.1). |
 | `category` | MAY | array of strings | Classification terms (§10.2). |
-| `body` | MUST unless `motivation` is `highlighting` or `structure` is present. MUST NOT be present when the document declares `bodies` `"separate"` (§16.2) | array | §9. |
+| `body` | MUST unless `motivation` is `highlighting`, or `structure` is present, or `motivation` is `linking` or `identifying` and `links` has at least one entry, or `motivation` is `classifying` and `category` has at least one entry (the links, or the category, are then the content; §10.1, §11.2). MUST NOT be present when the document declares `bodies` `"separate"` (§16.2) | array | §9. |
 | `target` | MUST | object or array of objects | §7. An array means the annotation is about each target equally. |
 | `structure` | MAY (Level 2) | object | §12. |
 | `links` | MAY | array | §11. |
@@ -738,8 +738,11 @@ better one exists).
 ### 11.2 Cross references *(informative)*
 
 A cross reference is an annotation with `motivation` `"linking"`, a target for
-the place it is attached to and one or more `crossReference` links. A note
-that merely *contains* references keeps `motivation` `"commenting"` and lists
+the place it is attached to and one or more `crossReference` links. It needs
+no `body` (§6.1); it MAY have one, for a remark that goes with the
+references. The same holds for an annotation with `motivation`
+`"identifying"`, whose content is the entity named in `links`. A note that
+merely *contains* references keeps `motivation` `"commenting"` and lists
 them in `links`.
 
 ### 11.3 Annotations on annotations
