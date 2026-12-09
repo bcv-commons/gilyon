@@ -6,13 +6,18 @@
       "manifest": "https://gilyon.org/collections/swe_svk/manifest.json",
       "id": "https://gilyon.org/collections/swe_svk",
       "title": {
-        "en": "The Swedish Core Bible: anchors of the notes on Joshua",
-        "sv": "Svenska Kärnbibeln: ankare till noterna i Josua"
+        "en": "The Swedish Core Bible: notes on Joshua",
+        "sv": "Svenska Kärnbibeln: noter till Josua"
       },
       "license": "CC-BY-NC-ND-4.0",
       "attribution": "Svenska Kärnbibeln (SKB), karnbibeln.se",
-      "languages": [],
-      "folders": {},
+      "sourceLanguage": "sv",
+      "languages": [
+        "sv"
+      ],
+      "folders": {
+        "sv": "swe"
+      },
       "books": [
         "JOS"
       ],
@@ -22,13 +27,15 @@
       "checked": {
         "date": "2026-12-09",
         "result": "ok",
-        "manifestSha256": "81362117af039340f4312421515440a3513cf4c4c44923fe08e55d725d7d73e8",
+        "manifestSha256": "cd002ce97c409ed322cc7b6b9506a4d4fbdc6438cba53fe21f1858b2e0d0c8f8",
         "checks": [
           "reachable",
           "checksums",
-          "valid",
-          "cors"
-        ]
+          "valid"
+        ],
+        "bodies": {
+          "source": 292
+        }
       },
       "status": "listed",
       "added": "2026-11-27"
@@ -167,7 +174,8 @@
         "checks": [
           "reachable",
           "checksums",
-          "valid"
+          "valid",
+          "cors"
         ],
         "bodies": {
           "source": 1824

@@ -37,7 +37,7 @@ when asked, none of which is in the Gilyon collection:
 
 ```
 $ python3 show_in_edition.py JOS 1
-JOS 1 in BSB, with: The Swedish Core Bible: anchors of the notes on Joshua
+JOS 1 in BSB, with: The Swedish Core Bible: notes on Joshua
 Alignment: bcv-commons/compact-alignments (eng_BSB); text fingerprint da348 matches the aligned text
 
   1 Now after the death of His servant⁽¹⁾ Moses, the LORD spoke to Joshua son of Nun, …
@@ -75,8 +75,8 @@ python3 show_in_edition.py JOS 2 --collection https://gilyon.org/collections/aca
 ⁽¹⁾ identifying: denotes: Joshua (Son of Nun) (acai:person:Joshua.2)
 ```
 
-The default collection, the Swedish notes on Joshua, is published as anchors
-only, so its notes appear as marks without wording.
+The default collection, the Swedish notes on Joshua, has its wording in
+Swedish only; add `--language sv` to see it.
 
 ### What the script takes care of
 
