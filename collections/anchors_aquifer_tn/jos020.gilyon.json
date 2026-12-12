@@ -1,0 +1,673 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/anchors_aquifer_tn/jos020.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Word anchors for Aquifer's Translation Notes on JOS 20",
+  "description": "Word anchors for the notes on JOS of Bible Aquifer's copy of the unfoldingWord Translation Notes (https://github.com/BibleAquifer/UWTranslationNotes/tree/7fbfd2bd9b59f863970748906a59d79df07cbab4): for each note, the Hebrew words it is about. It holds anchors only, no wording. It is made to be joined, by annotation identifier, with the notes as the Aquifer adapter of bcv-commons/gilyon (adapters/js/aquifer.mjs) converts them where they are read, in any language Aquifer has; the identifiers are the ones that adapter makes, ending in Aquifer's `reference_id`. The anchors are those of the collection https://gilyon.org/collections/eng_tn , which holds the same notes from their first source; each annotation links to its note there (`links`, `about`). A note of Aquifer was matched to a note there by its verse and the first words of its English wording, and kept only where the Hebrew words Aquifer prints with the note are the anchored words. `x-anchoredOn.sha256` is the SHA-256 of the Aquifer wording (English, the `content` member as published) the match was made on: an anchor is to be used only for a note whose wording still has that digest. Notes that were not matched, and the introductions to the book and its chapters, are not in this table.",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "The original work by unfoldingWord is available from unfoldingword.org/utn. Converted to Gilyon by the bcv-commons team; changes are listed in the description. Matched to Bible Aquifer's notes by the bcv-commons team.",
+  "status": "draft",
+  "source": {
+   "title": "unfoldingWord Translation Notes, as published by Bible Aquifer",
+   "url": "https://github.com/BibleAquifer/UWTranslationNotes/tree/7fbfd2bd9b59f863970748906a59d79df07cbab4"
+  },
+  "generator": {
+   "name": "tools/build_aquifer_anchors.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  },
+  "ref": {
+   "role": "reference",
+   "versification": "eng"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211009",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-synecdoche"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 20:2",
+     "words": [
+      "o060200020141",
+      "o060200020142",
+      "o060200020151"
+     ],
+     "check": {
+      "o060200020141": "בְּ",
+      "o060200020142": "יַד",
+      "o060200020151": "מֹשֶֽׁה"
+     },
+     "lexemes": {
+      "o060200020141": "hbo:0871a",
+      "o060200020142": "hbo:3027",
+      "o060200020151": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:2"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.s5n3"
+    }
+   ],
+   "source": {
+    "noteId": "211009"
+   },
+   "x-anchoredOn": {
+    "sha256": "9a084943b9b04c4df607551edadf5244f1eb8312c911b82c893e0e3ac8433d16",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211008",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-quotesinquotes"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 20:2",
+     "first": "o060200020011",
+     "last": "o060200020151",
+     "check": {
+      "o060200020011": "דַּבֵּ֛ר",
+      "o060200020151": "מֹשֶֽׁה"
+     },
+     "lexemes": {
+      "o060200020011": "hbo:1696",
+      "o060200020151": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:2"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.q4k7"
+    }
+   ],
+   "source": {
+    "noteId": "211008"
+   },
+   "x-anchoredOn": {
+    "sha256": "c35873a7090e548cb3984611e3c644eb4de5783674778a7eca6827feb2e8e61c",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211011",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:translate-unknown"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 20:3",
+     "first": "o060200030121",
+     "last": "o060200030132",
+     "check": {
+      "o060200030121": "מִ",
+      "o060200030132": "דָּֽם"
+     },
+     "lexemes": {
+      "o060200030121": "hbo:4480",
+      "o060200030132": "hbo:1818"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:3"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.u4n8"
+    }
+   ],
+   "source": {
+    "noteId": "211011"
+   },
+   "x-anchoredOn": {
+    "sha256": "acde1174dc9d0b17d0bd8183287a39052884a60667984f1c24083e4c1655674c",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211010",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-quotesinquotes"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 20:3",
+     "words": [
+      "o060200030101",
+      "o060200030102"
+     ],
+     "check": {
+      "o060200030101": "לָ",
+      "o060200030102": "כֶם֙"
+     },
+     "lexemes": {
+      "o060200030101": "hbo:3807a",
+      "o060200030102": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:3"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.q6k4"
+    }
+   ],
+   "source": {
+    "noteId": "211010"
+   },
+   "x-anchoredOn": {
+    "sha256": "499dfd91d0b844aad70d69a10fc5afc7c365a8819c523465f2eb23771cf93a45",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211012",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:writing-pronouns"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 20:4",
+     "words": [
+      "o060200040011",
+      "o060200040012"
+     ],
+     "check": {
+      "o060200040011": "וְ",
+      "o060200040012": "נָ֞ס"
+     },
+     "lexemes": {
+      "o060200040011": "hbo:2050b",
+      "o060200040012": "hbo:5127"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:4"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.p7k5"
+    }
+   ],
+   "source": {
+    "noteId": "211012"
+   },
+   "x-anchoredOn": {
+    "sha256": "747abb67b9225d7fec6c9fb12aede5b9a1e3cc73be38de998421ca88507ab89b",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211013",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-metonymy"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 20:4",
+     "first": "o060200040101",
+     "last": "o060200040162",
+     "check": {
+      "o060200040101": "וְ",
+      "o060200040162": "ו"
+     },
+     "lexemes": {
+      "o060200040101": "hbo:2050b",
+      "o060200040162": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:4"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.m3n6"
+    }
+   ],
+   "source": {
+    "noteId": "211013"
+   },
+   "x-anchoredOn": {
+    "sha256": "0240baf11c1c54382c66d9570a18bc01fb3ec1d3b4124682e71c6378be0aed66",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211014",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-idiom"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 20:5",
+     "words": [
+      "o060200050211",
+      "o060200050212",
+      "o060200050221"
+     ],
+     "check": {
+      "o060200050211": "מִ",
+      "o060200050212": "תְּמ֥וֹל",
+      "o060200050221": "שִׁלְשֽׁוֹם"
+     },
+     "lexemes": {
+      "o060200050211": "hbo:4480",
+      "o060200050212": "hbo:8543",
+      "o060200050221": "hbo:8032"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:5"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.j109"
+    }
+   ],
+   "source": {
+    "noteId": "211014"
+   },
+   "x-anchoredOn": {
+    "sha256": "65ec6f12b2d5b66b5604b64cc3ed814f10a86066143e07fbf00f0c777536b182",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/en_tn_JOS_vkef",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-metonymy"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 20:6",
+     "words": [
+      "o060200060061",
+      "o060200060062"
+     ],
+     "check": {
+      "o060200060061": "לִ",
+      "o060200060062": "פְנֵ֤י"
+     },
+     "lexemes": {
+      "o060200060061": "hbo:3807a",
+      "o060200060062": "hbo:6440"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:6"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.vkef"
+    }
+   ],
+   "source": {
+    "noteId": "en_tn_JOS_vkef"
+   },
+   "x-anchoredOn": {
+    "sha256": "75671fb0fdd0b33755832561ea57f2b5f79c7a3be4725bf52d5c59cc5a82c89c",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211016",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-abstractnouns"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 20:6",
+     "words": [
+      "o060200060081",
+      "o060200060082"
+     ],
+     "check": {
+      "o060200060081": "לַ",
+      "o060200060082": "מִּשְׁפָּ֔ט"
+     },
+     "lexemes": {
+      "o060200060081": "hbo:3807a",
+      "o060200060082": "hbo:4941"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:6"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.a4n7"
+    }
+   ],
+   "source": {
+    "noteId": "211016"
+   },
+   "x-anchoredOn": {
+    "sha256": "61a97e22750c0e2d3c818ca53856f06e0932733d194f90595abf7720c68e1950",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211017",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-ellipsis"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 20:6",
+     "first": "o060200060091",
+     "last": "o060200060122",
+     "check": {
+      "o060200060091": "עַד",
+      "o060200060122": "גָּד֔וֹל"
+     },
+     "lexemes": {
+      "o060200060091": "hbo:5704",
+      "o060200060122": "hbo:1419"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:6"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.e6k3"
+    }
+   ],
+   "source": {
+    "noteId": "211017"
+   },
+   "x-anchoredOn": {
+    "sha256": "d5f840b02ad4593d87bfe36fe89db3d2421b58a110424e7150bb151fade5c5b0",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211018",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-metonymy"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 20:6",
+     "first": "o060200060131",
+     "last": "o060200060162",
+     "check": {
+      "o060200060131": "אֲשֶׁ֥ר",
+      "o060200060162": "הֵ֑ם"
+     },
+     "lexemes": {
+      "o060200060131": "hbo:0834",
+      "o060200060162": "hbo:1992"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:6"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.j089"
+    }
+   ],
+   "source": {
+    "noteId": "211018"
+   },
+   "x-anchoredOn": {
+    "sha256": "5875d0c7f9ac17ef27810cf0159a47e9f109c9d71e8dd6aebc0fcfe7e4f4f65e",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211019",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:writing-background"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 20:7",
+     "words": [
+      "o060200070141",
+      "o060200070151"
+     ],
+     "check": {
+      "o060200070141": "הִ֥יא",
+      "o060200070151": "חֶבְר֖וֹן"
+     },
+     "lexemes": {
+      "o060200070141": "hbo:1931a",
+      "o060200070151": "hbo:2275"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:7"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.b5k9"
+    }
+   ],
+   "source": {
+    "noteId": "211019"
+   },
+   "x-anchoredOn": {
+    "sha256": "b66a4fbba08f3ae028e7d86d7a4e6ef5e81fc686b87991e5c946daac8242ace2",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/211020",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-abstractnouns"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 20:9",
+     "words": [
+      "o060200090031",
+      "o060200090041",
+      "o060200090042"
+     ],
+     "check": {
+      "o060200090031": "עָרֵ֨י",
+      "o060200090041": "הַ",
+      "o060200090042": "מּֽוּעָדָ֜ה"
+     },
+     "lexemes": {
+      "o060200090031": "hbo:5892",
+      "o060200090041": "hbo:1886a",
+      "o060200090042": "hbo:4152"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 20:9"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.a7n4"
+    }
+   ],
+   "source": {
+    "noteId": "211020"
+   },
+   "x-anchoredOn": {
+    "sha256": "c2825607e68d8885aef617e3da659d0a08e7a70c8598bb00d1abdb7a20833b64",
+    "language": "en"
+   }
+  }
+ ]
+}

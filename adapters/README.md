@@ -1,0 +1,113 @@
+# Adapters: other formats read as Gilyon
+
+Some publishers keep their notes in a format of their own, on a server of
+their own. An adapter reads such files where the publisher keeps them and
+gives the application a Gilyon collection in memory: a manifest, annotation
+documents and body documents, as the [specification](../spec/gilyon-0.1.md)
+describes them. Nothing is copied to another server, and the application
+shows the publisher's current wording.
+
+The adapters are JavaScript modules without dependencies, for a browser or
+Node 20 and later. They are kept here. When a publisher changes its format,
+the adapter is changed here, and an application takes the new version.
+
+| Adapter | Reads | Gives |
+|---|---|---|
+| [`js/aquifer.mjs`](js/aquifer.mjs) | The resources of [Bible Aquifer](https://github.com/BibleAquifer) that are ordered by Bible passage (study notes, translation notes), one JSON file per language and book | One annotation per note, at its verses, with the wording of each language asked for |
+
+## Use
+
+```js
+import { load, reader } from './adapters/js/aquifer.mjs';
+
+const collection = await load({ resource: 'AquiferOpenStudyNotes', book: 'JOS', languages: ['fra'] });
+collection.manifest;                  // a Gilyon manifest
+collection.files;                     // Map: path -> annotation document or body document
+collection.report;                    // what was converted, left out, anchored
+```
+
+`reader(collection)` gives a function that answers the collection's addresses
+from memory. The example reader takes it as its last argument, so an adapted
+collection is read like a published one:
+
+```js
+import { chapter } from './examples/code/js/gilyon.mjs';
+const { annotations } = await chapter(collection.manifestUrl, 'JOS', [1], 'fr', reader(collection));
+```
+
+Try it (from `examples/code/js`):
+
+```
+node fetch_chapter.mjs JOS 1 aquifer:AquiferOpenStudyNotes fr
+node show_in_edition.mjs JOS 1 --collection aquifer:AquiferOpenStudyNotes --language es
+```
+
+`node adapters/js/cli.mjs <resource> <BOOK> <folder>` writes a converted
+collection to a folder, to look at it or to check it with
+`tools/validate.py`.
+
+`revision` is `main` by default, the publisher's latest. Give a commit to
+read a fixed state.
+
+## Word anchors: an anchor table
+
+Aquifer ties a note to verses. Which Hebrew or Greek words a note is about
+cannot be found while a page loads: it takes an alignment or the source's own
+quotations, and the result should be checked before it is relied on. That
+part is prepared ahead and published as an **anchor table**: a Gilyon
+collection with anchors only and no wording (specification §16.2), whose
+annotations have the identifiers the adapter makes.
+
+```js
+const collection = await load({ resource: 'UWTranslationNotes', book: 'JOS', languages: ['arb'],
+  anchors: 'https://gilyon.org/collections/anchors_aquifer_tn/manifest.json' });
+```
+
+The adapter joins the two by identifier. A note that has a row in the table
+is placed at its words; a note without one stays at its verses.
+
+Each row carries `x-anchoredOn.sha256`, the SHA-256 of the wording (in the
+resource's own language, as the publisher serves it) the anchor was made on.
+When the publisher has reworded the note since, the digest no longer fits:
+the adapter then leaves the note at its verses and names it in
+`report.stale`. The table is made again from time to time
+([`tools/build_aquifer_anchors.py`](../tools/build_aquifer_anchors.py)).
+
+One table exists so far, for Aquifer's copy of the unfoldingWord Translation
+Notes on Joshua: 990 of its 1,030 notes, with the anchors of the
+[Translation Notes collection](../collections/README.md). It is in
+`collections/anchors_aquifer_tn/` for now and may move to another host; its
+address is an argument, not part of the adapter.
+
+## What an adapter must do
+
+- **Refuse what it does not know.** Input in another shape than the adapter
+  was written for raises an error (`AquiferFormatError`). It is not converted
+  in part.
+- **Make identifiers from the publisher's own.** An annotation is named by
+  the publisher's identifier of the note (`reference_id` in Aquifer, the
+  same in every language), never by its position.
+- **State licence and attribution.** They are taken from a table in the
+  adapter (`RESOURCES`), copied from the publisher's metadata on the date
+  given there. A resource that is not in the table needs its `info` passed
+  in.
+- **Say what was changed.** The `description` of the converted collection
+  lists the changes, as a share-alike licence asks.
+- **Leave the checksums honest.** The manifest's SHA-256 values are those of
+  the converted files in memory. They show that a file is the one the
+  manifest of this conversion lists; they do not pin the publisher's data.
+  `revision` does that.
+
+What the Aquifer adapter does not know: how the translations of a resource
+were made. Aquifer gives a review level per note (`Professional` for the
+English study notes, `None` for the other languages). The adapter passes it
+on as `x-reviewLevel` and gives a translated body no `translation` status.
+
+## Tests
+
+```
+node --test adapters/js/test/*.test.mjs
+```
+
+They run on a few notes kept in `js/test/fixtures/` (see the note on their
+licence there) and need no network.

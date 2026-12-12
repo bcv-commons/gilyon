@@ -1,0 +1,817 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/anchors_aquifer_tn/jos003.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Word anchors for Aquifer's Translation Notes on JOS 3",
+  "description": "Word anchors for the notes on JOS of Bible Aquifer's copy of the unfoldingWord Translation Notes (https://github.com/BibleAquifer/UWTranslationNotes/tree/7fbfd2bd9b59f863970748906a59d79df07cbab4): for each note, the Hebrew words it is about. It holds anchors only, no wording. It is made to be joined, by annotation identifier, with the notes as the Aquifer adapter of bcv-commons/gilyon (adapters/js/aquifer.mjs) converts them where they are read, in any language Aquifer has; the identifiers are the ones that adapter makes, ending in Aquifer's `reference_id`. The anchors are those of the collection https://gilyon.org/collections/eng_tn , which holds the same notes from their first source; each annotation links to its note there (`links`, `about`). A note of Aquifer was matched to a note there by its verse and the first words of its English wording, and kept only where the Hebrew words Aquifer prints with the note are the anchored words. `x-anchoredOn.sha256` is the SHA-256 of the Aquifer wording (English, the `content` member as published) the match was made on: an anchor is to be used only for a note whose wording still has that digest. Notes that were not matched, and the introductions to the book and its chapters, are not in this table.",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "The original work by unfoldingWord is available from unfoldingword.org/utn. Converted to Gilyon by the bcv-commons team; changes are listed in the description. Matched to Bible Aquifer's notes by the bcv-commons team.",
+  "status": "draft",
+  "source": {
+   "title": "unfoldingWord Translation Notes, as published by Bible Aquifer",
+   "url": "https://github.com/BibleAquifer/UWTranslationNotes/tree/7fbfd2bd9b59f863970748906a59d79df07cbab4"
+  },
+  "generator": {
+   "name": "tools/build_aquifer_anchors.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  },
+  "ref": {
+   "role": "reference",
+   "versification": "eng"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210286",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-idiom"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:2",
+     "first": "o060030020021",
+     "last": "o060030020041",
+     "check": {
+      "o060030020021": "מִ",
+      "o060030020041": "יָמִ֑ים"
+     },
+     "lexemes": {
+      "o060030020021": "hbo:4480",
+      "o060030020041": "hbo:3117"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:2"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.pddt"
+    }
+   ],
+   "source": {
+    "noteId": "210286"
+   },
+   "x-anchoredOn": {
+    "sha256": "fe7ffb8c4ca335b17454eadbeb740ac4fb51568510749a112ba3bd24bafefd91",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210288",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:translate-bdistance"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 3:4",
+     "words": [
+      "o060030040071",
+      "o060030040072",
+      "o060030040081"
+     ],
+     "check": {
+      "o060030040071": "כְּ",
+      "o060030040072": "אַלְפַּ֥יִם",
+      "o060030040081": "אַמָּ֖ה"
+     },
+     "lexemes": {
+      "o060030040071": "hbo:3509a",
+      "o060030040072": "hbo:0505",
+      "o060030040081": "hbo:0520"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:4"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.tn3h"
+    }
+   ],
+   "source": {
+    "noteId": "210288"
+   },
+   "x-anchoredOn": {
+    "sha256": "8aba7f06ca240cd57ebf5830cbbb7bdc63267e28201363e17bc69b21addf308a",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210289",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-idiom"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 3:4",
+     "words": [
+      "o060030040251",
+      "o060030040252",
+      "o060030040261"
+     ],
+     "check": {
+      "o060030040251": "מִ",
+      "o060030040252": "תְּמ֥וֹל",
+      "o060030040261": "שִׁלְשֽׁוֹם"
+     },
+     "lexemes": {
+      "o060030040251": "hbo:4480",
+      "o060030040252": "hbo:8543",
+      "o060030040261": "hbo:8032"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:4"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.j002"
+    }
+   ],
+   "source": {
+    "noteId": "210289"
+   },
+   "x-anchoredOn": {
+    "sha256": "70ac8aa14e1e8e7fef68dfa6f4591c88373465efd6cc328592ae9bf6bee00d29",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210290",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-metonymy"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 3:6",
+     "words": [
+      "o060030060111",
+      "o060030060112",
+      "o060030060181",
+      "o060030060182"
+     ],
+     "check": {
+      "o060030060111": "לִ",
+      "o060030060112": "פְנֵ֣י",
+      "o060030060181": "לִ",
+      "o060030060182": "פְנֵ֥י"
+     },
+     "lexemes": {
+      "o060030060111": "hbo:3807a",
+      "o060030060112": "hbo:6440",
+      "o060030060181": "hbo:3807a",
+      "o060030060182": "hbo:6440"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:6"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.wzil"
+    }
+   ],
+   "source": {
+    "noteId": "210290"
+   },
+   "x-anchoredOn": {
+    "sha256": "f84634a184f80b51e1b2d7fa9abe0092c182d5c5616edb013dfc5987527eb93b",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210291",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-idiom"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:7",
+     "first": "o060030070091",
+     "last": "o060030070111",
+     "check": {
+      "o060030070091": "בְּ",
+      "o060030070111": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060030070091": "hbo:0871a",
+      "o060030070111": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:7"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.q8ud"
+    }
+   ],
+   "source": {
+    "noteId": "210291"
+   },
+   "x-anchoredOn": {
+    "sha256": "9b02c4feff21861008b0c5902a6cf9ed7d2201aad06d786d7eeca7ba12ba8c3f",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210292",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-quotesinquotes"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:8",
+     "first": "o060030080081",
+     "last": "o060030080151",
+     "check": {
+      "o060030080081": "לֵ",
+      "o060030080151": "תַּעֲמֹֽדוּ"
+     },
+     "lexemes": {
+      "o060030080081": "hbo:3807a",
+      "o060030080151": "hbo:5975"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:8"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.pd66"
+    }
+   ],
+   "source": {
+    "noteId": "210292"
+   },
+   "x-anchoredOn": {
+    "sha256": "313f884d65222629c4358e757573955769e3a6942b4f7ce91e28460a2aec689f",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210293",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-metonymy"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:9",
+     "first": "o060030090091",
+     "last": "o060030090122",
+     "check": {
+      "o060030090091": "אֶת",
+      "o060030090122": "כֶֽם"
+     },
+     "lexemes": {
+      "o060030090091": "hbo:0853",
+      "o060030090122": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:9"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.l0un"
+    }
+   ],
+   "source": {
+    "noteId": "210293"
+   },
+   "x-anchoredOn": {
+    "sha256": "2243327fd66ed9ad323aca384d3cf6bcac01cfb2732f0427cf99f7d7735ca570",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210295",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-genericnoun"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:10",
+     "first": "o060030100121",
+     "last": "o060030100233",
+     "check": {
+      "o060030100121": "אֶת",
+      "o060030100233": "יְבוּסִֽי"
+     },
+     "lexemes": {
+      "o060030100121": "hbo:0853",
+      "o060030100233": "hbo:2983"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:10"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.wfhv"
+    }
+   ],
+   "source": {
+    "noteId": "210295"
+   },
+   "x-anchoredOn": {
+    "sha256": "fbbc8da11629086a6b7c19a3a63238830b503b465e4a4b331d3335db5e6c125e",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210294",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-reduplication"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 3:10",
+     "words": [
+      "o060030100091",
+      "o060030100092",
+      "o060030100101"
+     ],
+     "check": {
+      "o060030100091": "וְ",
+      "o060030100092": "הוֹרֵ֣שׁ",
+      "o060030100101": "יוֹרִ֣ישׁ"
+     },
+     "lexemes": {
+      "o060030100091": "hbo:2050b",
+      "o060030100092": "hbo:3423",
+      "o060030100101": "hbo:3423"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:10"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.bej3"
+    }
+   ],
+   "source": {
+    "noteId": "210294"
+   },
+   "x-anchoredOn": {
+    "sha256": "1f978d87e77874eb2fb42ab8a24492ad0a67bfcdfe31504c8776a712d5588e97",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210296",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-idiom"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:12",
+     "first": "o060030120091",
+     "last": "o060030120132",
+     "check": {
+      "o060030120091": "אִישׁ",
+      "o060030120132": "שָּֽׁבֶט"
+     },
+     "lexemes": {
+      "o060030120091": "hbo:0376",
+      "o060030120132": "hbo:7626"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:12"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.kdr6"
+    }
+   ],
+   "source": {
+    "noteId": "210296"
+   },
+   "x-anchoredOn": {
+    "sha256": "e5dc1089af79b4b271990475a6862e4ecd47a36fa4260838f5d2faae8b460515",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210297",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-activepassive"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:13",
+     "first": "o060030130141",
+     "last": "o060030130162",
+     "check": {
+      "o060030130141": "מֵ֤י",
+      "o060030130162": "ן"
+     },
+     "lexemes": {
+      "o060030130141": "hbo:4325",
+      "o060030130162": "hbo:4993b"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:13"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.fuma"
+    }
+   ],
+   "source": {
+    "noteId": "210297"
+   },
+   "x-anchoredOn": {
+    "sha256": "2fb92768481cfa4566a882284b6e41bf6eec34dc89d80c638c19450075eb4609",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210298",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-activepassive"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:15",
+     "first": "o060030150061",
+     "last": "o060030150122",
+     "check": {
+      "o060030150061": "וְ",
+      "o060030150122": "מָּ֑יִם"
+     },
+     "lexemes": {
+      "o060030150061": "hbo:2050b",
+      "o060030150122": "hbo:4325"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:15"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.s6ud"
+    }
+   ],
+   "source": {
+    "noteId": "210298"
+   },
+   "x-anchoredOn": {
+    "sha256": "3709a8eb7c889c5c2ae703d817570a89f4af8c90fb814019b7e7b99f530fc9ef",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210300",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-metonymy"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 3:15",
+     "words": [
+      "o060030150181",
+      "o060030150191",
+      "o060030150201"
+     ],
+     "check": {
+      "o060030150181": "כֹּ֖ל",
+      "o060030150191": "יְמֵ֥י",
+      "o060030150201": "קָצִֽיר"
+     },
+     "lexemes": {
+      "o060030150181": "hbo:3605",
+      "o060030150191": "hbo:3117",
+      "o060030150201": "hbo:7105"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:15"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.mx3t"
+    }
+   ],
+   "source": {
+    "noteId": "210300"
+   },
+   "x-anchoredOn": {
+    "sha256": "6f4b2f1cd7ec2aa9eecfb9249120233a84c4a8214d1882cc026f65c922714709",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210299",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:writing-background"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:15",
+     "first": "o060030150131",
+     "last": "o060030150201",
+     "check": {
+      "o060030150131": "וְ",
+      "o060030150201": "קָצִֽיר"
+     },
+     "lexemes": {
+      "o060030150131": "hbo:2050b",
+      "o060030150201": "hbo:7105"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:15"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.mu2b"
+    }
+   ],
+   "source": {
+    "noteId": "210299"
+   },
+   "x-anchoredOn": {
+    "sha256": "cc4ae4288a596857e13d9eedf07d1c0d40bc8033fd6526c90c9dbf744313719a",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210302",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:translate-names"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:16",
+     "first": "o060030160181",
+     "last": "o060030160212",
+     "check": {
+      "o060030160181": "יָ֧ם",
+      "o060030160212": "מֶּ֖לַח"
+     },
+     "lexemes": {
+      "o060030160181": "hbo:3220",
+      "o060030160212": "hbo:4417"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:16"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.odow"
+    }
+   ],
+   "source": {
+    "noteId": "210302"
+   },
+   "x-anchoredOn": {
+    "sha256": "586a5cd551f05848e7884b78edaecc743787120bad27fe4222481b4204438573",
+    "language": "en"
+   }
+  },
+  {
+   "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes/a/210301",
+   "motivation": "commenting",
+   "category": [
+    "gilyon:note/translation",
+    "uw:figs-activepassive"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 3:16",
+     "first": "o060030160161",
+     "last": "o060030160231",
+     "check": {
+      "o060030160161": "וְ",
+      "o060030160231": "נִכְרָ֑תוּ"
+     },
+     "lexemes": {
+      "o060030160161": "hbo:2050b",
+      "o060030160231": "hbo:3772"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "quote-occurrence/1",
+     "tier": "high"
+    },
+    "fallback": {
+     "type": "Passage",
+     "ref": "JOS 3:16"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.smkr"
+    }
+   ],
+   "source": {
+    "noteId": "210301"
+   },
+   "x-anchoredOn": {
+    "sha256": "6f3b52f844bdaae8133b0674eb482a47d449bf0ebe1f1e7b058e6814cc58e912",
+    "language": "en"
+   }
+  }
+ ]
+}

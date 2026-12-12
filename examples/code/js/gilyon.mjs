@@ -3,6 +3,9 @@
 //   catalogue(indexUrl, language)                  the collections of a catalogue
 //   chapter(manifestUrl, book, chapters, language) the annotations a passage needs (spec §16.5)
 //
+// `chapter` and `filesFor` take a last argument `read(url, hash)`, by default getJson. A collection
+// that is converted in memory from another format (adapters/js) gives its own: see adapted().
+//
 // Nothing here knows about a Bible translation. Placing an annotation in a translation needs
 // that translation's text and a word alignment; see show_in_edition.mjs.
 
@@ -79,13 +82,13 @@ export async function catalogue(indexUrl = CATALOGUE, language = null) {
 /** -> {manifest, wanted: [[file entry, address its paths resolve against], ...]}
  *  Only the files whose stated coverage (`ref`) overlaps the chapters, and the files of the
  *  book that state none. `chapters` are chapters of the base text. */
-export async function filesFor(manifestUrl, book, chapters) {
-  const manifest = await getJson(manifestUrl);
+export async function filesFor(manifestUrl, book, chapters, read = getJson) {
+  const manifest = await read(manifestUrl);
   const listed = (manifest.files || []).map((e) => [e, manifestUrl]);
   for (const part of manifest.parts || []) {
     if (!part.books.includes(book)) continue;               // read only the part for this book
     const url = join(manifestUrl, part.path);
-    for (const e of (await getJson(url, part.sha256)).files) listed.push([e, url]);
+    for (const e of (await read(url, part.sha256)).files) listed.push([e, url]);
   }
   const wanted = listed.filter(([entry]) => {
     if (!entry.books.includes(book)) return false;
@@ -98,17 +101,17 @@ export async function filesFor(manifestUrl, book, chapters) {
 /** The annotations for `chapters` of `book`, each with its wording where there is one.
  *  An annotation gets `body` from the body document of `language`, else of the collection's
  *  source language (spec §16.2). -> {manifest, annotations} */
-export async function chapter(manifestUrl, book, chapters, language = null) {
-  const { manifest, wanted } = await filesFor(manifestUrl, book, chapters);
+export async function chapter(manifestUrl, book, chapters, language = null, read = getJson) {
+  const { manifest, wanted } = await filesFor(manifestUrl, book, chapters, read);
   const source = manifest.sourceLanguage;
   const annotations = [];
   for (const [entry, base] of wanted) {
-    const doc = await getJson(join(base, entry.path), entry.sha256);
+    const doc = await read(join(base, entry.path), entry.sha256);
     const wording = new Map();
     for (const tag of [source, language]) {                 // the requested language wins
       const b = tag ? (entry.bodies || {})[tag] : null;
       if (!b) continue;
-      const bdoc = await getJson(join(base, b.path), b.sha256);
+      const bdoc = await read(join(base, b.path), b.sha256);
       for (const e of bdoc.entries) {
         if (!('unit' in e)) wording.set(e.annotation, [tag, bdoc.translation, e.body]);
       }
@@ -143,3 +146,21 @@ export function targets(annotation) {
 
 /** 'o060010010051' -> [chapter, verse] of the base text. */
 export const wordPlace = (id) => [Number(id.slice(3, 6)), Number(id.slice(6, 9))];
+
+// ---------------------------------------------------------------- collections converted where they are read
+
+const ISO3 = { en: 'eng', ar: 'arb', fr: 'fra', hi: 'hin', id: 'ind', pt: 'por', ru: 'rus', es: 'spa', sw: 'swh',
+  'zh-Hant': 'zht', 'zh-Hans': 'zhs', fa: 'fas', gu: 'guj' };
+
+/** A collection named 'aquifer:<Resource>' or 'aquifer:<Resource>@<revision>' is read from Bible
+ *  Aquifer and converted in memory (adapters/js/aquifer.mjs); any other name is a manifest address.
+ *  `anchors`: the manifest address of an anchor table for it, if there is one.
+ *  -> {manifestUrl, read}: what chapter() takes as its first and last argument. */
+export async function adapted(name, book, language = null, anchors = null) {
+  const m = /^aquifer:([A-Za-z0-9]+)(?:@([\w.-]+))?$/.exec(name);
+  if (!m) return { manifestUrl: name, read: getJson };
+  const aquifer = await import('../../../adapters/js/aquifer.mjs');
+  const collection = await aquifer.load({ resource: m[1], book, revision: m[2] || 'main', anchors,
+    languages: language && language !== 'en' ? [ISO3[language] || language] : [] });
+  return { manifestUrl: collection.manifestUrl, read: aquifer.reader(collection, getJson), report: collection.report };
+}

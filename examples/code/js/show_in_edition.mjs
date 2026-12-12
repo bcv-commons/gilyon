@@ -19,7 +19,9 @@
 //     node show_in_edition.mjs GEN 1 --collection https://gilyon.org/0.1/examples/collection-parts/manifest.json --language en
 //
 // Options (defaults: the Berean Standard Bible):
-//     --collection URL   manifest of the Gilyon collection
+//     --collection URL   manifest of the Gilyon collection, or aquifer:<Resource> to read that
+//                        resource from Bible Aquifer and convert it in memory (adapters/js)
+//     --anchors URL      with aquifer:<Resource>: the manifest of its word anchors
 //     --language TAG     language of the wording to show, where the collection has it
 //     --helloao ID       the translation's id at bible.helloao.org          (BSB)
 //     --alignment NAME   its folder in compact-alignments                   (eng_BSB)
@@ -227,7 +229,7 @@ function withMarks(verse, marks) {
 
 // ---------------------------------------------------------------- command line
 
-const opt = { collection: DEFAULT, language: null, helloao: 'BSB', alignment: 'eng_BSB', iso: 'eng', scheme: 'eng' };
+const opt = { collection: DEFAULT, anchors: null, language: null, helloao: 'BSB', alignment: 'eng_BSB', iso: 'eng', scheme: 'eng' };
 const positional = [];
 const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) {
@@ -243,7 +245,8 @@ const book = positional[0], chapter = Number(positional[1]);
 const verses = await chapterText(opt.helloao, book, chapter);
 const { aligned, message } = await alignment(opt.iso, opt.alignment, book, chapter, await chapterFingerprint(verses));
 const vmap = await verseMap(opt.scheme);
-const { manifest, annotations } = await gilyon.chapter(opt.collection, book, baseChapters(vmap, book, chapter), opt.language);
+const { manifestUrl, read } = await gilyon.adapted(opt.collection, book, opt.language, opt.anchors);
+const { manifest, annotations } = await gilyon.chapter(manifestUrl, book, baseChapters(vmap, book, chapter), opt.language, read);
 
 console.log(`${book} ${chapter} in ${opt.helloao}, with: ${gilyon.title(manifest)}`);
 console.log(`Annotations: ${manifest.license}, ${manifest.attribution ?? ''}`);

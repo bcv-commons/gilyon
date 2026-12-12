@@ -41,6 +41,24 @@ The last one prints a chapter of an English Bible with the notes placed at
 the words they are about. The shared reader, `gilyon.py` or `gilyon.mjs`, is
 about 150 lines and can be copied into an application.
 
+## Notes that are not published in Gilyon
+
+Some publishers keep their notes in their own format. For those of
+[Bible Aquifer](https://github.com/BibleAquifer) there is an
+[adapter](https://github.com/bcv-commons/gilyon/tree/main/adapters): a JavaScript module that fetches the
+publisher's files and gives the application a Gilyon collection in memory,
+to be read like any of the collections above.
+
+```
+node fetch_chapter.mjs JOS 1 aquifer:AquiferOpenStudyNotes fr
+```
+
+Such notes stand at their verses. For Aquifer's Translation Notes on Joshua
+an anchor table gives 990 notes their Hebrew words, in every language
+Aquifer has them in (Arabic, Hindi and Portuguese in full, French and
+Chinese in part). The study notes on Joshua are in English, French, Arabic,
+Indonesian, Portuguese, Spanish and Chinese.
+
 ## The steps an application takes
 
 1. **Find collections.** Fetch `https://gilyon.org/collections/index.json`,

@@ -6,10 +6,15 @@
 // against the SHA-256 the manifest states.
 //
 // Usage:
-//     node fetch_chapter.mjs <BOOK> <chapter> [manifest address] [language]
+//     node fetch_chapter.mjs <BOOK> <chapter> [manifest address] [language] [anchor table]
 //     node fetch_chapter.mjs JOS 1
 //     node fetch_chapter.mjs GEN 1 https://gilyon.org/0.1/examples/collection-parts/manifest.json en
-import { chapter, targets, title, wording } from './gilyon.mjs';
+//
+// In place of a manifest address, 'aquifer:<Resource>' reads that resource from Bible Aquifer and
+// converts it in memory (adapters/js); the anchor table is then the manifest of its word anchors:
+//     node fetch_chapter.mjs JOS 1 aquifer:AquiferOpenStudyNotes fr
+//     node fetch_chapter.mjs JOS 1 aquifer:UWTranslationNotes fr https://gilyon.org/collections/anchors_aquifer_tn/manifest.json
+import { adapted, chapter, targets, title, wording } from './gilyon.mjs';
 
 const DEFAULT = 'https://gilyon.org/collections/swe_svk/manifest.json';
 
@@ -24,12 +29,13 @@ function describe(selector) {
   }
 }
 
-const [book, chapterArg, manifestUrl = DEFAULT, language = null] = process.argv.slice(2);
+const [book, chapterArg, collection = DEFAULT, language = null, anchors = null] = process.argv.slice(2);
 if (!book || !chapterArg) {
-  console.error('usage: fetch_chapter.mjs <BOOK> <chapter> [manifest address] [language]');
+  console.error('usage: fetch_chapter.mjs <BOOK> <chapter> [manifest address] [language] [anchor table]');
   process.exit(1);
 }
-const { manifest, annotations } = await chapter(manifestUrl, book, [Number(chapterArg)], language);
+const { manifestUrl, read } = await adapted(collection, book, language, anchors);
+const { manifest, annotations } = await chapter(manifestUrl, book, [Number(chapterArg)], language, read);
 console.log(`${title(manifest)}\n${manifest.license}, ${manifest.attribution ?? ''}\n`);
 for (const a of annotations) {
   for (const t of targets(a)) {

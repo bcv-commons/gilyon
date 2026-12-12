@@ -491,7 +491,46 @@ themselves. Nothing below is decided.
 - **A doubtful fact was converted as it stands.** The one `cue` fact in
   Joshua marks the name Evi (13:21) as a cry of woe, by its lemma.
 
-## 27. Not yet verified
+## 27. Findings from converting notes where they are read
+
+An adapter (`adapters/js/aquifer.mjs`) converts the notes of Bible Aquifer
+in the application, and an anchor table gives some of them word anchors
+(`adapters/README.md`). Nothing below is decided.
+
+- **A translation whose making is not stated.** Aquifer gives a review
+  level per note and does not say whether a translation was made by a
+  person or by software. `translation.status` has no value for that, and
+  `sourceDigest` can only be given inside `translation`. The adapter gives
+  such a body `translationOf` and no `translation`, so its digest is lost
+  and a Consumer cannot tell that the translation is unreviewed.
+- **The join of an anchor table is a convention.** The table is a collection
+  with anchors only, and the adapter makes annotations with the same
+  identifiers. The digest of the wording an anchor was made on is in an
+  extension member, `x-anchoredOn`. The specification knows wording
+  published apart from anchors (§16.2) but not anchors made for wording
+  that another party serves in another format, nor a digest on an anchor.
+- **Checksums of a conversion.** The manifest of an adapted collection has
+  the SHA-256 of files that exist only in memory. Nothing in it pins the
+  publisher's data; the revision asked for is in `meta.source.url`.
+- **Identifiers under a name nobody serves.** Adapted annotations are named
+  `https://gilyon.org/adapted/aquifer/<resource>/a/<id>`, so that two
+  applications give a note the same identifier. Nothing is published at
+  that address.
+- **The catalogue cannot list an adapted collection.** It lists manifest
+  addresses, and there is none.
+- **Verse numbering.** Aquifer's references are taken to be in the English
+  numbering, for both resources tried. The source does not say.
+- **What was matched.** Of the 1,004 verse notes of Aquifer's Translation
+  Notes on Joshua, 990 were matched to the note of the same wording in the
+  collection that has the anchors; 8 have a twin in their verse, 3 have no
+  counterpart and 3 were dropped because the Hebrew words Aquifer prints
+  are not the anchored ones. Besides English, Aquifer has the notes of Joshua
+  in five languages: Arabic, Hindi and Portuguese (1,002 notes each), and
+  in part French (168) and Chinese (25).
+- **The study notes have no word anchors.** Each opens with words quoted
+  from a translation that is not open, so there is no alignment to follow.
+
+## 28. Not yet verified
 
 - The status of the USFM Scripture Referencing Standard: its file says 1.0,
   its roadmap says "In Discussion".

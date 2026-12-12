@@ -39,7 +39,10 @@ jobs:
       - name: The code examples compile
         run: |
           python -m py_compile examples/code/python/*.py
-          for f in examples/code/js/*.mjs; do node --check "$f"; done
+          for f in examples/code/js/*.mjs adapters/js/*.mjs; do node --check "$f"; done
+
+      - name: The adapters pass their tests
+        run: node --test adapters/js/test/*.test.mjs
 
       - name: The site builds
         run: python tools/build_site.py

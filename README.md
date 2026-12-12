@@ -22,6 +22,9 @@ note written there.
   with wording in English, Swedish, Danish and German.
   [Using the collections](docs/using.md) says how to read them, with runnable
   examples in Python and JavaScript.
+- **To read notes that are not in Gilyon:** an [adapter](https://github.com/bcv-commons/gilyon/tree/main/adapters)
+  converts the notes of Bible Aquifer in the application, from where their
+  publisher keeps them.
 - **To publish annotations in Gilyon:** the [guide](docs/guide.md).
 - **To review the format:** the [overview](docs/overview.md), then the
   [specification](spec/gilyon-0.1.md).
@@ -109,10 +112,11 @@ It does not define a Bible text format, an alignment format or an API.
 | `registries/` | Base texts, versifications, categories, entity authorities, anchoring methods. |
 | `examples/` | Documents that validate, a collection in two languages (`collection/`), the same collection with its manifest in one part per book (`collection-parts/`), a translation of it published separately (`translation-elsewhere/`), a catalogue that lists both (`catalogue/`, published form in `catalogue/published/`), and in `invalid/` cases that must fail. They are the test suite. |
 | `examples/code/` | Runnable examples in Python and JavaScript: list the catalogue, fetch one chapter of a collection, and show its annotations in a Bible translation. Machine-translated notes are marked as such. |
+| `adapters/` | JavaScript modules that read another publisher's format where it is kept and give the application a Gilyon collection in memory. So far one, for the notes of Bible Aquifer. Word anchors for such notes are prepared ahead as an anchor table (`adapters/README.md`). |
 | `collections/` | Collections hosted on `gilyon.org`, each under its own licence. So far nine, all on Joshua: the notes of a Swedish study Bible with their wording and machine translations of it into Danish, German and English (a trial by permission of the rights holder, which may be withdrawn), the unfoldingWord Translation Notes with their wording, the cross references of the Treasury of Scripture Knowledge, the people, places and other entities of the ACAI data, the annotations of the Berean Annotated Bible, and four bcv-commons datasets that are stated on the Hebrew words themselves: who speaks which words, who each speech is said to, who or what a word refers to, and facts about passages (narrator, commands and questions, paragraph marks). |
 | `catalogue/` | The catalogue's source: one file per registered publisher, and the state read from their manifests. |
 | `context/` | JSON-LD context (draft). |
-| `tools/` | The validator, the catalogue tool (discovery, checks, slices, ownership), the site build, and five converters: from unfoldingWord Translation Notes (`convert_tn.py`), the Treasury of Scripture Knowledge (`convert_tsk.py`), the ACAI entity data (`convert_acai.py`), the Berean Annotated Bible (`convert_bab.py`) and four bcv-commons datasets (`convert_bcv_layers.py`). |
+| `tools/` | The validator, the catalogue tool (discovery, checks, slices, ownership), the site build, and five converters: from unfoldingWord Translation Notes (`convert_tn.py`), the Treasury of Scripture Knowledge (`convert_tsk.py`), the ACAI entity data (`convert_acai.py`), the Berean Annotated Bible (`convert_bab.py`) and four bcv-commons datasets (`convert_bcv_layers.py`); and `build_aquifer_anchors.py`, which makes an anchor table for an adapter. |
 | `site/` | Site-only files: headers, redirects, vocabulary page, catalogue page. |
 | `docs/` | Introduction, using the collections, guide, Bible editions, catalogue process, roadmap, landscape, open issues. |
 | `.github/workflows/` | Validation on every push; catalogue discovery (started by hand) and the ownership check on catalogue pull requests. |
