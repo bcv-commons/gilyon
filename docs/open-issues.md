@@ -432,7 +432,66 @@ it. Nothing below is decided.
   every plural "you". The Hebrew word says as much, so these 250 marks were
   not converted.
 
-## 26. Not yet verified
+## 26. Findings from converting datasets stated on the Hebrew words
+
+Four bcv-commons datasets were converted for Joshua with
+`tools/convert_bcv_layers.py`: who speaks which words (`collections/speakers/`),
+who a speech is said to (`collections/addressees/`), who or what a word
+refers to (`collections/entity_mentions/`) and facts about passages
+(`collections/passage_facts/`). All four give MACULA word identifiers
+themselves. Nothing below is decided.
+
+- **A quotation inside a quotation has no relation in the format.** The
+  inner quotation names the outer one in `source.parent`, which no Consumer
+  is told to read. `links` has no relation for "inside this annotation", and
+  a structure (§12 of the specification) needs a category of
+  `gilyon:structure`. In one of the 26 nested quotations of Joshua (20:2-6)
+  the source lets the inner one end one word part after the outer one.
+- **A link from one collection to an annotation of another.** A passage fact
+  about a speech links to that speech in the speaker collection by `about`
+  and the annotation's identifier as `url`. Nothing says that such an
+  address is an annotation identifier, or in which collection to look for
+  it. The two collections must be read together and can go out of step.
+- **The same speeches in three collections.** The ACAI collection already
+  holds speeches with their speakers, from the same first source. The
+  speaker collection has later corrections and the nesting; the addressee
+  collection repeats its spans. Whether one collection should hold the spans
+  and the others refer to them is open (see the point above).
+- **Status of an anchor that a source derived.** The speeches come from the
+  quotation marks of translations, carried to the Hebrew through an
+  alignment and then corrected by rule. They are given as `derived`, with
+  the dataset's address as `method`, though the conversion itself derived
+  nothing. For the ACAI collection the same kind of data was given as
+  `authored`. The two should agree.
+- **A fact whose content is a code.** A passage fact is `classifying`, and
+  its category is the source's own kind and code (`pf:force/fc.imp`). The
+  English meaning is in a table of the source, outside the collection. A
+  Consumer that does not know the vocabulary can show nothing. Whether a
+  vocabulary should be publishable with its labels, as a file of the
+  collection, is open.
+- **Values that have no member.** The number of a hearer, the relation of
+  speaker to hearer, the lemma of an introducing verb, the words a grammar
+  rule read and the route by which an entity was found are all in `source`,
+  as with earlier conversions. `source` was meant for a citation.
+- **Licence per annotation.** The passage facts are CC BY-SA 4.0 as a whole,
+  and two thirds of them are CC BY 4.0 on their own. Those say so in their
+  own `license`. Nothing says whether a Consumer may take such annotations
+  out of a share-alike collection under the wider licence.
+- **Entities named by codes only.** Two of the sources name entities by
+  neutral codes without labels, on purpose. The conversion adds the ACAI
+  identifier and English label where the words both sources link agree on
+  one entity (483 of 524 entities in Joshua). For the others, and for the
+  common nouns that stand for a hearer, there is at most a Hebrew lemma. The
+  lemma list of some much-named entities (Moses, Joshua) is empty in the
+  source.
+- **Identifiers made from position.** The passage facts' own identifiers are
+  running numbers, so the conversion names a fact by its kind, its code and
+  its first word. A fact whose first word changes in a later release gets a
+  new identifier (see §19).
+- **A doubtful fact was converted as it stands.** The one `cue` fact in
+  Joshua marks the name Evi (13:21) as a cry of woe, by its lemma.
+
+## 27. Not yet verified
 
 - The status of the USFM Scripture Referencing Standard: its file says 1.0,
   its roadmap says "In Discussion".

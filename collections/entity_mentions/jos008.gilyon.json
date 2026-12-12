@@ -1,0 +1,7545 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/entity_mentions/jos008.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Entity mentions in JOS 8",
+  "description": "Who or what the words of Joshua refer to: the bcv-commons Entity Mentions dataset (v0.3), converted to Gilyon. Each annotation is one row of the source: one Hebrew word, by its MACULA identifier, and one entity (a person, place, group, deity, object, plant or animal). `source.kind` says what the word is: `explicit` (a name or noun), `pronominal` (a pronoun or pronoun suffix), `subject` (a verb whose implied subject the entity is), `other`. `source.route` says where the link comes from: `acai` (the ACAI entity data's own word link), `chain` (the reference MACULA gives from the word, followed to a word ACAI links) or `acai+chain` (both, the same entity). `source.agree` is `differs` where the two routes name different entities: the word then has one annotation for each, and neither is preferred. The source names entities by neutral codes, here in `links` with the authority `bcv-entity` and a Hebrew lemma as the label where the source has one. Added in the conversion: the ACAI identifier and English label of the entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity, and that entity to this code alone. The rows of route `acai` say what the ACAI collection of this catalogue says; the rows of route `chain` (pronouns, suffixes and implied subjects that ACAI does not link) are what this collection adds. Not included: the tables of entities and of kinship. Source: https://huggingface.co/datasets/bcv-commons/entity-mentions/tree/b020c13c68015aadc92beefedebda764217df2a8",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Entity Mentions v0.3, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/entity-mentions. Built from ACAI Biblical Entity Data, © Mission Mutual / BiblioNexus, CC BY-SA 4.0, github.com/BibleAquifer/ACAI, and MACULA Hebrew (Clear Bible / Biblica, CC BY 4.0). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Entity Mentions v0.3",
+   "url": "https://huggingface.co/datasets/bcv-commons/entity-mentions/tree/b020c13c68015aadc92beefedebda764217df2a8",
+   "date": "2026-12-10"
+  },
+  "generator": {
+   "name": "tools/convert_bcv_layers.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010021.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010021"
+     ],
+     "check": {
+      "o060080010021": "יְהוָ֤ה"
+     },
+     "lexemes": {
+      "o060080010021": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010041.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010041"
+     ],
+     "check": {
+      "o060080010041": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060080010041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010061.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010061"
+     ],
+     "check": {
+      "o060080010061": "תִּירָ֣א"
+     },
+     "lexemes": {
+      "o060080010061": "hbo:3372"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010081.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010081"
+     ],
+     "check": {
+      "o060080010081": "תֵּחָ֔ת"
+     },
+     "lexemes": {
+      "o060080010081": "hbo:2865"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010091.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010091"
+     ],
+     "check": {
+      "o060080010091": "קַ֣ח"
+     },
+     "lexemes": {
+      "o060080010091": "hbo:3947"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010102.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010102"
+     ],
+     "check": {
+      "o060080010102": "ךָ֗"
+     },
+     "lexemes": {
+      "o060080010102": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010152.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010152"
+     ],
+     "check": {
+      "o060080010152": "ק֖וּם"
+     },
+     "lexemes": {
+      "o060080010152": "hbo:6965"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010161.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010161"
+     ],
+     "check": {
+      "o060080010161": "עֲלֵ֣ה"
+     },
+     "lexemes": {
+      "o060080010161": "hbo:5927"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010172.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010172"
+     ],
+     "check": {
+      "o060080010172": "עָ֑י"
+     },
+     "lexemes": {
+      "o060080010172": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010181.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010181"
+     ],
+     "check": {
+      "o060080010181": "רְאֵ֣ה"
+     },
+     "lexemes": {
+      "o060080010181": "hbo:7200"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010191.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010191"
+     ],
+     "check": {
+      "o060080010191": "נָתַ֣תִּי"
+     },
+     "lexemes": {
+      "o060080010191": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010203.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010203"
+     ],
+     "check": {
+      "o060080010203": "ךָ֗"
+     },
+     "lexemes": {
+      "o060080010203": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080010232.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:1",
+     "words": [
+      "o060080010232"
+     ],
+     "check": {
+      "o060080010232": "עַי֙"
+     },
+     "lexemes": {
+      "o060080010232": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020012.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020012"
+     ],
+     "check": {
+      "o060080020012": "עָשִׂ֨יתָ"
+     },
+     "lexemes": {
+      "o060080020012": "hbo:6213"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020022.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020022"
+     ],
+     "check": {
+      "o060080020022": "עַ֜י"
+     },
+     "lexemes": {
+      "o060080020022": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020051.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020051"
+     ],
+     "check": {
+      "o060080020051": "עָשִׂ֤יתָ"
+     },
+     "lexemes": {
+      "o060080020051": "hbo:6213"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020062.eff9dfc37bb",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020062"
+     ],
+     "check": {
+      "o060080020062": "ירִיחוֹ֙"
+     },
+     "lexemes": {
+      "o060080020062": "hbo:3405"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eff9dfc37bb"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020074.eff9dfc37bb",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020074"
+     ],
+     "check": {
+      "o060080020074": "הּ"
+     },
+     "lexemes": {
+      "o060080020074": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eff9dfc37bb"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jericho",
+     "label": {
+      "en": "Jericho (Old Testament)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020102.eec80608440",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020102"
+     ],
+     "check": {
+      "o060080020102": "בְהֶמְתָּ֖"
+     },
+     "lexemes": {
+      "o060080020102": "hbo:0929"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eec80608440",
+     "label": {
+      "hbo": "אַבִּיר"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020103.eec80608440",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020103"
+     ],
+     "check": {
+      "o060080020103": "הּ"
+     },
+     "lexemes": {
+      "o060080020103": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eec80608440",
+     "label": {
+      "hbo": "אַבִּיר"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020111.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020111"
+     ],
+     "check": {
+      "o060080020111": "תָּבֹ֣זּוּ"
+     },
+     "lexemes": {
+      "o060080020111": "hbo:0962"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020122.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020122"
+     ],
+     "check": {
+      "o060080020122": "כֶ֑ם"
+     },
+     "lexemes": {
+      "o060080020122": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020131.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020131"
+     ],
+     "check": {
+      "o060080020131": "שִׂים"
+     },
+     "lexemes": {
+      "o060080020131": "hbo:7760"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080020142.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:2",
+     "words": [
+      "o060080020142"
+     ],
+     "check": {
+      "o060080020142": "ךָ֥"
+     },
+     "lexemes": {
+      "o060080020142": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080030021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:3",
+     "words": [
+      "o060080030021"
+     ],
+     "check": {
+      "o060080030021": "יְהוֹשֻׁ֛עַ"
+     },
+     "lexemes": {
+      "o060080030021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080030062.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:3",
+     "words": [
+      "o060080030062"
+     ],
+     "check": {
+      "o060080030062": "עֲל֣וֹת"
+     },
+     "lexemes": {
+      "o060080030062": "hbo:5927"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080030072.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:3",
+     "words": [
+      "o060080030072"
+     ],
+     "check": {
+      "o060080030072": "עָ֑י"
+     },
+     "lexemes": {
+      "o060080030072": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080030091.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:3",
+     "words": [
+      "o060080030091"
+     ],
+     "check": {
+      "o060080030091": "יְ֠הוֹשֻׁעַ"
+     },
+     "lexemes": {
+      "o060080030091": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080030152.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:3",
+     "words": [
+      "o060080030152"
+     ],
+     "check": {
+      "o060080030152": "יִּשְׁלָחֵ֖"
+     },
+     "lexemes": {
+      "o060080030152": "hbo:7971"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080040012.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:4",
+     "words": [
+      "o060080040012"
+     ],
+     "check": {
+      "o060080040012": "יְצַ֨ו"
+     },
+     "lexemes": {
+      "o060080040012": "hbo:6680"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080040032.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:4",
+     "words": [
+      "o060080040032"
+     ],
+     "check": {
+      "o060080040032": "אמֹ֗ר"
+     },
+     "lexemes": {
+      "o060080040032": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080050012.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:5",
+     "words": [
+      "o060080050012"
+     ],
+     "check": {
+      "o060080050012": "אֲנִ֗י"
+     },
+     "lexemes": {
+      "o060080050012": "hbo:0589"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080050052.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:5",
+     "words": [
+      "o060080050052"
+     ],
+     "check": {
+      "o060080050052": "י"
+     },
+     "lexemes": {
+      "o060080050052": "hbo:2967a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080050152.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:5",
+     "words": [
+      "o060080050152"
+     ],
+     "check": {
+      "o060080050152": "נַ֖סְנוּ"
+     },
+     "lexemes": {
+      "o060080050152": "hbo:5127"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080060022.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:6",
+     "words": [
+      "o060080060022"
+     ],
+     "check": {
+      "o060080060022": "נוּ"
+     },
+     "lexemes": {
+      "o060080060022": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080060042.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:6",
+     "words": [
+      "o060080060042"
+     ],
+     "check": {
+      "o060080060042": "נוּ"
+     },
+     "lexemes": {
+      "o060080060042": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080060101.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:6",
+     "words": [
+      "o060080060101"
+     ],
+     "check": {
+      "o060080060101": "נָסִ֣ים"
+     },
+     "lexemes": {
+      "o060080060101": "hbo:5127"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080060142.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:6",
+     "words": [
+      "o060080060142"
+     ],
+     "check": {
+      "o060080060142": "נַ֖סְנוּ"
+     },
+     "lexemes": {
+      "o060080060142": "hbo:5127"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080070081.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:7",
+     "words": [
+      "o060080070081"
+     ],
+     "check": {
+      "o060080070081": "יְהוָ֥ה"
+     },
+     "lexemes": {
+      "o060080070081": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080070091.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:7",
+     "words": [
+      "o060080070091"
+     ],
+     "check": {
+      "o060080070091": "אֱלֹֽהֵי"
+     },
+     "lexemes": {
+      "o060080070091": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080080101.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:8",
+     "words": [
+      "o060080080101"
+     ],
+     "check": {
+      "o060080080101": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060080080101": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080080131.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:8",
+     "words": [
+      "o060080080131"
+     ],
+     "check": {
+      "o060080080131": "צִוִּ֥יתִי"
+     },
+     "lexemes": {
+      "o060080080131": "hbo:6680"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080090021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:9",
+     "words": [
+      "o060080090021"
+     ],
+     "check": {
+      "o060080090021": "יְהוֹשֻׁ֗עַ"
+     },
+     "lexemes": {
+      "o060080090021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080090081.e454d59e092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:9",
+     "words": [
+      "o060080090081"
+     ],
+     "check": {
+      "o060080090081": "בֵּֽית"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e454d59e092"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bethel",
+     "label": {
+      "en": "Bethel (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080090091.e454d59e092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:9",
+     "words": [
+      "o060080090091"
+     ],
+     "check": {
+      "o060080090091": "אֵ֛ל"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e454d59e092"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bethel",
+     "label": {
+      "en": "Bethel (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080090112.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:9",
+     "words": [
+      "o060080090112"
+     ],
+     "check": {
+      "o060080090112": "עַ֖י"
+     },
+     "lexemes": {
+      "o060080090112": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080090132.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:9",
+     "words": [
+      "o060080090132"
+     ],
+     "check": {
+      "o060080090132": "עָ֑י"
+     },
+     "lexemes": {
+      "o060080090132": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080090151.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:9",
+     "words": [
+      "o060080090151"
+     ],
+     "check": {
+      "o060080090151": "יְהוֹשֻׁ֛עַ"
+     },
+     "lexemes": {
+      "o060080090151": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080100021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:10",
+     "words": [
+      "o060080100021"
+     ],
+     "check": {
+      "o060080100021": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060080100021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080100042.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:10",
+     "words": [
+      "o060080100042"
+     ],
+     "check": {
+      "o060080100042": "יִּפְקֹ֖ד"
+     },
+     "lexemes": {
+      "o060080100042": "hbo:6485"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080100081.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:10",
+     "words": [
+      "o060080100081"
+     ],
+     "check": {
+      "o060080100081": "ה֜וּא"
+     },
+     "lexemes": {
+      "o060080100081": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080100101.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:10",
+     "words": [
+      "o060080100101"
+     ],
+     "check": {
+      "o060080100101": "יִשְׂרָאֵ֛ל"
+     },
+     "lexemes": {
+      "o060080100101": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080100132.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:10",
+     "words": [
+      "o060080100132"
+     ],
+     "check": {
+      "o060080100132": "עָֽי"
+     },
+     "lexemes": {
+      "o060080100132": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080110052.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:11",
+     "words": [
+      "o060080110052"
+     ],
+     "check": {
+      "o060080110052": "וֹ"
+     },
+     "lexemes": {
+      "o060080110052": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080110132.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:11",
+     "words": [
+      "o060080110132"
+     ],
+     "check": {
+      "o060080110132": "עַ֔י"
+     },
+     "lexemes": {
+      "o060080110132": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080110182.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:11",
+     "words": [
+      "o060080110182"
+     ],
+     "check": {
+      "o060080110182": "עָֽי"
+     },
+     "lexemes": {
+      "o060080110182": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080120012.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:12",
+     "words": [
+      "o060080120012"
+     ],
+     "check": {
+      "o060080120012": "יִּקַּ֕ח"
+     },
+     "lexemes": {
+      "o060080120012": "hbo:3947"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080120052.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:12",
+     "words": [
+      "o060080120052"
+     ],
+     "check": {
+      "o060080120052": "יָּ֨שֶׂם"
+     },
+     "lexemes": {
+      "o060080120052": "hbo:7760"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080120091.e454d59e092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:12",
+     "words": [
+      "o060080120091"
+     ],
+     "check": {
+      "o060080120091": "בֵּֽית"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e454d59e092"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bethel",
+     "label": {
+      "en": "Bethel (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080120101.e454d59e092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:12",
+     "words": [
+      "o060080120101"
+     ],
+     "check": {
+      "o060080120101": "אֵ֛ל"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e454d59e092"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bethel",
+     "label": {
+      "en": "Bethel (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080120122.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:12",
+     "words": [
+      "o060080120122"
+     ],
+     "check": {
+      "o060080120122": "עַ֖י"
+     },
+     "lexemes": {
+      "o060080120122": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080130012.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:13",
+     "words": [
+      "o060080130012"
+     ],
+     "check": {
+      "o060080130012": "יָּשִׂ֨ימוּ"
+     },
+     "lexemes": {
+      "o060080130012": "hbo:7760"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080130141.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:13",
+     "words": [
+      "o060080130141"
+     ],
+     "check": {
+      "o060080130141": "יְהוֹשֻׁ֛עַ"
+     },
+     "lexemes": {
+      "o060080130141": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080140042.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:14",
+     "words": [
+      "o060080140042"
+     ],
+     "check": {
+      "o060080140042": "עַ֗י"
+     },
+     "lexemes": {
+      "o060080140042": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080140111.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:14",
+     "words": [
+      "o060080140111"
+     ],
+     "check": {
+      "o060080140111": "יִ֠שְׂרָאֵל"
+     },
+     "lexemes": {
+      "o060080140111": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080140182.e19a47f7251",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:14",
+     "words": [
+      "o060080140182"
+     ],
+     "check": {
+      "o060080140182": "עֲרָבָ֑ה"
+     },
+     "lexemes": {
+      "o060080140182": "hbo:6160"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19a47f7251"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080150021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:15",
+     "words": [
+      "o060080150021"
+     ],
+     "check": {
+      "o060080150021": "יְהוֹשֻׁ֥עַ"
+     },
+     "lexemes": {
+      "o060080150021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080150041.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:15",
+     "words": [
+      "o060080150041"
+     ],
+     "check": {
+      "o060080150041": "יִשְׂרָאֵ֖ל"
+     },
+     "lexemes": {
+      "o060080150041": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080150062.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:15",
+     "words": [
+      "o060080150062"
+     ],
+     "check": {
+      "o060080150062": "יָּנֻ֖סוּ"
+     },
+     "lexemes": {
+      "o060080150062": "hbo:5127"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai",
+    "agree": "differs"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080150062.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:15",
+     "words": [
+      "o060080150062"
+     ],
+     "check": {
+      "o060080150062": "יָּנֻ֖סוּ"
+     },
+     "lexemes": {
+      "o060080150062": "hbo:5127"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "chain",
+    "agree": "differs"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080160062.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:16",
+     "words": [
+      "o060080160062"
+     ],
+     "check": {
+      "o060080160062": "עַ֔י"
+     },
+     "lexemes": {
+      "o060080160062": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080160082.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:16",
+     "words": [
+      "o060080160082"
+     ],
+     "check": {
+      "o060080160082": "הֶ֑ם"
+     },
+     "lexemes": {
+      "o060080160082": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080160111.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:16",
+     "words": [
+      "o060080160111"
+     ],
+     "check": {
+      "o060080160111": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060080160111": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080170042.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:17",
+     "words": [
+      "o060080170042"
+     ],
+     "check": {
+      "o060080170042": "עַי֙"
+     },
+     "lexemes": {
+      "o060080170042": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080170052.e454d59e092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:17",
+     "words": [
+      "o060080170052"
+     ],
+     "check": {
+      "o060080170052": "בֵ֣ית"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e454d59e092"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bethel",
+     "label": {
+      "en": "Bethel (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080170061.e454d59e092",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:17",
+     "words": [
+      "o060080170061"
+     ],
+     "check": {
+      "o060080170061": "אֵ֔ל"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e454d59e092"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bethel",
+     "label": {
+      "en": "Bethel (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080170111.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:17",
+     "words": [
+      "o060080170111"
+     ],
+     "check": {
+      "o060080170111": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060080170111": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080170181.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:17",
+     "words": [
+      "o060080170181"
+     ],
+     "check": {
+      "o060080170181": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060080170181": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180021.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180021"
+     ],
+     "check": {
+      "o060080180021": "יְהוָ֜ה"
+     },
+     "lexemes": {
+      "o060080180021": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180041.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180041"
+     ],
+     "check": {
+      "o060080180041": "יְהוֹשֻׁ֗עַ"
+     },
+     "lexemes": {
+      "o060080180041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180051.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180051"
+     ],
+     "check": {
+      "o060080180051": "נְ֠טֵה"
+     },
+     "lexemes": {
+      "o060080180051": "hbo:5186"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180062.e3c66579c2f",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180062"
+     ],
+     "check": {
+      "o060080180062": "כִּיד֤וֹן"
+     },
+     "lexemes": {
+      "o060080180062": "hbo:3591"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e3c66579c2f",
+     "label": {
+      "hbo": "כִּידֹון"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Javelin",
+     "label": {
+      "en": "Javelin"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180083.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180083"
+     ],
+     "check": {
+      "o060080180083": "ךָ֙"
+     },
+     "lexemes": {
+      "o060080180083": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180102.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180102"
+     ],
+     "check": {
+      "o060080180102": "עַ֔י"
+     },
+     "lexemes": {
+      "o060080180102": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180123.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180123"
+     ],
+     "check": {
+      "o060080180123": "ךָ֖"
+     },
+     "lexemes": {
+      "o060080180123": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180131.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180131"
+     ],
+     "check": {
+      "o060080180131": "אֶתְּנֶ֑"
+     },
+     "lexemes": {
+      "o060080180131": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180132.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180132"
+     ],
+     "check": {
+      "o060080180132": "נָּה"
+     },
+     "lexemes": {
+      "o060080180132": "hbo:5089a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180151.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180151"
+     ],
+     "check": {
+      "o060080180151": "יְהוֹשֻׁ֛עַ"
+     },
+     "lexemes": {
+      "o060080180151": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180162.e3c66579c2f",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180162"
+     ],
+     "check": {
+      "o060080180162": "כִּיד֥וֹן"
+     },
+     "lexemes": {
+      "o060080180162": "hbo:3591"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e3c66579c2f",
+     "label": {
+      "hbo": "כִּידֹון"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Javelin",
+     "label": {
+      "en": "Javelin"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080180183.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:18",
+     "words": [
+      "o060080180183"
+     ],
+     "check": {
+      "o060080180183": "וֹ"
+     },
+     "lexemes": {
+      "o060080180183": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080190062.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:19",
+     "words": [
+      "o060080190062"
+     ],
+     "check": {
+      "o060080190062": "נְט֣וֹת"
+     },
+     "lexemes": {
+      "o060080190062": "hbo:5186"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080190072.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:19",
+     "words": [
+      "o060080190072"
+     ],
+     "check": {
+      "o060080190072": "וֹ"
+     },
+     "lexemes": {
+      "o060080190072": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080200032.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:20",
+     "words": [
+      "o060080200032"
+     ],
+     "check": {
+      "o060080200032": "עַ֨י"
+     },
+     "lexemes": {
+      "o060080200032": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080210012.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:21",
+     "words": [
+      "o060080210012"
+     ],
+     "check": {
+      "o060080210012": "יהוֹשֻׁ֨עַ"
+     },
+     "lexemes": {
+      "o060080210012": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080210031.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:21",
+     "words": [
+      "o060080210031"
+     ],
+     "check": {
+      "o060080210031": "יִשְׂרָאֵ֜ל"
+     },
+     "lexemes": {
+      "o060080210031": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080210142.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:21",
+     "words": [
+      "o060080210142"
+     ],
+     "check": {
+      "o060080210142": "יָּשֻׁ֕בוּ"
+     },
+     "lexemes": {
+      "o060080210142": "hbo:7725"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai",
+    "agree": "differs"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080210142.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:21",
+     "words": [
+      "o060080210142"
+     ],
+     "check": {
+      "o060080210142": "יָּשֻׁ֕בוּ"
+     },
+     "lexemes": {
+      "o060080210142": "hbo:7725"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "chain",
+    "agree": "differs"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080210152.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:21",
+     "words": [
+      "o060080210152"
+     ],
+     "check": {
+      "o060080210152": "יַּכּ֖וּ"
+     },
+     "lexemes": {
+      "o060080210152": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai",
+    "agree": "differs"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080210152.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:21",
+     "words": [
+      "o060080210152"
+     ],
+     "check": {
+      "o060080210152": "יַּכּ֖וּ"
+     },
+     "lexemes": {
+      "o060080210152": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "chain",
+    "agree": "differs"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080210182.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:21",
+     "words": [
+      "o060080210182"
+     ],
+     "check": {
+      "o060080210182": "עָֽי"
+     },
+     "lexemes": {
+      "o060080210182": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080220072.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:22",
+     "words": [
+      "o060080220072"
+     ],
+     "check": {
+      "o060080220072": "יִשְׂרָאֵל֙"
+     },
+     "lexemes": {
+      "o060080220072": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080220132.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:22",
+     "words": [
+      "o060080220132"
+     ],
+     "check": {
+      "o060080220132": "יַּכּ֣וּ"
+     },
+     "lexemes": {
+      "o060080220132": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080220171.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:22",
+     "words": [
+      "o060080220171"
+     ],
+     "check": {
+      "o060080220171": "הִשְׁאִֽיר"
+     },
+     "lexemes": {
+      "o060080220171": "hbo:7604"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080230032.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:23",
+     "words": [
+      "o060080230032"
+     ],
+     "check": {
+      "o060080230032": "עַ֖י"
+     },
+     "lexemes": {
+      "o060080230032": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080230041.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:23",
+     "words": [
+      "o060080230041"
+     ],
+     "check": {
+      "o060080230041": "תָּ֣פְשׂוּ"
+     },
+     "lexemes": {
+      "o060080230041": "hbo:8610"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080230062.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:23",
+     "words": [
+      "o060080230062"
+     ],
+     "check": {
+      "o060080230062": "יַּקְרִ֥בוּ"
+     },
+     "lexemes": {
+      "o060080230062": "hbo:7126"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080230091.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:23",
+     "words": [
+      "o060080230091"
+     ],
+     "check": {
+      "o060080230091": "יְהוֹשֻֽׁעַ"
+     },
+     "lexemes": {
+      "o060080230091": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240031.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240031"
+     ],
+     "check": {
+      "o060080240031": "יִשְׂרָאֵ֡ל"
+     },
+     "lexemes": {
+      "o060080240031": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240042.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240042"
+     ],
+     "check": {
+      "o060080240042": "הֲרֹג֩"
+     },
+     "lexemes": {
+      "o060080240042": "hbo:2026"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240082.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240082"
+     ],
+     "check": {
+      "o060080240082": "עַ֜י"
+     },
+     "lexemes": {
+      "o060080240082": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240122.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240122"
+     ],
+     "check": {
+      "o060080240122": "ם"
+     },
+     "lexemes": {
+      "o060080240122": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240171.ec92d09391d",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240171"
+     ],
+     "check": {
+      "o060080240171": "חֶ֖רֶב"
+     },
+     "lexemes": {
+      "o060080240171": "hbo:2719"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec92d09391d",
+     "label": {
+      "hbo": "חֶרֶב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Sword",
+     "label": {
+      "en": "Sword"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240221.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240221"
+     ],
+     "check": {
+      "o060080240221": "יִשְׂרָאֵל֙"
+     },
+     "lexemes": {
+      "o060080240221": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240232.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240232"
+     ],
+     "check": {
+      "o060080240232": "עַ֔י"
+     },
+     "lexemes": {
+      "o060080240232": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240242.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240242"
+     ],
+     "check": {
+      "o060080240242": "יַּכּ֥וּ"
+     },
+     "lexemes": {
+      "o060080240242": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240252.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240252"
+     ],
+     "check": {
+      "o060080240252": "הּ"
+     },
+     "lexemes": {
+      "o060080240252": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080240271.ec92d09391d",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:24",
+     "words": [
+      "o060080240271"
+     ],
+     "check": {
+      "o060080240271": "חָֽרֶב"
+     },
+     "lexemes": {
+      "o060080240271": "hbo:2719"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec92d09391d",
+     "label": {
+      "hbo": "חֶרֶב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Sword",
+     "label": {
+      "en": "Sword"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080250142.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:25",
+     "words": [
+      "o060080250142"
+     ],
+     "check": {
+      "o060080250142": "עָֽי"
+     },
+     "lexemes": {
+      "o060080250142": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080260012.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:26",
+     "words": [
+      "o060080260012"
+     ],
+     "check": {
+      "o060080260012": "יהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060080260012": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080260042.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:26",
+     "words": [
+      "o060080260042"
+     ],
+     "check": {
+      "o060080260042": "וֹ"
+     },
+     "lexemes": {
+      "o060080260042": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080260061.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:26",
+     "words": [
+      "o060080260061"
+     ],
+     "check": {
+      "o060080260061": "נָטָ֖ה"
+     },
+     "lexemes": {
+      "o060080260061": "hbo:5186"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080260072.e3c66579c2f",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:26",
+     "words": [
+      "o060080260072"
+     ],
+     "check": {
+      "o060080260072": "כִּיד֑וֹן"
+     },
+     "lexemes": {
+      "o060080260072": "hbo:3591"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e3c66579c2f",
+     "label": {
+      "hbo": "כִּידֹון"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Javelin",
+     "label": {
+      "en": "Javelin"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080260101.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:26",
+     "words": [
+      "o060080260101"
+     ],
+     "check": {
+      "o060080260101": "הֶחֱרִ֔ים"
+     },
+     "lexemes": {
+      "o060080260101": "hbo:2763"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080260142.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:26",
+     "words": [
+      "o060080260142"
+     ],
+     "check": {
+      "o060080260142": "עָֽי"
+     },
+     "lexemes": {
+      "o060080260142": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080270022.eec80608440",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:27",
+     "words": [
+      "o060080270022"
+     ],
+     "check": {
+      "o060080270022": "בְּהֵמָ֗ה"
+     },
+     "lexemes": {
+      "o060080270022": "hbo:0929"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eec80608440",
+     "label": {
+      "hbo": "אַבִּיר"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080270052.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:27",
+     "words": [
+      "o060080270052"
+     ],
+     "check": {
+      "o060080270052": "הִ֔יא"
+     },
+     "lexemes": {
+      "o060080270052": "hbo:1931a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080270072.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:27",
+     "words": [
+      "o060080270072"
+     ],
+     "check": {
+      "o060080270072": "הֶ֖ם"
+     },
+     "lexemes": {
+      "o060080270072": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080270081.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:27",
+     "words": [
+      "o060080270081"
+     ],
+     "check": {
+      "o060080270081": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060080270081": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080270101.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:27",
+     "words": [
+      "o060080270101"
+     ],
+     "check": {
+      "o060080270101": "יְהוָ֔ה"
+     },
+     "lexemes": {
+      "o060080270101": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080270121.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:27",
+     "words": [
+      "o060080270121"
+     ],
+     "check": {
+      "o060080270121": "צִוָּ֖ה"
+     },
+     "lexemes": {
+      "o060080270121": "hbo:6680"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080270141.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:27",
+     "words": [
+      "o060080270141"
+     ],
+     "check": {
+      "o060080270141": "יְהוֹשֻֽׁעַ"
+     },
+     "lexemes": {
+      "o060080270141": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080280021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:28",
+     "words": [
+      "o060080280021"
+     ],
+     "check": {
+      "o060080280021": "יְהוֹשֻׁ֖עַ"
+     },
+     "lexemes": {
+      "o060080280021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080280042.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:28",
+     "words": [
+      "o060080280042"
+     ],
+     "check": {
+      "o060080280042": "עָ֑י"
+     },
+     "lexemes": {
+      "o060080280042": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080280052.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:28",
+     "words": [
+      "o060080280052"
+     ],
+     "check": {
+      "o060080280052": "יְשִׂימֶ֤"
+     },
+     "lexemes": {
+      "o060080280052": "hbo:7760"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080280053.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:28",
+     "words": [
+      "o060080280053"
+     ],
+     "check": {
+      "o060080280053": "הָ"
+     },
+     "lexemes": {
+      "o060080280053": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080290032.e824602115e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:29",
+     "words": [
+      "o060080290032"
+     ],
+     "check": {
+      "o060080290032": "עַ֛י"
+     },
+     "lexemes": {
+      "o060080290032": "hbo:5857"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e824602115e"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ai",
+     "label": {
+      "en": "Ai (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080290041.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:29",
+     "words": [
+      "o060080290041"
+     ],
+     "check": {
+      "o060080290041": "תָּלָ֥ה"
+     },
+     "lexemes": {
+      "o060080290041": "hbo:8518"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080290131.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:29",
+     "words": [
+      "o060080290131"
+     ],
+     "check": {
+      "o060080290131": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060080290131": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080300031.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:30",
+     "words": [
+      "o060080300031"
+     ],
+     "check": {
+      "o060080300031": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060080300031": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080300041.e5e4a6149ac",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:30",
+     "words": [
+      "o060080300041"
+     ],
+     "check": {
+      "o060080300041": "מִזְבֵּ֔חַ"
+     },
+     "lexemes": {
+      "o060080300041": "hbo:4196"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5e4a6149ac",
+     "label": {
+      "hbo": "מַדְבַּח"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080300052.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:30",
+     "words": [
+      "o060080300052"
+     ],
+     "check": {
+      "o060080300052": "יהוָ֖ה"
+     },
+     "lexemes": {
+      "o060080300052": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080300061.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:30",
+     "words": [
+      "o060080300061"
+     ],
+     "check": {
+      "o060080300061": "אֱלֹהֵ֣י"
+     },
+     "lexemes": {
+      "o060080300061": "hbo:0430"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080300071.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:30",
+     "words": [
+      "o060080300071"
+     ],
+     "check": {
+      "o060080300071": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060080300071": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080300091.e8299a56a42",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:30",
+     "words": [
+      "o060080300091"
+     ],
+     "check": {
+      "o060080300091": "עֵיבָֽל"
+     },
+     "lexemes": {
+      "o060080300091": "hbo:5858"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8299a56a42"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:EbalMount",
+     "label": {
+      "en": "Mount Ebal"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080310031.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:31",
+     "words": [
+      "o060080310031"
+     ],
+     "check": {
+      "o060080310031": "מֹשֶׁ֨ה"
+     },
+     "lexemes": {
+      "o060080310031": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080310051.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:31",
+     "words": [
+      "o060080310051"
+     ],
+     "check": {
+      "o060080310051": "יְהוָ֜ה"
+     },
+     "lexemes": {
+      "o060080310051": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080310081.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:31",
+     "words": [
+      "o060080310081"
+     ],
+     "check": {
+      "o060080310081": "יִשְׂרָאֵ֗ל"
+     },
+     "lexemes": {
+      "o060080310081": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080310102.efc279a50b3",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:31",
+     "words": [
+      "o060080310102"
+     ],
+     "check": {
+      "o060080310102": "סֵ֨פֶר֙"
+     },
+     "lexemes": {
+      "o060080310102": "hbo:5612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:efc279a50b3",
+     "label": {
+      "hbo": "מְגִלָּה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Scroll",
+     "label": {
+      "en": "Scroll"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080310121.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:31",
+     "words": [
+      "o060080310121"
+     ],
+     "check": {
+      "o060080310121": "מֹשֶׁ֔ה"
+     },
+     "lexemes": {
+      "o060080310121": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080310131.e5e4a6149ac",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:31",
+     "words": [
+      "o060080310131"
+     ],
+     "check": {
+      "o060080310131": "מִזְבַּח֙"
+     },
+     "lexemes": {
+      "o060080310131": "hbo:4196"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5e4a6149ac",
+     "label": {
+      "hbo": "מַדְבַּח"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080310222.e5e4a6149ac",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:31",
+     "words": [
+      "o060080310222"
+     ],
+     "check": {
+      "o060080310222": "ו"
+     },
+     "lexemes": {
+      "o060080310222": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5e4a6149ac",
+     "label": {
+      "hbo": "מַדְבַּח"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080310242.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:31",
+     "words": [
+      "o060080310242"
+     ],
+     "check": {
+      "o060080310242": "יהוָ֔ה"
+     },
+     "lexemes": {
+      "o060080310242": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080320012.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:32",
+     "words": [
+      "o060080320012"
+     ],
+     "check": {
+      "o060080320012": "יִּכְתָּב"
+     },
+     "lexemes": {
+      "o060080320012": "hbo:3789"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080320081.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:32",
+     "words": [
+      "o060080320081"
+     ],
+     "check": {
+      "o060080320081": "מֹשֶׁ֔ה"
+     },
+     "lexemes": {
+      "o060080320081": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080320101.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:32",
+     "words": [
+      "o060080320101"
+     ],
+     "check": {
+      "o060080320101": "כָּתַ֔ב"
+     },
+     "lexemes": {
+      "o060080320101": "hbo:3789"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080320131.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:32",
+     "words": [
+      "o060080320131"
+     ],
+     "check": {
+      "o060080320131": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060080320131": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330021.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330021"
+     ],
+     "check": {
+      "o060080330021": "יִשְׂרָאֵ֡ל"
+     },
+     "lexemes": {
+      "o060080330021": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330033.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330033"
+     ],
+     "check": {
+      "o060080330033": "ו"
+     },
+     "lexemes": {
+      "o060080330033": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330053.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330053"
+     ],
+     "check": {
+      "o060080330053": "ו"
+     },
+     "lexemes": {
+      "o060080330053": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330092.ead8b8b7bba",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330092"
+     ],
+     "check": {
+      "o060080330092": "אָר֡וֹן"
+     },
+     "lexemes": {
+      "o060080330092": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ead8b8b7bba",
+     "label": {
+      "hbo": "אֲרֹון"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330122.e20a6ff9159",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330122"
+     ],
+     "check": {
+      "o060080330122": "לְוִיִּ֜ם"
+     },
+     "lexemes": {
+      "o060080330122": "hbo:3881"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e20a6ff9159",
+     "label": {
+      "hbo": "לֵוִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330141.ead8b8b7bba",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330141"
+     ],
+     "check": {
+      "o060080330141": "אֲר֣וֹן"
+     },
+     "lexemes": {
+      "o060080330141": "hbo:0727"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ead8b8b7bba",
+     "label": {
+      "hbo": "אֲרֹון"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:ArkOfTheCovenant",
+     "label": {
+      "en": "Ark of the Covenant"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330161.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330161"
+     ],
+     "check": {
+      "o060080330161": "יְהוָ֗ה"
+     },
+     "lexemes": {
+      "o060080330161": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330192.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330192"
+     ],
+     "check": {
+      "o060080330192": "וֹ֙"
+     },
+     "lexemes": {
+      "o060080330192": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330231.e049deca33f",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330231"
+     ],
+     "check": {
+      "o060080330231": "גְּרִזִ֔ים"
+     },
+     "lexemes": {
+      "o060080330231": "hbo:1630"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e049deca33f",
+     "label": {
+      "hbo": "גְּרִזִים"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:GerizimMount",
+     "label": {
+      "en": "Mount Gerizim"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330244.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330244"
+     ],
+     "check": {
+      "o060080330244": "וֹ"
+     },
+     "lexemes": {
+      "o060080330244": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330281.e8299a56a42",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330281"
+     ],
+     "check": {
+      "o060080330281": "עֵיבָ֑ל"
+     },
+     "lexemes": {
+      "o060080330281": "hbo:5858"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8299a56a42"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:EbalMount",
+     "label": {
+      "en": "Mount Ebal"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330311.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330311"
+     ],
+     "check": {
+      "o060080330311": "מֹשֶׁ֣ה"
+     },
+     "lexemes": {
+      "o060080330311": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330331.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330331"
+     ],
+     "check": {
+      "o060080330331": "יְהוָ֗ה"
+     },
+     "lexemes": {
+      "o060080330331": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080330371.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:33",
+     "words": [
+      "o060080330371"
+     ],
+     "check": {
+      "o060080330371": "יִשְׂרָאֵ֖ל"
+     },
+     "lexemes": {
+      "o060080330371": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080340031.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:34",
+     "words": [
+      "o060080340031"
+     ],
+     "check": {
+      "o060080340031": "קָרָא֙"
+     },
+     "lexemes": {
+      "o060080340031": "hbo:7121"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080340122.efc279a50b3",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:34",
+     "words": [
+      "o060080340122"
+     ],
+     "check": {
+      "o060080340122": "סֵ֥פֶר"
+     },
+     "lexemes": {
+      "o060080340122": "hbo:5612"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:efc279a50b3",
+     "label": {
+      "hbo": "מְגִלָּה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Scroll",
+     "label": {
+      "en": "Scroll"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080350071.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:35",
+     "words": [
+      "o060080350071"
+     ],
+     "check": {
+      "o060080350071": "מֹשֶׁ֑ה"
+     },
+     "lexemes": {
+      "o060080350071": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080350111.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:35",
+     "words": [
+      "o060080350111"
+     ],
+     "check": {
+      "o060080350111": "יְהוֹשֻׁ֗עַ"
+     },
+     "lexemes": {
+      "o060080350111": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060080350151.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 8:35",
+     "words": [
+      "o060080350151"
+     ],
+     "check": {
+      "o060080350151": "יִשְׂרָאֵל֙"
+     },
+     "lexemes": {
+      "o060080350151": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  }
+ ]
+}

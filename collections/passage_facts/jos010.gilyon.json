@@ -1,0 +1,4015 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 2,
+ "id": "https://gilyon.org/collections/passage_facts/jos010.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Passage facts in JOS 10",
+  "description": "Facts about the passages of Joshua: the bcv-commons Passage Facts dataset (v0.3.7), converted to Gilyon. Each annotation is one fact of the source, on the Hebrew words the source ties it to, and its content is its category: `pf:<kind>/<code>`, the source's own kind and code. The codes are explained in English in the source's table https://huggingface.co/datasets/bcv-commons/passage-facts/blob/0fb10725ff68bae25ecd28562a564ed5ab271dc0/codes.tsv . Kinds: `voice` (the narrator's words, outside every speech), `frame` (the verb that introduces a speech; its lemma is in `source.lemma`), `domain` (the meaning domain of that verb in the UBS dictionary), `force` (a clause that is a command, a prohibition, a wish or a question, by its grammar; `source.at` names the words read), `addressee` (the number of a speech's second-person forms, or the one spoken to in the clause that introduces it), `section` (a paragraph mark of the Masoretic text, as a position after a word), `form` (a song or list layout, lines set as poetry in a translation, a line that comes back), `cue` (a word that marks a register), `note` (a place where an unfoldingWord Translation Note speaks of speech, address or poetry; the article is also given as a `uw:` category, and the note is linked where the Translation Notes collection of this catalogue has it). A fact about a speech links to that speech in the collection of the Hebrew Bible Speaker Layer (`links`, `about`), and a fact about an introducing verb to the `frame` annotation. A line that comes back in its chapter is a structure of category `gilyon:structure/refrain`, one unit for each place. `source.basis` is the source's own: `b.source` (a source's value), `b.text` (read from the grammar by a fixed rule), `b.rule` (inferred by a published rule). `source.sources` and `source.licence` name the sources of the fact and its licence in the source; an annotation whose fact is CC BY 4.0 there says so in `license`, the collection as a whole is CC BY-SA 4.0. Anchoring is `authored` where the fact is stated on the Hebrew itself, and `derived` where its words were found from a translation (the speeches, a note's quoted words, a translation's poetry lines). Changes from the original: the `quote` facts are left out, since the Speaker Layer collection holds them; identifiers are made from the kind, the code and the first word, because the source's are running numbers; the printed lines of a layout are counted, not listed. Source: https://huggingface.co/datasets/bcv-commons/passage-facts/tree/0fb10725ff68bae25ecd28562a564ed5ab271dc0",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Passage Facts v0.3.7, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/passage-facts. Sources of the facts used here: Berean Standard Bible, https://berean.bible (public domain); bcv-commons, https://github.com/bcv-commons/bcv-query; bcv-commons; syntax: MACULA Hebrew and MACULA Greek, Clear Bible / Biblica; MACULA Hebrew and MACULA Greek, Clear Bible / Biblica, https://github.com/Clear-Bible; Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0, https://en.wikisource.org/wiki/User:Dovi/Miqra_according_to_the_Masorah (prepared by Seth (Avi) Kadish; data: github.com/bdenckla/MAM-basics); Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Babylonian Talmud, Megillah 16b (public domain); unfoldingWord® Translation Notes, © 2026 unfoldingWord, CC BY-SA 4.0, https://git.door43.org/unfoldingWord/en_tn (release v91); UBS Dictionary of Biblical Hebrew / UBS Dictionary of the Greek New Testament, © United Bible Societies 2023, CC BY-SA 4.0, https://github.com/ubsicap/ubs-open-license; unfoldingWord® Literal Text, © 2026 unfoldingWord, CC BY-SA 4.0, https://git.door43.org/unfoldingWord/en_ult (release v91). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Passage Facts v0.3.7",
+   "url": "https://huggingface.co/datasets/bcv-commons/passage-facts/tree/0fb10725ff68bae25ecd28562a564ed5ab271dc0",
+   "date": "2026-12-10"
+  },
+  "generator": {
+   "name": "tools/convert_bcv_layers.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/voice.vc.narrator.o060100010011",
+   "motivation": "classifying",
+   "category": [
+    "pf:voice/vc.narrator"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:1-3",
+     "first": "o060100010011",
+     "last": "o060100030222",
+     "check": {
+      "o060100010011": "וַ",
+      "o060100030222": "אמֹֽר"
+     },
+     "lexemes": {
+      "o060100010011": "hbo:2050b",
+      "o060100030222": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/domain.sd.001.o060100030222",
+   "motivation": "classifying",
+   "category": [
+    "pf:domain/sd.001"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:3",
+     "words": [
+      "o060100030222"
+     ],
+     "check": {
+      "o060100030222": "אמֹֽר"
+     },
+     "lexemes": {
+      "o060100030222": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01295"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100030222"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "ubs"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/frame.o060100030222",
+   "motivation": "classifying",
+   "category": [
+    "pf:frame"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:3",
+     "words": [
+      "o060100030222"
+     ],
+     "check": {
+      "o060100030222": "אמֹֽר"
+     },
+     "lexemes": {
+      "o060100030222": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01295"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer",
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "lemma": "אָמַר"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.pl.o060100040011",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.pl"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:4",
+     "first": "o060100040011",
+     "last": "o060100040131",
+     "check": {
+      "o060100040011": "עֲלֽוּ",
+      "o060100040131": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060100040011": "hbo:5927",
+      "o060100040131": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01295"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100040011",
+     "o060100040032"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100040011",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:4",
+     "words": [
+      "o060100040011",
+      "o060100040021",
+      "o060100040022"
+     ],
+     "check": {
+      "o060100040011": "עֲלֽוּ",
+      "o060100040021": "אֵלַ֣",
+      "o060100040022": "י"
+     },
+     "lexemes": {
+      "o060100040011": "hbo:5927",
+      "o060100040021": "hbo:0413",
+      "o060100040022": "hbo:2967a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01295"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100040011"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100040031",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:4",
+     "words": [
+      "o060100040031",
+      "o060100040032",
+      "o060100040033"
+     ],
+     "check": {
+      "o060100040031": "וְ",
+      "o060100040032": "עִזְרֻ֔",
+      "o060100040033": "נִי"
+     },
+     "lexemes": {
+      "o060100040031": "hbo:2050b",
+      "o060100040032": "hbo:5826",
+      "o060100040033": "hbo:5204a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01295"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100040032"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/voice.vc.narrator.o060100050011",
+   "motivation": "classifying",
+   "category": [
+    "pf:voice/vc.narrator"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:5-6",
+     "first": "o060100050011",
+     "last": "o060100060092",
+     "check": {
+      "o060100050011": "וַ",
+      "o060100060092": "אמֹ֔ר"
+     },
+     "lexemes": {
+      "o060100050011": "hbo:2050b",
+      "o060100060092": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/domain.sd.001.o060100060092",
+   "motivation": "classifying",
+   "category": [
+    "pf:domain/sd.001"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:6",
+     "words": [
+      "o060100060092"
+     ],
+     "check": {
+      "o060100060092": "אמֹ֔ר"
+     },
+     "lexemes": {
+      "o060100060092": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01296"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100060092"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "ubs"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/frame.o060100060092",
+   "motivation": "classifying",
+   "category": [
+    "pf:frame"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:6",
+     "words": [
+      "o060100060092"
+     ],
+     "check": {
+      "o060100060092": "אמֹ֔ר"
+     },
+     "lexemes": {
+      "o060100060092": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01296"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer",
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "lemma": "אָמַר"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.sg.o060100060101",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.sg"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:6",
+     "first": "o060100060101",
+     "last": "o060100060272",
+     "check": {
+      "o060100060101": "אַל",
+      "o060100060272": "הָֽר"
+     },
+     "lexemes": {
+      "o060100060101": "hbo:0408",
+      "o060100060272": "hbo:2022"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01296"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100060111",
+     "o060100060122",
+     "o060100060133",
+     "o060100060141",
+     "o060100060172",
+     "o060100060192"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.proh.o060100060101",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.proh"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:6",
+     "first": "o060100060101",
+     "last": "o060100060133",
+     "check": {
+      "o060100060101": "אַל",
+      "o060100060133": "ךָ"
+     },
+     "lexemes": {
+      "o060100060101": "hbo:0408",
+      "o060100060133": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01296"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100060111"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.figs-123person.o060100060131",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.figs-123person",
+    "uw:figs-123person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:6",
+     "words": [
+      "o060100060131",
+      "o060100060132",
+      "o060100060133"
+     ],
+     "check": {
+      "o060100060131": "מֵֽ",
+      "o060100060132": "עֲבָדֶ֑י",
+      "o060100060133": "ךָ"
+     },
+     "lexemes": {
+      "o060100060131": "hbo:4480",
+      "o060100060132": "hbo:5650",
+      "o060100060133": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01296"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.p2h6"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100060131"
+    ],
+    "noteId": "p2h6"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100060141",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:6",
+     "first": "o060100060141",
+     "last": "o060100060161",
+     "check": {
+      "o060100060141": "עֲלֵ֧ה",
+      "o060100060161": "מְהֵרָ֗ה"
+     },
+     "lexemes": {
+      "o060100060141": "hbo:5927",
+      "o060100060161": "hbo:4120"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01296"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100060141"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100060171",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:6",
+     "first": "o060100060171",
+     "last": "o060100060182",
+     "check": {
+      "o060100060171": "וְ",
+      "o060100060182": "נוּ֙"
+     },
+     "lexemes": {
+      "o060100060171": "hbo:2050b",
+      "o060100060182": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01296"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100060172"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100060191",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:6",
+     "words": [
+      "o060100060191",
+      "o060100060192",
+      "o060100060193"
+     ],
+     "check": {
+      "o060100060191": "וְ",
+      "o060100060192": "עָזְרֵ֔",
+      "o060100060193": "נוּ"
+     },
+     "lexemes": {
+      "o060100060191": "hbo:2050b",
+      "o060100060192": "hbo:5826",
+      "o060100060193": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01296"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100060192"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/voice.vc.narrator.o060100070011",
+   "motivation": "classifying",
+   "category": [
+    "pf:voice/vc.narrator"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:7-8",
+     "first": "o060100070011",
+     "last": "o060100080041",
+     "check": {
+      "o060100070011": "וַ",
+      "o060100080041": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060100070011": "hbo:2050b",
+      "o060100080041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100070122",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:7",
+     "after": "o060100070122",
+     "before": "o060100080011",
+     "check": {
+      "o060100070122": "חָֽיִל"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "oshb"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100070122.2",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:7",
+     "after": "o060100070122",
+     "before": "o060100080011",
+     "check": {
+      "o060100070122": "חָֽיִל"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/domain.sd.001.o060100080012",
+   "motivation": "classifying",
+   "category": [
+    "pf:domain/sd.001"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:8",
+     "words": [
+      "o060100080012"
+     ],
+     "check": {
+      "o060100080012": "יֹּ֨אמֶר"
+     },
+     "lexemes": {
+      "o060100080012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01297"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100080012"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "ubs"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/frame.o060100080012",
+   "motivation": "classifying",
+   "category": [
+    "pf:frame"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:8",
+     "words": [
+      "o060100080012"
+     ],
+     "check": {
+      "o060100080012": "יֹּ֨אמֶר"
+     },
+     "lexemes": {
+      "o060100080012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01297"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer",
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "lemma": "אָמַר"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.named.o060100080041",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.named"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:8",
+     "words": [
+      "o060100080041"
+     ],
+     "check": {
+      "o060100080041": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060100080041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01297"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100080012"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.sg.o060100080051",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.sg"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:8",
+     "first": "o060100080051",
+     "last": "o060100080153",
+     "check": {
+      "o060100080051": "אַל",
+      "o060100080153": "ךָ"
+     },
+     "lexemes": {
+      "o060100080051": "hbo:0408",
+      "o060100080153": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01297"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100080061",
+     "o060100080093",
+     "o060100080153"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.proh.o060100080051",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.proh"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:8",
+     "first": "o060100080051",
+     "last": "o060100080072",
+     "check": {
+      "o060100080051": "אַל",
+      "o060100080072": "הֶ֔ם"
+     },
+     "lexemes": {
+      "o060100080051": "hbo:0408",
+      "o060100080072": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01297"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100080061"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/voice.vc.narrator.o060100090011",
+   "motivation": "classifying",
+   "category": [
+    "pf:voice/vc.narrator"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:9-12",
+     "first": "o060100090011",
+     "last": "o060100120151",
+     "check": {
+      "o060100090011": "וַ",
+      "o060100120151": "יִשְׂרָאֵ֗ל"
+     },
+     "lexemes": {
+      "o060100090011": "hbo:2050b",
+      "o060100120151": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.writing-poetry.o060100100051",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.writing-poetry",
+    "uw:writing-poetry"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:10",
+     "first": "o060100100051",
+     "last": "o060100100071",
+     "check": {
+      "o060100100051": "וַ",
+      "o060100100071": "גְדוֹלָ֖ה"
+     },
+     "lexemes": {
+      "o060100100051": "hbo:2050b",
+      "o060100100071": "hbo:1419"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.w2y6"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100100051",
+     "o060100100061",
+     "o060100100071"
+    ],
+    "noteId": "w2y6"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.sa.o060100110282",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.sa"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:11",
+     "after": "o060100110282",
+     "before": "o060100120011",
+     "check": {
+      "o060100110282": "חָֽרֶב"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "oshb"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.sa.o060100110282.2",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.sa"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:11",
+     "after": "o060100110282",
+     "before": "o060100120011",
+     "check": {
+      "o060100110282": "חָֽרֶב"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/form.fm.tr.poetry.o060100120011",
+   "motivation": "classifying",
+   "category": [
+    "pf:form/fm.tr.poetry"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Passage",
+     "ref": "JOS 10:12-13"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "bsb"
+    ],
+    "licence": "Public Domain",
+    "start": "cv.part",
+    "end": "cv.part"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/domain.sd.001.o060100120132",
+   "motivation": "classifying",
+   "category": [
+    "pf:domain/sd.001"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:12",
+     "words": [
+      "o060100120132"
+     ],
+     "check": {
+      "o060100120132": "יֹּ֣אמֶר"
+     },
+     "lexemes": {
+      "o060100120132": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01298"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100120132"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "ubs"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/frame.o060100120132",
+   "motivation": "classifying",
+   "category": [
+    "pf:frame"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:12",
+     "words": [
+      "o060100120132"
+     ],
+     "check": {
+      "o060100120132": "יֹּ֣אמֶר"
+     },
+     "lexemes": {
+      "o060100120132": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01298"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer",
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "lemma": "אָמַר"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.sg.o060100120161",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.sg"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:12",
+     "first": "o060100120161",
+     "last": "o060100120211",
+     "check": {
+      "o060100120161": "שֶׁ֚מֶשׁ",
+      "o060100120211": "אַיָּלֽוֹן"
+     },
+     "lexemes": {
+      "o060100120161": "hbo:8121",
+      "o060100120211": "hbo:0357"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01298"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100120181"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.figs-imperative.o060100120161",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.figs-imperative",
+    "uw:figs-imperative"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:12",
+     "first": "o060100120161",
+     "last": "o060100120211",
+     "check": {
+      "o060100120161": "שֶׁ֚מֶשׁ",
+      "o060100120211": "אַיָּלֽוֹן"
+     },
+     "lexemes": {
+      "o060100120161": "hbo:8121",
+      "o060100120211": "hbo:0357"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01298"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.i7t3"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100120161",
+     "o060100120171",
+     "o060100120181",
+     "o060100120191",
+     "o060100120201",
+     "o060100120211"
+    ],
+    "noteId": "i7t3"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100120171",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:12",
+     "words": [
+      "o060100120171",
+      "o060100120172",
+      "o060100120181"
+     ],
+     "check": {
+      "o060100120171": "בְּ",
+      "o060100120172": "גִבְע֣וֹן",
+      "o060100120181": "דּ֔וֹם"
+     },
+     "lexemes": {
+      "o060100120171": "hbo:0871a",
+      "o060100120172": "hbo:1391",
+      "o060100120181": "hbo:1826"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01298"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100120181"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/voice.vc.narrator.o060100130011",
+   "motivation": "classifying",
+   "category": [
+    "pf:voice/vc.narrator"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:13-18",
+     "first": "o060100130011",
+     "last": "o060100180021",
+     "check": {
+      "o060100130011": "וַ",
+      "o060100180021": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060100130011": "hbo:2050b",
+      "o060100180021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.q.o060100130091",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.q"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:13",
+     "words": [
+      "o060100130091"
+     ],
+     "check": {
+      "o060100130091": "הֲ"
+     },
+     "lexemes": {
+      "o060100130091": "hbo:1886b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100130091"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.figs-rquestion.o060100130091",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.figs-rquestion",
+    "uw:figs-rquestion"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:13",
+     "first": "o060100130091",
+     "last": "o060100130142",
+     "check": {
+      "o060100130091": "הֲ",
+      "o060100130142": "יָּשָׁ֑ר"
+     },
+     "lexemes": {
+      "o060100130091": "hbo:1886b",
+      "o060100130142": "hbo:3477a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.r4k8"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100130091",
+     "o060100130101",
+     "o060100130111",
+     "o060100130121",
+     "o060100130131",
+     "o060100130141"
+    ],
+    "noteId": "r4k8"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100140142",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:14",
+     "after": "o060100140142",
+     "before": "o060100150011",
+     "check": {
+      "o060100140142": "יִשְׂרָאֵֽל"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "oshb"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.sa.o060100140142",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.sa"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:14",
+     "after": "o060100140142",
+     "before": "o060100150011",
+     "check": {
+      "o060100140142": "יִשְׂרָאֵֽל"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/form.fm.tx.refrain.o060100150011",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:structure/refrain",
+    "pf:form/fm.tx.refrain"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:15-43",
+     "first": "o060100150011",
+     "last": "o060100430083",
+     "check": {
+      "o060100150011": "וַ",
+      "o060100430083": "ה"
+     },
+     "lexemes": {
+      "o060100150011": "hbo:2050b",
+      "o060100430083": "hbo:1886c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "structure": {
+    "units": [
+     {
+      "id": "1",
+      "label": "1",
+      "selector": {
+       "type": "Range",
+       "first": "o060100150011",
+       "last": "o060100150083",
+       "check": {
+        "o060100150011": "וַ",
+        "o060100150083": "ה"
+       },
+       "lexemes": {
+        "o060100150011": "hbo:2050b",
+        "o060100150083": "hbo:1886c"
+       }
+      }
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "selector": {
+       "type": "Range",
+       "first": "o060100430011",
+       "last": "o060100430083",
+       "check": {
+        "o060100430011": "וַ",
+        "o060100430083": "ה"
+       },
+       "lexemes": {
+        "o060100430011": "hbo:2050b",
+        "o060100430083": "hbo:1886c"
+       }
+      }
+     }
+    ],
+    "relations": [
+     {
+      "type": "repeats",
+      "units": [
+       "1",
+       "2"
+      ]
+     }
+    ]
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "words": 8
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/domain.sd.001.o060100180012",
+   "motivation": "classifying",
+   "category": [
+    "pf:domain/sd.001"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:18",
+     "words": [
+      "o060100180012"
+     ],
+     "check": {
+      "o060100180012": "יֹּ֣אמֶר"
+     },
+     "lexemes": {
+      "o060100180012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01299"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100180012"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "ubs"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/frame.o060100180012",
+   "motivation": "classifying",
+   "category": [
+    "pf:frame"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:18",
+     "words": [
+      "o060100180012"
+     ],
+     "check": {
+      "o060100180012": "יֹּ֣אמֶר"
+     },
+     "lexemes": {
+      "o060100180012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01299"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer",
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "lemma": "אָמַר"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.pl.o060100180031",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.pl"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:18-19",
+     "first": "o060100180031",
+     "last": "o060100190183",
+     "check": {
+      "o060100180031": "גֹּ֛לּוּ",
+      "o060100190183": "כֶֽם"
+     },
+     "lexemes": {
+      "o060100180031": "hbo:1556",
+      "o060100190183": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01299"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100180031",
+     "o060100180092",
+     "o060100190012",
+     "o060100190031",
+     "o060100190041",
+     "o060100190062",
+     "o060100190072",
+     "o060100190101",
+     "o060100190172",
+     "o060100190183"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100180031",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:18",
+     "first": "o060100180031",
+     "last": "o060100180082",
+     "check": {
+      "o060100180031": "גֹּ֛לּוּ",
+      "o060100180082": "מְּעָרָ֑ה"
+     },
+     "lexemes": {
+      "o060100180031": "hbo:1556",
+      "o060100180082": "hbo:4631"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01299"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100180031"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100180091",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:18",
+     "first": "o060100180091",
+     "last": "o060100180111",
+     "check": {
+      "o060100180091": "וְ",
+      "o060100180111": "אֲנָשִׁ֖ים"
+     },
+     "lexemes": {
+      "o060100180091": "hbo:2050b",
+      "o060100180111": "hbo:0376"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01299"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100180092"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.proh.o060100190011",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.proh"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:19",
+     "first": "o060100190011",
+     "last": "o060100190031",
+     "check": {
+      "o060100190011": "וְ",
+      "o060100190031": "תַּעֲמֹ֔דוּ"
+     },
+     "lexemes": {
+      "o060100190011": "hbo:2050b",
+      "o060100190031": "hbo:5975"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01299"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100190031"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.figs-yousingular.o060100190011",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.figs-yousingular",
+    "uw:figs-yousingular"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:19",
+     "words": [
+      "o060100190011",
+      "o060100190012"
+     ],
+     "check": {
+      "o060100190011": "וְ",
+      "o060100190012": "אַתֶּם֙"
+     },
+     "lexemes": {
+      "o060100190011": "hbo:2050b",
+      "o060100190012": "hbo:0859a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01299"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.y4h7"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100190011"
+    ],
+    "noteId": "y4h7"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100190041",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:19",
+     "first": "o060100190041",
+     "last": "o060100190062",
+     "check": {
+      "o060100190041": "רִדְפוּ֙",
+      "o060100190062": "כֶ֔ם"
+     },
+     "lexemes": {
+      "o060100190041": "hbo:7291",
+      "o060100190062": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01299"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100190041"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.proh.o060100190091",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.proh"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:19",
+     "words": [
+      "o060100190091",
+      "o060100190101",
+      "o060100190102"
+     ],
+     "check": {
+      "o060100190091": "אַֽל",
+      "o060100190101": "תִּתְּנ֗וּ",
+      "o060100190102": "ם"
+     },
+     "lexemes": {
+      "o060100190091": "hbo:0408",
+      "o060100190101": "hbo:5414",
+      "o060100190102": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01299"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100190101"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/voice.vc.narrator.o060100200011",
+   "motivation": "classifying",
+   "category": [
+    "pf:voice/vc.narrator"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:20-22",
+     "first": "o060100200011",
+     "last": "o060100220021",
+     "check": {
+      "o060100200011": "וַ",
+      "o060100220021": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060100200011": "hbo:2050b",
+      "o060100220021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.writing-poetry.o060100200061",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.writing-poetry",
+    "uw:writing-poetry"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:20",
+     "first": "o060100200061",
+     "last": "o060100200091",
+     "check": {
+      "o060100200061": "לְ",
+      "o060100200091": "מְאֹ֖ד"
+     },
+     "lexemes": {
+      "o060100200061": "hbo:3807a",
+      "o060100200091": "hbo:3966"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.w3k8"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100200061",
+     "o060100200071",
+     "o060100200081",
+     "o060100200091"
+    ],
+    "noteId": "w3k8"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/domain.sd.001.o060100220012",
+   "motivation": "classifying",
+   "category": [
+    "pf:domain/sd.001"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:22",
+     "words": [
+      "o060100220012"
+     ],
+     "check": {
+      "o060100220012": "יֹּ֣אמֶר"
+     },
+     "lexemes": {
+      "o060100220012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01300"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100220012"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "ubs"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/frame.o060100220012",
+   "motivation": "classifying",
+   "category": [
+    "pf:frame"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:22",
+     "words": [
+      "o060100220012"
+     ],
+     "check": {
+      "o060100220012": "יֹּ֣אמֶר"
+     },
+     "lexemes": {
+      "o060100220012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01300"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer",
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "lemma": "אָמַר"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.pl.o060100220031",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.pl"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:22",
+     "first": "o060100220031",
+     "last": "o060100220142",
+     "check": {
+      "o060100220031": "פִּתְח֖וּ",
+      "o060100220142": "מְּעָרָֽה"
+     },
+     "lexemes": {
+      "o060100220031": "hbo:6605",
+      "o060100220142": "hbo:4631"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01300"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100220031",
+     "o060100220072"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100220031",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:22",
+     "first": "o060100220031",
+     "last": "o060100220062",
+     "check": {
+      "o060100220031": "פִּתְח֖וּ",
+      "o060100220062": "מְּעָרָ֑ה"
+     },
+     "lexemes": {
+      "o060100220031": "hbo:6605",
+      "o060100220062": "hbo:4631"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01300"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100220031"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100220071",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:22",
+     "first": "o060100220071",
+     "last": "o060100220142",
+     "check": {
+      "o060100220071": "וְ",
+      "o060100220142": "מְּעָרָֽה"
+     },
+     "lexemes": {
+      "o060100220071": "hbo:2050b",
+      "o060100220142": "hbo:4631"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01300"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100220072"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/voice.vc.narrator.o060100230011",
+   "motivation": "classifying",
+   "category": [
+    "pf:voice/vc.narrator"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:23-24",
+     "first": "o060100230011",
+     "last": "o060100240202",
+     "check": {
+      "o060100230011": "וַ",
+      "o060100240202": "וֹ"
+     },
+     "lexemes": {
+      "o060100230011": "hbo:2050b",
+      "o060100240202": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/domain.sd.013.o060100240192",
+   "motivation": "classifying",
+   "category": [
+    "pf:domain/sd.013"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:24",
+     "words": [
+      "o060100240192"
+     ],
+     "check": {
+      "o060100240192": "הָלְכ֣וּא"
+     },
+     "lexemes": {
+      "o060100240192": "hbo:1980"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01301"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100240192"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "ubs"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/frame.o060100240192",
+   "motivation": "classifying",
+   "category": [
+    "pf:frame"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:24",
+     "words": [
+      "o060100240192"
+     ],
+     "check": {
+      "o060100240192": "הָלְכ֣וּא"
+     },
+     "lexemes": {
+      "o060100240192": "hbo:1980"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01301"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer",
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "lemma": "הָלַךְ"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.pl.o060100240211",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.pl"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:24",
+     "first": "o060100240211",
+     "last": "o060100240282",
+     "check": {
+      "o060100240211": "קִרְב֗וּ",
+      "o060100240282": "אֵ֑לֶּה"
+     },
+     "lexemes": {
+      "o060100240211": "hbo:7126",
+      "o060100240282": "hbo:0428"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01301"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100240211",
+     "o060100240221",
+     "o060100240242"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100240211",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:24",
+     "words": [
+      "o060100240211"
+     ],
+     "check": {
+      "o060100240211": "קִרְב֗וּ"
+     },
+     "lexemes": {
+      "o060100240211": "hbo:7126"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01301"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100240211"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100240221",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:24",
+     "first": "o060100240221",
+     "last": "o060100240282",
+     "check": {
+      "o060100240221": "שִׂ֚ימוּ",
+      "o060100240282": "אֵ֑לֶּה"
+     },
+     "lexemes": {
+      "o060100240221": "hbo:7760",
+      "o060100240282": "hbo:0428"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01301"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100240221"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/voice.vc.narrator.o060100240291",
+   "motivation": "classifying",
+   "category": [
+    "pf:voice/vc.narrator"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:24-25",
+     "first": "o060100240291",
+     "last": "o060100250031",
+     "check": {
+      "o060100240291": "וַֽ",
+      "o060100250031": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060100240291": "hbo:2050b",
+      "o060100250031": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/domain.sd.001.o060100250012",
+   "motivation": "classifying",
+   "category": [
+    "pf:domain/sd.001"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:25",
+     "words": [
+      "o060100250012"
+     ],
+     "check": {
+      "o060100250012": "יֹּ֤אמֶר"
+     },
+     "lexemes": {
+      "o060100250012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100250012"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "ubs"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/frame.o060100250012",
+   "motivation": "classifying",
+   "category": [
+    "pf:frame"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:25",
+     "words": [
+      "o060100250012"
+     ],
+     "check": {
+      "o060100250012": "יֹּ֤אמֶר"
+     },
+     "lexemes": {
+      "o060100250012": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer",
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "lemma": "אָמַר"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.named.o060100250022",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.named"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:25",
+     "words": [
+      "o060100250022"
+     ],
+     "check": {
+      "o060100250022": "הֶם֙"
+     },
+     "lexemes": {
+      "o060100250022": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/passage_facts/a/frame.o060100250012"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/addressee.ad.pl.o060100250041",
+   "motivation": "classifying",
+   "category": [
+    "pf:addressee/ad.pl"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:25",
+     "first": "o060100250041",
+     "last": "o060100250192",
+     "check": {
+      "o060100250041": "אַל",
+      "o060100250192": "ם"
+     },
+     "lexemes": {
+      "o060100250041": "hbo:0408",
+      "o060100250192": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100250051",
+     "o060100250071",
+     "o060100250081",
+     "o060100250092",
+     "o060100250152",
+     "o060100250171"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.proh.o060100250041",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.proh"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:25",
+     "words": [
+      "o060100250041",
+      "o060100250051"
+     ],
+     "check": {
+      "o060100250041": "אַל",
+      "o060100250051": "תִּֽירְא֖וּ"
+     },
+     "lexemes": {
+      "o060100250041": "hbo:0408",
+      "o060100250051": "hbo:3372"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100250051"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.figs-parallelism.o060100250041",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.figs-parallelism",
+    "uw:figs-parallelism"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:25",
+     "first": "o060100250041",
+     "last": "o060100250071",
+     "check": {
+      "o060100250041": "אַל",
+      "o060100250071": "תֵּחָ֑תּוּ"
+     },
+     "lexemes": {
+      "o060100250041": "hbo:0408",
+      "o060100250071": "hbo:2865"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.p6t2"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100250041",
+     "o060100250051",
+     "o060100250061",
+     "o060100250071"
+    ],
+    "noteId": "p6t2"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.proh.o060100250061",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.proh"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:25",
+     "words": [
+      "o060100250061",
+      "o060100250062",
+      "o060100250071"
+     ],
+     "check": {
+      "o060100250061": "וְ",
+      "o060100250062": "אַל",
+      "o060100250071": "תֵּחָ֑תּוּ"
+     },
+     "lexemes": {
+      "o060100250061": "hbo:2050b",
+      "o060100250062": "hbo:0408",
+      "o060100250071": "hbo:2865"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100250071"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100250081",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:25",
+     "words": [
+      "o060100250081"
+     ],
+     "check": {
+      "o060100250081": "חִזְק֣וּ"
+     },
+     "lexemes": {
+      "o060100250081": "hbo:2388"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100250081"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.figs-parallelism.o060100250081",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.figs-parallelism",
+    "uw:figs-parallelism"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:25",
+     "words": [
+      "o060100250081",
+      "o060100250091",
+      "o060100250092"
+     ],
+     "check": {
+      "o060100250081": "חִזְק֣וּ",
+      "o060100250091": "וְ",
+      "o060100250092": "אִמְצ֔וּ"
+     },
+     "lexemes": {
+      "o060100250081": "hbo:2388",
+      "o060100250091": "hbo:2050b",
+      "o060100250092": "hbo:0553"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    },
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.p9k5"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100250081",
+     "o060100250091"
+    ],
+    "noteId": "p9k5"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/force.fc.imp.o060100250091",
+   "motivation": "classifying",
+   "category": [
+    "pf:force/fc.imp"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 10:25",
+     "words": [
+      "o060100250091",
+      "o060100250092"
+     ],
+     "check": {
+      "o060100250091": "וְ",
+      "o060100250092": "אִמְצ֔וּ"
+     },
+     "lexemes": {
+      "o060100250091": "hbo:2050b",
+      "o060100250092": "hbo:0553"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/speakers/a/q01302"
+    }
+   ],
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "at": [
+     "o060100250092"
+    ]
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/voice.vc.narrator.o060100260011",
+   "motivation": "classifying",
+   "category": [
+    "pf:voice/vc.narrator"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:26-43",
+     "first": "o060100260011",
+     "last": "o060100430083",
+     "check": {
+      "o060100260011": "וַ",
+      "o060100430083": "ה"
+     },
+     "lexemes": {
+      "o060100260011": "hbo:2050b",
+      "o060100430083": "hbo:1886c"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.rule",
+    "sources": [
+     "layer"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100270252",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:27",
+     "after": "o060100270252",
+     "before": "o060100280011",
+     "check": {
+      "o060100270252": "זֶּֽה"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "oshb"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.sa.o060100270252",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.sa"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:27",
+     "after": "o060100270252",
+     "before": "o060100280011",
+     "check": {
+      "o060100270252": "זֶּֽה"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.figs-parallelism.o060100280121",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.figs-parallelism",
+    "uw:figs-parallelism"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:28",
+     "first": "o060100280121",
+     "last": "o060100280211",
+     "check": {
+      "o060100280121": "הֶחֱרִ֣ם",
+      "o060100280211": "שָׂרִ֑יד"
+     },
+     "lexemes": {
+      "o060100280121": "hbo:2763",
+      "o060100280211": "hbo:8300"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.p8m2"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100280121",
+     "o060100280131",
+     "o060100280141",
+     "o060100280151",
+     "o060100280161",
+     "o060100280171",
+     "o060100280181",
+     "o060100280191",
+     "o060100280201",
+     "o060100280211"
+    ],
+    "noteId": "p8m2"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/form.fm.tx.refrain.o060100280191",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:structure/refrain",
+    "pf:form/fm.tx.refrain"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:28-40",
+     "first": "o060100280191",
+     "last": "o060100400151",
+     "check": {
+      "o060100280191": "לֹ֥א",
+      "o060100400151": "שָׂרִ֑יד"
+     },
+     "lexemes": {
+      "o060100280191": "hbo:3808",
+      "o060100400151": "hbo:8300"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "structure": {
+    "units": [
+     {
+      "id": "1",
+      "label": "1",
+      "selector": {
+       "type": "Words",
+       "words": [
+        "o060100280191",
+        "o060100280201",
+        "o060100280211"
+       ],
+       "check": {
+        "o060100280191": "לֹ֥א",
+        "o060100280201": "הִשְׁאִ֖יר",
+        "o060100280211": "שָׂרִ֑יד"
+       },
+       "lexemes": {
+        "o060100280191": "hbo:3808",
+        "o060100280201": "hbo:7604",
+        "o060100280211": "hbo:8300"
+       }
+      }
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "selector": {
+       "type": "Words",
+       "words": [
+        "o060100390161",
+        "o060100390171",
+        "o060100390181"
+       ],
+       "check": {
+        "o060100390161": "לֹ֥א",
+        "o060100390171": "הִשְׁאִ֖יר",
+        "o060100390181": "שָׂרִ֑יד"
+       },
+       "lexemes": {
+        "o060100390161": "hbo:3808",
+        "o060100390171": "hbo:7604",
+        "o060100390181": "hbo:8300"
+       }
+      }
+     },
+     {
+      "id": "3",
+      "label": "3",
+      "selector": {
+       "type": "Words",
+       "words": [
+        "o060100400131",
+        "o060100400141",
+        "o060100400151"
+       ],
+       "check": {
+        "o060100400131": "לֹ֥א",
+        "o060100400141": "הִשְׁאִ֖יר",
+        "o060100400151": "שָׂרִ֑יד"
+       },
+       "lexemes": {
+        "o060100400131": "hbo:3808",
+        "o060100400141": "hbo:7604",
+        "o060100400151": "hbo:8300"
+       }
+      }
+     }
+    ],
+    "relations": [
+     {
+      "type": "repeats",
+      "units": [
+       "1",
+       "2",
+       "3"
+      ]
+     }
+    ]
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "words": 3
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/form.fm.tx.refrain.o060100280251",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:structure/refrain",
+    "pf:form/fm.tx.refrain"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:28-31",
+     "first": "o060100280251",
+     "last": "o060100310052",
+     "check": {
+      "o060100280251": "כַּ",
+      "o060100310052": "וֹ"
+     },
+     "lexemes": {
+      "o060100280251": "hbo:3509a",
+      "o060100310052": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "structure": {
+    "units": [
+     {
+      "id": "1",
+      "label": "1",
+      "selector": {
+       "type": "Range",
+       "first": "o060100280251",
+       "last": "o060100290052",
+       "check": {
+        "o060100280251": "כַּ",
+        "o060100290052": "וֹ"
+       },
+       "lexemes": {
+        "o060100280251": "hbo:3509a",
+        "o060100290052": "hbo:2050c"
+       }
+      }
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "selector": {
+       "type": "Range",
+       "first": "o060100300231",
+       "last": "o060100310052",
+       "check": {
+        "o060100300231": "כַּ",
+        "o060100310052": "וֹ"
+       },
+       "lexemes": {
+        "o060100300231": "hbo:3509a",
+        "o060100310052": "hbo:2050c"
+       }
+      }
+     }
+    ],
+    "relations": [
+     {
+      "type": "repeats",
+      "units": [
+       "1",
+       "2"
+      ]
+     }
+    ]
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "words": 9
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.sa.o060100280281",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.sa"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:28",
+     "after": "o060100280281",
+     "before": "o060100290011",
+     "check": {
+      "o060100280281": "יְרִיחֽוֹ"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/form.fm.tx.refrain.o060100300091",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:structure/refrain",
+    "pf:form/fm.tx.refrain"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:30-32",
+     "first": "o060100300091",
+     "last": "o060100320172",
+     "check": {
+      "o060100300091": "וַ",
+      "o060100320172": "הּ"
+     },
+     "lexemes": {
+      "o060100300091": "hbo:2050b",
+      "o060100320172": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "structure": {
+    "units": [
+     {
+      "id": "1",
+      "label": "1",
+      "selector": {
+       "type": "Range",
+       "first": "o060100300091",
+       "last": "o060100300162",
+       "check": {
+        "o060100300091": "וַ",
+        "o060100300162": "הּ"
+       },
+       "lexemes": {
+        "o060100300091": "hbo:2050b",
+        "o060100300162": "hbo:1886d"
+       }
+      }
+     },
+     {
+      "id": "2",
+      "label": "2",
+      "selector": {
+       "type": "Range",
+       "first": "o060100320101",
+       "last": "o060100320172",
+       "check": {
+        "o060100320101": "וַ",
+        "o060100320172": "הּ"
+       },
+       "lexemes": {
+        "o060100320101": "hbo:2050b",
+        "o060100320172": "hbo:1886d"
+       }
+      }
+     }
+    ],
+    "relations": [
+     {
+      "type": "repeats",
+      "units": [
+       "1",
+       "2"
+      ]
+     }
+    ]
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.text",
+    "sources": [
+     "macula",
+     "layout"
+    ],
+    "licence": "CC BY 4.0",
+    "words": 8
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/note.tn.figs-parallelism.o060100300091",
+   "motivation": "classifying",
+   "category": [
+    "pf:note/tn.figs-parallelism",
+    "uw:figs-parallelism"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:30",
+     "first": "o060100300091",
+     "last": "o060100300201",
+     "check": {
+      "o060100300091": "וַ",
+      "o060100300201": "שָׂרִ֑יד"
+     },
+     "lexemes": {
+      "o060100300091": "hbo:2050b",
+      "o060100300201": "hbo:8300"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/passage-facts"
+    }
+   },
+   "links": [
+    {
+     "rel": "about",
+     "url": "https://gilyon.org/collections/eng_tn/a/JOS.vhut"
+    }
+   ],
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "tn"
+    ],
+    "licence": "CC BY-SA 4.0",
+    "at": [
+     "o060100300091",
+     "o060100300101",
+     "o060100300111",
+     "o060100300121",
+     "o060100300131",
+     "o060100300141",
+     "o060100300151",
+     "o060100300161",
+     "o060100300171",
+     "o060100300181",
+     "o060100300191",
+     "o060100300201"
+    ],
+    "noteId": "vhut"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.sa.o060100300261",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.sa"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:30",
+     "after": "o060100300261",
+     "before": "o060100310011",
+     "check": {
+      "o060100300261": "יְרִיחֽוֹ"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "oshb"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.sa.o060100300261.2",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.sa"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:30",
+     "after": "o060100300261",
+     "before": "o060100310011",
+     "check": {
+      "o060100300261": "יְרִיחֽוֹ"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100320212",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:32",
+     "after": "o060100320212",
+     "before": "o060100330011",
+     "check": {
+      "o060100320212": "לִבְנָֽה"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "oshb"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100320212.2",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:32",
+     "after": "o060100320212",
+     "before": "o060100330011",
+     "check": {
+      "o060100320212": "לִבְנָֽה"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100350182",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:35",
+     "after": "o060100350182",
+     "before": "o060100360011",
+     "check": {
+      "o060100350182": "לָכִֽישׁ"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "oshb"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100350182.2",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:35",
+     "after": "o060100350182",
+     "before": "o060100360011",
+     "check": {
+      "o060100350182": "לָכִֽישׁ"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.sa.o060100370282",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.sa"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:37",
+     "after": "o060100370282",
+     "before": "o060100380011",
+     "check": {
+      "o060100370282": "הּ"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "oshb"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.sa.o060100370282.2",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.sa"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:37",
+     "after": "o060100370282",
+     "before": "o060100380011",
+     "check": {
+      "o060100370282": "הּ"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100430083",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:43",
+     "after": "o060100430083",
+     "before": "o060110010011",
+     "check": {
+      "o060100430083": "ה"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "license": "CC-BY-4.0",
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "oshb"
+    ],
+    "licence": "CC BY 4.0"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/passage_facts/a/section.sc.pe.o060100430083.2",
+   "motivation": "classifying",
+   "category": [
+    "pf:section/sc.pe"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Point",
+     "ref": "JOS 10:43",
+     "after": "o060100430083",
+     "before": "o060110010011",
+     "check": {
+      "o060100430083": "ה"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "source": {
+    "basis": "b.source",
+    "sources": [
+     "mam"
+    ],
+    "licence": "CC BY-SA 4.0"
+   }
+  }
+ ]
+}

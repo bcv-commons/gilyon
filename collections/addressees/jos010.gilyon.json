@@ -1,0 +1,420 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/addressees/jos010.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Addressees of the speeches in JOS 10",
+  "description": "Who each speech in Joshua is said to: the quotations of the bcv-commons Addressees dataset (v0.8) that have a hearer, converted to Gilyon. Each annotation is on the words of one quotation of the Hebrew Bible Speaker Layer (the same words and the same last part of the identifier as in the collection of that layer). `links` name the hearer (`addressee`): the word of the text that names the hearer, where the clause introducing the speech has one, and the hearer's entity code; and the speaker's entity code (`speaker`). `source.basis` says how the hearer was found: `inquit` (the clause that introduces the speech names the hearer), `second_person` (whom the second-person words of the speech refer to), `turn` (a reply to the speech before), `messenger` (the hearer of the messenger's own speech). `source.number` is the hearer's number, `source.relation` the relation of speaker to hearer where the source gives one (`divine_to_human`, `to_group`, `parent_to_child` ...), `source.addressee` the lemma of a hearer that is no entity ('the people'). The source states that nothing was checked by hand. Added in the conversion: the ACAI identifier and English label of an entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity. Not included: quotations without a hearer, the second-person check on its own, and the table of persons. Source: https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Addressees v0.8, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/addressees. Built from MACULA Hebrew (Clear Bible / Biblica, CC BY 4.0), ACAI Biblical Entity Data (Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI) and the bcv-commons speaker layers. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Addressees v0.8",
+   "url": "https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+   "date": "2026-12-10"
+  },
+  "generator": {
+   "name": "tools/convert_bcv_layers.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01295",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:4",
+     "first": "o060100040011",
+     "last": "o060100040131",
+     "check": {
+      "o060100040011": "עֲלֽוּ",
+      "o060100040131": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060100040011": "hbo:5927",
+      "o060100040131": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 10:3",
+       "words": [
+        "o060100030071"
+       ],
+       "check": {
+        "o060100030071": "הוֹהָ֣ם"
+       },
+       "lexemes": {
+        "o060100030071": "hbo:1944"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "addressee",
+     "entity": "bcv-entity:ec81791bb44",
+     "label": {
+      "hbo": "הֹוהָם"
+     }
+    },
+    {
+     "rel": "addressee",
+     "entity": "acai:person:Hoham",
+     "label": {
+      "en": "Hoham"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:efd22ad2ec5",
+     "label": {
+      "hbo": "אֲדֹנִי־צֶדֶק"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Adoni-zedek",
+     "label": {
+      "en": "Adoni-zedek"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01295",
+    "basis": "inquit",
+    "number": "plural",
+    "numberBasis": "second_person"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01296",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:6",
+     "first": "o060100060101",
+     "last": "o060100060272",
+     "check": {
+      "o060100060101": "אַל",
+      "o060100060272": "הָֽר"
+     },
+     "lexemes": {
+      "o060100060101": "hbo:0408",
+      "o060100060272": "hbo:2022"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 10:6",
+       "words": [
+        "o060100060051"
+       ],
+       "check": {
+        "o060100060051": "יְהוֹשֻׁ֤עַ"
+       },
+       "lexemes": {
+        "o060100060051": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "addressee",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "addressee",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:e2eff474b0c",
+     "label": {
+      "hbo": "גִּבְעֹונִי"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01296",
+    "basis": "inquit",
+    "number": "singular",
+    "numberBasis": "second_person"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01297",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:8",
+     "first": "o060100080051",
+     "last": "o060100080153",
+     "check": {
+      "o060100080051": "אַל",
+      "o060100080153": "ךָ"
+     },
+     "lexemes": {
+      "o060100080051": "hbo:0408",
+      "o060100080153": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 10:8",
+       "words": [
+        "o060100080041"
+       ],
+       "check": {
+        "o060100080041": "יְהוֹשֻׁ֨עַ֙"
+       },
+       "lexemes": {
+        "o060100080041": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "addressee",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "addressee",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01297",
+    "basis": "inquit",
+    "number": "singular",
+    "numberBasis": "second_person",
+    "relation": "divine_to_human"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01301",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:24",
+     "first": "o060100240211",
+     "last": "o060100240282",
+     "check": {
+      "o060100240211": "קִרְב֗וּ",
+      "o060100240282": "אֵ֑לֶּה"
+     },
+     "lexemes": {
+      "o060100240211": "hbo:7126",
+      "o060100240282": "hbo:0428"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 10:24",
+       "words": [
+        "o060100240161"
+       ],
+       "check": {
+        "o060100240161": "קְצִינֵ֞י"
+       },
+       "lexemes": {
+        "o060100240161": "hbo:7101"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01301",
+    "basis": "inquit",
+    "addressee": "lemma:7101",
+    "number": "plural",
+    "numberBasis": "second_person"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01302",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 10:25",
+     "first": "o060100250041",
+     "last": "o060100250192",
+     "check": {
+      "o060100250041": "אַל",
+      "o060100250192": "ם"
+     },
+     "lexemes": {
+      "o060100250041": "hbo:0408",
+      "o060100250192": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 10:25",
+       "words": [
+        "o060100250022"
+       ],
+       "check": {
+        "o060100250022": "הֶם֙"
+       },
+       "lexemes": {
+        "o060100250022": "hbo:3963a"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01302",
+    "basis": "inquit",
+    "addressee": "lemma:7101",
+    "number": "plural",
+    "numberBasis": "second_person"
+   }
+  }
+ ]
+}

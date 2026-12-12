@@ -1,0 +1,782 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/speakers/jos007.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Speakers and quotations in JOS 7",
+  "description": "Who speaks which words in Joshua: every quotation of the Hebrew Bible Speaker Layer (v0.16), converted to Gilyon. Each annotation is one quotation, on the Hebrew words from its first to its last, by the source's own MACULA identifiers. The speaker is in `links`: the words of the text that name the speaker (a link to those words, with the Hebrew lemmas as its label), and the speaker layer's identifier of the person or group, the same in every quotation they speak. A quotation inside another has `source.level` 2 or more and names the quotation around it in `source.parent`; the last part of that annotation's identifier is the same value. `source.found` says how the source found the quotation, `source.speakerBasis` where the speaker's name comes from (`inquit`: the clause that introduces this quotation; `same speaker in book`: another quotation of the same speaker), `source.quoteType` the source's type, `source.divine` that the speaker is God. Anchoring is `derived`: the source starts from the quotation marks of English translations, carried to the Hebrew words through a word alignment (MACULA Quotation and Speaker Data), and then moves the edges to the Hebrew clauses, adds quotations inside quotations and applies corrections; no person has confirmed the spans. Changes from the original: the source's other tables (clause segments, corrections, review rows, parallels) are not included; a link to the speaker's words is left out where those words are in another book. Source: https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer/tree/15ae891cd061bc7ce7b122b81bbd0509e643aa62",
+  "license": "CC-BY-4.0",
+  "attribution": "Hebrew Bible Speaker Layer v0.16, bcv-commons, CC BY 4.0, https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer. It builds on MACULA Quotation and Speaker Data, © 2023 by Clear Bible, Inc, CC BY 4.0, https://github.com/Clear-Bible/speaker-quotations/, with character data of Glyssen (SIL and Faith Comes By Hearing, MIT), and on MACULA Hebrew (Clear Bible / Biblica, CC BY 4.0). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Hebrew Bible Speaker Layer v0.16",
+   "url": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer/tree/15ae891cd061bc7ce7b122b81bbd0509e643aa62",
+   "date": "2026-11-18"
+  },
+  "generator": {
+   "name": "tools/convert_bcv_layers.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01276",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:2",
+     "first": "o060070020151",
+     "last": "o060070020172",
+     "check": {
+      "o060070020151": "לֵ",
+      "o060070020172": "רַגְּל֣וּ"
+     },
+     "lexemes": {
+      "o060070020151": "hbo:3807a",
+      "o060070020172": "hbo:7270"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:2",
+       "words": [
+        "o060070020021"
+       ],
+       "check": {
+        "o060070020021": "יְהוֹשֻׁ֨עַ"
+       },
+       "lexemes": {
+        "o060070020021": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-speaker:c0092",
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01276",
+    "level": 1,
+    "found": "block",
+    "speakerBasis": "inquit",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01276.1",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 7:2",
+     "words": [
+      "o060070020161"
+     ],
+     "check": {
+      "o060070020161": "עֲל֖וּ"
+     },
+     "lexemes": {
+      "o060070020161": "hbo:5927"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:2",
+       "words": [
+        "o060070020021"
+       ],
+       "check": {
+        "o060070020021": "יְהוֹשֻׁ֨עַ"
+       },
+       "lexemes": {
+        "o060070020021": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01276.1",
+    "level": 2,
+    "found": "layout",
+    "parent": "q01276",
+    "speakerBasis": "inquit",
+    "quoteType": "nested"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/L00093",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:2",
+     "first": "o060070020171",
+     "last": "o060070020192",
+     "check": {
+      "o060070020171": "וְ",
+      "o060070020192": "אָ֑רֶץ"
+     },
+     "lexemes": {
+      "o060070020171": "hbo:2050b",
+      "o060070020192": "hbo:0776"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:2",
+       "words": [
+        "o060070020021"
+       ],
+       "check": {
+        "o060070020021": "יְהוֹשֻׁ֨עַ"
+       },
+       "lexemes": {
+        "o060070020021": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "L00093",
+    "level": 1,
+    "found": "layout",
+    "speakerBasis": "inquit",
+    "quoteType": "layout only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01277",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:3",
+     "first": "o060070030061",
+     "last": "o060070030281",
+     "check": {
+      "o060070030061": "אַל",
+      "o060070030281": "הֵֽמָּה"
+     },
+     "lexemes": {
+      "o060070030061": "hbo:0408",
+      "o060070030281": "hbo:1992"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:2",
+       "words": [
+        "o060070020192"
+       ],
+       "check": {
+        "o060070020192": "אָ֑רֶץ"
+       },
+       "lexemes": {
+        "o060070020192": "hbo:0776"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "אֶרֶץ"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-speaker:c0128",
+     "label": {
+      "hbo": "אֶרֶץ"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01277",
+    "level": 1,
+    "found": "block",
+    "speakerBasis": "inquit",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01278",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:7-9",
+     "first": "o060070070031",
+     "last": "o060070090162",
+     "check": {
+      "o060070070031": "אֲהָ֣הּ",
+      "o060070090162": "גָּדֽוֹל"
+     },
+     "lexemes": {
+      "o060070070031": "hbo:0162",
+      "o060070090162": "hbo:1419"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:7",
+       "words": [
+        "o060070070021"
+       ],
+       "check": {
+        "o060070070021": "יְהוֹשֻׁ֜עַ"
+       },
+       "lexemes": {
+        "o060070070021": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-speaker:c0092",
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01278",
+    "level": 1,
+    "found": "block",
+    "speakerBasis": "inquit",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01279",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:10-15",
+     "first": "o060070100051",
+     "last": "o060070150192",
+     "check": {
+      "o060070100051": "קֻ֣ם",
+      "o060070150192": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060070100051": "hbo:6965",
+      "o060070150192": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:10",
+       "words": [
+        "o060070100021"
+       ],
+       "check": {
+        "o060070100021": "יְהוָ֛ה"
+       },
+       "lexemes": {
+        "o060070100021": "hbo:3068"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-speaker:c0001",
+     "label": {
+      "hbo": "יהוה"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01279",
+    "level": 1,
+    "found": "block",
+    "speakerBasis": "inquit",
+    "quoteType": "Normal",
+    "divine": true
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01279.1",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:13-15",
+     "first": "o060070130061",
+     "last": "o060070150192",
+     "check": {
+      "o060070130061": "הִתְקַדְּשׁ֣וּ",
+      "o060070150192": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060070130061": "hbo:6942",
+      "o060070150192": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:10",
+       "words": [
+        "o060070100041"
+       ],
+       "check": {
+        "o060070100041": "יְהוֹשֻׁ֖עַ"
+       },
+       "lexemes": {
+        "o060070100041": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-speaker:c0092",
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01279.1",
+    "level": 2,
+    "found": "layout",
+    "parent": "q01279",
+    "speakerBasis": "inquit",
+    "quoteType": "nested"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01279.2",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:13-15",
+     "first": "o060070130141",
+     "last": "o060070150192",
+     "check": {
+      "o060070130141": "חֵ֤רֶם",
+      "o060070150192": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060070130141": "hbo:2764",
+      "o060070150192": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:13",
+       "words": [
+        "o060070130111"
+       ],
+       "check": {
+        "o060070130111": "יְהוָ֜ה"
+       },
+       "lexemes": {
+        "o060070130111": "hbo:3068"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-speaker:c0001",
+     "label": {
+      "hbo": "יהוה"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01279.2",
+    "level": 3,
+    "found": "layout",
+    "parent": "q01279.1",
+    "speakerBasis": "inquit",
+    "quoteType": "nested"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01280",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:19",
+     "first": "o060070190051",
+     "last": "o060070190222",
+     "check": {
+      "o060070190051": "בְּנִ",
+      "o060070190222": "נִּי"
+     },
+     "lexemes": {
+      "o060070190051": "hbo:1121",
+      "o060070190222": "hbo:2967a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:19",
+       "words": [
+        "o060070190021"
+       ],
+       "check": {
+        "o060070190021": "יְהוֹשֻׁ֜עַ"
+       },
+       "lexemes": {
+        "o060070190021": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-speaker:c0092",
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01280",
+    "level": 1,
+    "found": "block",
+    "speakerBasis": "inquit",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01281",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:20-21",
+     "first": "o060070200061",
+     "last": "o060070210252",
+     "check": {
+      "o060070200061": "אָמְנָ֗ה",
+      "o060070210252": "הָ"
+     },
+     "lexemes": {
+      "o060070200061": "hbo:0546",
+      "o060070210252": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:20",
+       "words": [
+        "o060070200021"
+       ],
+       "check": {
+        "o060070200021": "עָכָ֛ן"
+       },
+       "lexemes": {
+        "o060070200021": "hbo:5912"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "עָכָן"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-speaker:c0129",
+     "label": {
+      "hbo": "עָכָן"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01281",
+    "level": 1,
+    "found": "block",
+    "speakerBasis": "inquit",
+    "quoteType": "Normal"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/speakers/a/q01282",
+   "motivation": "classifying",
+   "category": [
+    "gilyon:discourse/quotation"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 7:25",
+     "first": "o060070250031",
+     "last": "o060070250082",
+     "check": {
+      "o060070250031": "מֶ֣ה",
+      "o060070250082": "זֶּ֑ה"
+     },
+     "lexemes": {
+      "o060070250031": "hbo:4100",
+      "o060070250082": "hbo:2088"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "speaker",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 7:25",
+       "words": [
+        "o060070250021"
+       ],
+       "check": {
+        "o060070250021": "יְהוֹשֻׁ֨עַ֙"
+       },
+       "lexemes": {
+        "o060070250021": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     },
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-speaker:c0092",
+     "label": {
+      "hbo": "יְהֹושֻׁעַ"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01282",
+    "level": 1,
+    "found": "block",
+    "speakerBasis": "inquit",
+    "quoteType": "Normal"
+   }
+  }
+ ]
+}

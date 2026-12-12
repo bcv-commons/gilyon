@@ -1,0 +1,114 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/addressees/jos014.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Addressees of the speeches in JOS 14",
+  "description": "Who each speech in Joshua is said to: the quotations of the bcv-commons Addressees dataset (v0.8) that have a hearer, converted to Gilyon. Each annotation is on the words of one quotation of the Hebrew Bible Speaker Layer (the same words and the same last part of the identifier as in the collection of that layer). `links` name the hearer (`addressee`): the word of the text that names the hearer, where the clause introducing the speech has one, and the hearer's entity code; and the speaker's entity code (`speaker`). `source.basis` says how the hearer was found: `inquit` (the clause that introduces the speech names the hearer), `second_person` (whom the second-person words of the speech refer to), `turn` (a reply to the speech before), `messenger` (the hearer of the messenger's own speech). `source.number` is the hearer's number, `source.relation` the relation of speaker to hearer where the source gives one (`divine_to_human`, `to_group`, `parent_to_child` ...), `source.addressee` the lemma of a hearer that is no entity ('the people'). The source states that nothing was checked by hand. Added in the conversion: the ACAI identifier and English label of an entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity. Not included: quotations without a hearer, the second-person check on its own, and the table of persons. Source: https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Addressees v0.8, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/addressees. Built from MACULA Hebrew (Clear Bible / Biblica, CC BY 4.0), ACAI Biblical Entity Data (Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI) and the bcv-commons speaker layers. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Addressees v0.8",
+   "url": "https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+   "date": "2026-12-10"
+  },
+  "generator": {
+   "name": "tools/convert_bcv_layers.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01305",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 14:6-12",
+     "first": "o060140060131",
+     "last": "o060140120291",
+     "check": {
+      "o060140060131": "אַתָּ֣ה",
+      "o060140120291": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060140060131": "hbo:0859",
+      "o060140120291": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 14:6",
+       "words": [
+        "o060140060082"
+       ],
+       "check": {
+        "o060140060082": "ו"
+       },
+       "lexemes": {
+        "o060140060082": "hbo:2050c"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "addressee",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "addressee",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:e8eb39a349e"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Caleb",
+     "label": {
+      "en": "Caleb"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01305",
+    "basis": "inquit",
+    "number": "singular",
+    "numberBasis": "second_person"
+   }
+  }
+ ]
+}

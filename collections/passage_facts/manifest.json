@@ -1,0 +1,261 @@
+{
+ "gilyon": "0.1",
+ "id": "https://gilyon.org/collections/passage_facts",
+ "title": {
+  "en": "Passage facts in Joshua"
+ },
+ "description": "Facts about the passages of Joshua: the bcv-commons Passage Facts dataset (v0.3.7), converted to Gilyon. Each annotation is one fact of the source, on the Hebrew words the source ties it to, and its content is its category: `pf:<kind>/<code>`, the source's own kind and code. The codes are explained in English in the source's table https://huggingface.co/datasets/bcv-commons/passage-facts/blob/0fb10725ff68bae25ecd28562a564ed5ab271dc0/codes.tsv . Kinds: `voice` (the narrator's words, outside every speech), `frame` (the verb that introduces a speech; its lemma is in `source.lemma`), `domain` (the meaning domain of that verb in the UBS dictionary), `force` (a clause that is a command, a prohibition, a wish or a question, by its grammar; `source.at` names the words read), `addressee` (the number of a speech's second-person forms, or the one spoken to in the clause that introduces it), `section` (a paragraph mark of the Masoretic text, as a position after a word), `form` (a song or list layout, lines set as poetry in a translation, a line that comes back), `cue` (a word that marks a register), `note` (a place where an unfoldingWord Translation Note speaks of speech, address or poetry; the article is also given as a `uw:` category, and the note is linked where the Translation Notes collection of this catalogue has it). A fact about a speech links to that speech in the collection of the Hebrew Bible Speaker Layer (`links`, `about`), and a fact about an introducing verb to the `frame` annotation. A line that comes back in its chapter is a structure of category `gilyon:structure/refrain`, one unit for each place. `source.basis` is the source's own: `b.source` (a source's value), `b.text` (read from the grammar by a fixed rule), `b.rule` (inferred by a published rule). `source.sources` and `source.licence` name the sources of the fact and its licence in the source; an annotation whose fact is CC BY 4.0 there says so in `license`, the collection as a whole is CC BY-SA 4.0. Anchoring is `authored` where the fact is stated on the Hebrew itself, and `derived` where its words were found from a translation (the speeches, a note's quoted words, a translation's poetry lines). Changes from the original: the `quote` facts are left out, since the Speaker Layer collection holds them; identifiers are made from the kind, the code and the first word, because the source's are running numbers; the printed lines of a layout are counted, not listed. Source: https://huggingface.co/datasets/bcv-commons/passage-facts/tree/0fb10725ff68bae25ecd28562a564ed5ab271dc0",
+ "license": "CC-BY-SA-4.0",
+ "attribution": "Passage Facts v0.3.7, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/passage-facts. Sources of the facts used here: Berean Standard Bible, https://berean.bible (public domain); bcv-commons, https://github.com/bcv-commons/bcv-query; bcv-commons; syntax: MACULA Hebrew and MACULA Greek, Clear Bible / Biblica; MACULA Hebrew and MACULA Greek, Clear Bible / Biblica, https://github.com/Clear-Bible; Miqra according to the Masorah, Hebrew Wikisource, CC BY-SA 4.0, https://en.wikisource.org/wiki/User:Dovi/Miqra_according_to_the_Masorah (prepared by Seth (Avi) Kadish; data: github.com/bdenckla/MAM-basics); Open Scriptures Hebrew Bible, https://github.com/openscriptures/morphhb; Babylonian Talmud, Megillah 16b (public domain); unfoldingWord® Translation Notes, © 2026 unfoldingWord, CC BY-SA 4.0, https://git.door43.org/unfoldingWord/en_tn (release v91); UBS Dictionary of Biblical Hebrew / UBS Dictionary of the Greek New Testament, © United Bible Societies 2023, CC BY-SA 4.0, https://github.com/ubsicap/ubs-open-license; unfoldingWord® Literal Text, © 2026 unfoldingWord, CC BY-SA 4.0, https://git.door43.org/unfoldingWord/en_ult (release v91). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "created": "2026-12-12T00:00:00Z",
+ "files": [
+  {
+   "path": "jos001.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos001.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 1",
+   "annotations": 60,
+   "sha256": "07c4e839ecb3b75d3ab629dc16cc00a88314fe4a2cd737e73a749d8ad854ca96"
+  },
+  {
+   "path": "jos002.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos002.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 2",
+   "annotations": 54,
+   "sha256": "0a5adb03165e7b13d3ee73743007f5ad1168f500f97c6371fd14a8fe5571732e"
+  },
+  {
+   "path": "jos003.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos003.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 3",
+   "annotations": 45,
+   "sha256": "5882f05ecf9ef2bc50cb68a5c85698e3cec0eab4488194897ed4005b27363d37"
+  },
+  {
+   "path": "jos004.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos004.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 4",
+   "annotations": 55,
+   "sha256": "b1e24cfb0903b2832d0fe6d647204b6ba084906e74ba5fb22ecc1ef97d0b44c5"
+  },
+  {
+   "path": "jos005.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos005.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 5",
+   "annotations": 39,
+   "sha256": "d06c0d35cc9bd916def90b9125a8a98db1aefd6b404d3f9045b201fc797147ec"
+  },
+  {
+   "path": "jos006.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos006.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 6",
+   "annotations": 53,
+   "sha256": "5e04acad757c83688b7f077e8a6b3bae430e3a80b8e7cb39937f561e85b359b2"
+  },
+  {
+   "path": "jos007.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos007.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 7",
+   "annotations": 77,
+   "sha256": "20c76c730154801269432283bd35bc5cd8f351769d60f9ec5d7af7d14fb6a827"
+  },
+  {
+   "path": "jos008.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos008.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 8",
+   "annotations": 37,
+   "sha256": "6fbcbb833786cec8cbdb83c9a2e009f9ce77ee9583e7aa87833b867552a8982c"
+  },
+  {
+   "path": "jos009.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos009.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 9",
+   "annotations": 73,
+   "sha256": "f88ae3fd54f404580d97612b01a652659f0e24d8c8b0ad9501f7350aa18c23aa"
+  },
+  {
+   "path": "jos010.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos010.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 10",
+   "annotations": 91,
+   "sha256": "1cfcde03218e5222cfe92a773310d2b9347d575a6a8eee7120052714aae0dec5"
+  },
+  {
+   "path": "jos011.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos011.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 11",
+   "annotations": 15,
+   "sha256": "466f8f81da5e6c3f2404dca034be09be262f02903bc27a7c47f1f91f0fabc6e1"
+  },
+  {
+   "path": "jos012.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos012.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 12",
+   "annotations": 9,
+   "sha256": "ada6a8c49b51d294cffd2324cf12f62a2148b795fd129d2c6e30ba1750b5c191"
+  },
+  {
+   "path": "jos013.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos013.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 13",
+   "annotations": 19,
+   "sha256": "d3ba08633356a63eb3d5f3623e14e0c70ea04fb15d9a5e43fd6066788f329ec7"
+  },
+  {
+   "path": "jos014.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos014.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 14",
+   "annotations": 17,
+   "sha256": "6361cc597a532b170ab1d4379db8ec1096c45942533647d39295ad0c85990e4c"
+  },
+  {
+   "path": "jos015.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos015.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 15",
+   "annotations": 38,
+   "sha256": "1e306afac699b2ea49322f95cdfbe00f398a08c296da9910097fc5057ecd5123"
+  },
+  {
+   "path": "jos016.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos016.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 16",
+   "annotations": 3,
+   "sha256": "491c1445a7649452217187204b0fa491dc5532de23d1b91c51b192784d9558f4"
+  },
+  {
+   "path": "jos017.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos017.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 17",
+   "annotations": 26,
+   "sha256": "0ff04749f14dcfbf83816597b6fdfc093d21c4e0e1d11aacc7ac2326e1e99c27"
+  },
+  {
+   "path": "jos018.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos018.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 18",
+   "annotations": 21,
+   "sha256": "fb3fc7e6faeea4789ba336ef821d4aeca89b2ff8d13cfcea4d4efeed6f97b62a"
+  },
+  {
+   "path": "jos019.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos019.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 19",
+   "annotations": 16,
+   "sha256": "05a23992362af5a44ef6596380ad9ff9173fc7d01d9a6b920d76d25c1f66e14e"
+  },
+  {
+   "path": "jos020.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos020.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 20",
+   "annotations": 14,
+   "sha256": "770ade2f5532446d6a5b216047abb524e4f7fc1b18e62e5a40e90775675818f4"
+  },
+  {
+   "path": "jos021.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos021.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 21",
+   "annotations": 39,
+   "sha256": "c8126ddd4a675807f235a9adae3657d6004002b92161dc42524051c4ea7a3a86"
+  },
+  {
+   "path": "jos022.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos022.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 22",
+   "annotations": 89,
+   "sha256": "d253ee43a164b1e171b9d61f0db1db1d52a4ffa76502b8b738400973da62c1d3"
+  },
+  {
+   "path": "jos023.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos023.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 23",
+   "annotations": 10,
+   "sha256": "41b597eb6f888ff49d2fdd308ede795230cfd6102bbd8b41a135901121f718f5"
+  },
+  {
+   "path": "jos024.gilyon.json",
+   "id": "https://gilyon.org/collections/passage_facts/jos024.gilyon.json",
+   "books": [
+    "JOS"
+   ],
+   "ref": "JOS 24",
+   "annotations": 55,
+   "sha256": "d4fa9124fd438cf90c13e85fefd0f800f93d91446acb30ff3150bd14b54ee450"
+  }
+ ]
+}

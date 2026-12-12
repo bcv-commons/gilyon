@@ -1,0 +1,6562 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/entity_mentions/jos011.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Entity mentions in JOS 11",
+  "description": "Who or what the words of Joshua refer to: the bcv-commons Entity Mentions dataset (v0.3), converted to Gilyon. Each annotation is one row of the source: one Hebrew word, by its MACULA identifier, and one entity (a person, place, group, deity, object, plant or animal). `source.kind` says what the word is: `explicit` (a name or noun), `pronominal` (a pronoun or pronoun suffix), `subject` (a verb whose implied subject the entity is), `other`. `source.route` says where the link comes from: `acai` (the ACAI entity data's own word link), `chain` (the reference MACULA gives from the word, followed to a word ACAI links) or `acai+chain` (both, the same entity). `source.agree` is `differs` where the two routes name different entities: the word then has one annotation for each, and neither is preferred. The source names entities by neutral codes, here in `links` with the authority `bcv-entity` and a Hebrew lemma as the label where the source has one. Added in the conversion: the ACAI identifier and English label of the entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity, and that entity to this code alone. The rows of route `acai` say what the ACAI collection of this catalogue says; the rows of route `chain` (pronouns, suffixes and implied subjects that ACAI does not link) are what this collection adds. Not included: the tables of entities and of kinship. Source: https://huggingface.co/datasets/bcv-commons/entity-mentions/tree/b020c13c68015aadc92beefedebda764217df2a8",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Entity Mentions v0.3, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/entity-mentions. Built from ACAI Biblical Entity Data, © Mission Mutual / BiblioNexus, CC BY-SA 4.0, github.com/BibleAquifer/ACAI, and MACULA Hebrew (Clear Bible / Biblica, CC BY 4.0). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Entity Mentions v0.3",
+   "url": "https://huggingface.co/datasets/bcv-commons/entity-mentions/tree/b020c13c68015aadc92beefedebda764217df2a8",
+   "date": "2026-12-10"
+  },
+  "generator": {
+   "name": "tools/convert_bcv_layers.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110010031.e1c03ed4214",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:1",
+     "words": [
+      "o060110010031"
+     ],
+     "check": {
+      "o060110010031": "יָבִ֣ין"
+     },
+     "lexemes": {
+      "o060110010031": "hbo:2985"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e1c03ed4214",
+     "label": {
+      "hbo": "יָבִין"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110010051.e8cdc793a94",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:1",
+     "words": [
+      "o060110010051"
+     ],
+     "check": {
+      "o060110010051": "חָצ֑וֹר"
+     },
+     "lexemes": {
+      "o060110010051": "hbo:2674"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cdc793a94"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110010062.e1c03ed4214",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:1",
+     "words": [
+      "o060110010062"
+     ],
+     "check": {
+      "o060110010062": "יִּשְׁלַ֗ח"
+     },
+     "lexemes": {
+      "o060110010062": "hbo:7971"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e1c03ed4214",
+     "label": {
+      "hbo": "יָבִין"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110010081.ee9b74bb465",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:1",
+     "words": [
+      "o060110010081"
+     ],
+     "check": {
+      "o060110010081": "יוֹבָב֙"
+     },
+     "lexemes": {
+      "o060110010081": "hbo:3103"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee9b74bb465",
+     "label": {
+      "hbo": "יֹובָב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Jobab.3",
+     "label": {
+      "en": "Jobab (Joshua  11:1)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110010101.ebb3be5663b",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:1",
+     "words": [
+      "o060110010101"
+     ],
+     "check": {
+      "o060110010101": "מָד֔וֹן"
+     },
+     "lexemes": {
+      "o060110010101": "hbo:4068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ebb3be5663b",
+     "label": {
+      "hbo": "מָדֹון"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Madon",
+     "label": {
+      "en": "Madon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110010131.e4383a3d79a",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:1",
+     "words": [
+      "o060110010131"
+     ],
+     "check": {
+      "o060110010131": "שִׁמְר֖וֹן"
+     },
+     "lexemes": {
+      "o060110010131": "hbo:8110a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4383a3d79a"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shimron",
+     "label": {
+      "en": "Shimron"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110010161.e3aad0457c7",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:1",
+     "words": [
+      "o060110010161"
+     ],
+     "check": {
+      "o060110010161": "אַכְשָֽׁף"
+     },
+     "lexemes": {
+      "o060110010161": "hbo:0407"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e3aad0457c7",
+     "label": {
+      "hbo": "אַכְשָׁף"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Achshaph",
+     "label": {
+      "en": "Achshaph"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110020063.e19a47f7251",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:2",
+     "words": [
+      "o060110020063"
+     ],
+     "check": {
+      "o060110020063": "עֲרָבָ֛ה"
+     },
+     "lexemes": {
+      "o060110020063": "hbo:6160"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19a47f7251"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110020081.eec28b7cc90",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:2",
+     "words": [
+      "o060110020081"
+     ],
+     "check": {
+      "o060110020081": "כִּֽנֲר֖וֹת"
+     },
+     "lexemes": {
+      "o060110020081": "hbo:3672"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eec28b7cc90",
+     "label": {
+      "hbo": "כִּנֶּרֶת"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Chinnereth",
+     "label": {
+      "en": "Chinnereth"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110020093.ebef42615ce",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:2",
+     "words": [
+      "o060110020093"
+     ],
+     "check": {
+      "o060110020093": "שְּׁפֵלָ֑ה"
+     },
+     "lexemes": {
+      "o060110020093": "hbo:8219"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ebef42615ce"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shephelah",
+     "label": {
+      "en": "Shephelah"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110020111.e5b87ebc2d7",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:2",
+     "words": [
+      "o060110020111"
+     ],
+     "check": {
+      "o060110020111": "דּ֖וֹר"
+     },
+     "lexemes": {
+      "o060110020111": "hbo:1756"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5b87ebc2d7"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Dor",
+     "label": {
+      "en": "Dor"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110030012.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:3",
+     "words": [
+      "o060110030012"
+     ],
+     "check": {
+      "o060110030012": "כְּנַעֲנִי֙"
+     },
+     "lexemes": {
+      "o060110030012": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110030043.e3cd39fee1a",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:3",
+     "words": [
+      "o060110030043"
+     ],
+     "check": {
+      "o060110030043": "אֱמֹרִ֧י"
+     },
+     "lexemes": {
+      "o060110030043": "hbo:0567"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e3cd39fee1a"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Amorites",
+     "label": {
+      "en": "Amorites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110030053.eca0bceeebc",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:3",
+     "words": [
+      "o060110030053"
+     ],
+     "check": {
+      "o060110030053": "חִתִּ֛י"
+     },
+     "lexemes": {
+      "o060110030053": "hbo:2850"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eca0bceeebc",
+     "label": {
+      "hbo": "חִתִּי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110030063.e220f5090a1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:3",
+     "words": [
+      "o060110030063"
+     ],
+     "check": {
+      "o060110030063": "פְּרִזִּ֥י"
+     },
+     "lexemes": {
+      "o060110030063": "hbo:6522"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e220f5090a1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Perizzites",
+     "label": {
+      "en": "Perizzites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110030073.e3444ac7552",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:3",
+     "words": [
+      "o060110030073"
+     ],
+     "check": {
+      "o060110030073": "יְבוּסִ֖י"
+     },
+     "lexemes": {
+      "o060110030073": "hbo:2983"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e3444ac7552"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Jebusites",
+     "label": {
+      "en": "Jebusites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110030093.e5f959799c1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:3",
+     "words": [
+      "o060110030093"
+     ],
+     "check": {
+      "o060110030093": "חִוִּי֙"
+     },
+     "lexemes": {
+      "o060110030093": "hbo:2340"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5f959799c1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Hivites",
+     "label": {
+      "en": "Hivites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110030111.e4b39ae3e5d",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:3",
+     "words": [
+      "o060110030111"
+     ],
+     "check": {
+      "o060110030111": "חֶרְמ֔וֹן"
+     },
+     "lexemes": {
+      "o060110030111": "hbo:2768"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4b39ae3e5d"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:HermonMount",
+     "label": {
+      "en": "Mount Hermon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110030132.eb4baca95bc",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:3",
+     "words": [
+      "o060110030132"
+     ],
+     "check": {
+      "o060110030132": "מִּצְפָּֽה"
+     },
+     "lexemes": {
+      "o060110030132": "hbo:4709"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eb4baca95bc"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:MizpehValley",
+     "label": {
+      "en": "Valley of Mizpeh"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110040021.e1c03ed4214",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:4",
+     "words": [
+      "o060110040021"
+     ],
+     "check": {
+      "o060110040021": "הֵ֗ם"
+     },
+     "lexemes": {
+      "o060110040021": "hbo:1992"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e1c03ed4214",
+     "label": {
+      "hbo": "יָבִין"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110040042.e1c03ed4214",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:4",
+     "words": [
+      "o060110040042"
+     ],
+     "check": {
+      "o060110040042": "הֶם֙"
+     },
+     "lexemes": {
+      "o060110040042": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e1c03ed4214",
+     "label": {
+      "hbo": "יָבִין"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110040052.e1c03ed4214",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:4",
+     "words": [
+      "o060110040052"
+     ],
+     "check": {
+      "o060110040052": "ם"
+     },
+     "lexemes": {
+      "o060110040052": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e1c03ed4214",
+     "label": {
+      "hbo": "יָבִין"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110040142.e9b194cd440",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:4",
+     "words": [
+      "o060110040142"
+     ],
+     "check": {
+      "o060110040142": "ס֥וּס"
+     },
+     "lexemes": {
+      "o060110040142": "hbo:5483"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e9b194cd440",
+     "label": {
+      "hbo": "אַבִּיר"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Horse",
+     "label": {
+      "en": "Horse"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110040152.e0aea74eee8",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:4",
+     "words": [
+      "o060110040152"
+     ],
+     "check": {
+      "o060110040152": "רֶ֖כֶב"
+     },
+     "lexemes": {
+      "o060110040152": "hbo:7393"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e0aea74eee8",
+     "label": {
+      "hbo": "מֶרְכָּב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Chariot",
+     "label": {
+      "en": "Chariot"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110050042.e1c03ed4214",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:5",
+     "words": [
+      "o060110050042"
+     ],
+     "check": {
+      "o060110050042": "אֵ֑לֶּה"
+     },
+     "lexemes": {
+      "o060110050042": "hbo:0428"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e1c03ed4214",
+     "label": {
+      "hbo": "יָבִין"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110050101.e2481fcc881",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:5",
+     "words": [
+      "o060110050101"
+     ],
+     "check": {
+      "o060110050101": "מֵר֔וֹם"
+     },
+     "lexemes": {
+      "o060110050101": "hbo:4792"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e2481fcc881"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Merom",
+     "label": {
+      "en": "Waters of Merom"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110050131.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:5",
+     "words": [
+      "o060110050131"
+     ],
+     "check": {
+      "o060110050131": "יִשְׂרָאֵֽל"
+     },
+     "lexemes": {
+      "o060110050131": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060021.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060021"
+     ],
+     "check": {
+      "o060110060021": "יְהוָ֣ה"
+     },
+     "lexemes": {
+      "o060110060021": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060041.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060041"
+     ],
+     "check": {
+      "o060110060041": "יְהוֹשֻׁעַ֮"
+     },
+     "lexemes": {
+      "o060110060041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060061.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060061"
+     ],
+     "check": {
+      "o060110060061": "תִּירָ֣א"
+     },
+     "lexemes": {
+      "o060110060061": "hbo:3372"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060121.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060121"
+     ],
+     "check": {
+      "o060110060121": "אָנֹכִ֞י"
+     },
+     "lexemes": {
+      "o060110060121": "hbo:0595"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060181.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060181"
+     ],
+     "check": {
+      "o060110060181": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060110060181": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060201.e9b194cd440",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060201"
+     ],
+     "check": {
+      "o060110060201": "סוּסֵי"
+     },
+     "lexemes": {
+      "o060110060201": "hbo:5483"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e9b194cd440",
+     "label": {
+      "hbo": "אַבִּיר"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Horse",
+     "label": {
+      "en": "Horse"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060202.e9b194cd440",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060202"
+     ],
+     "check": {
+      "o060110060202": "הֶ֣ם"
+     },
+     "lexemes": {
+      "o060110060202": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e9b194cd440",
+     "label": {
+      "hbo": "אַבִּיר"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Horse",
+     "label": {
+      "en": "Horse"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060211.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060211"
+     ],
+     "check": {
+      "o060110060211": "תְּעַקֵּ֔ר"
+     },
+     "lexemes": {
+      "o060110060211": "hbo:6131"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060231.e0aea74eee8",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060231"
+     ],
+     "check": {
+      "o060110060231": "מַרְכְּבֹתֵי"
+     },
+     "lexemes": {
+      "o060110060231": "hbo:4818"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e0aea74eee8",
+     "label": {
+      "hbo": "מֶרְכָּב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Chariot",
+     "label": {
+      "en": "Chariot"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060232.e0aea74eee8",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060232"
+     ],
+     "check": {
+      "o060110060232": "הֶ֖ם"
+     },
+     "lexemes": {
+      "o060110060232": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e0aea74eee8",
+     "label": {
+      "hbo": "מֶרְכָּב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Chariot",
+     "label": {
+      "en": "Chariot"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110060241.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:6",
+     "words": [
+      "o060110060241"
+     ],
+     "check": {
+      "o060110060241": "תִּשְׂרֹ֥ף"
+     },
+     "lexemes": {
+      "o060110060241": "hbo:8313"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110070021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:7",
+     "words": [
+      "o060110070021"
+     ],
+     "check": {
+      "o060110070021": "יְהוֹשֻׁ֡עַ"
+     },
+     "lexemes": {
+      "o060110070021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110070062.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:7",
+     "words": [
+      "o060110070062"
+     ],
+     "check": {
+      "o060110070062": "וֹ"
+     },
+     "lexemes": {
+      "o060110070062": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110070101.e2481fcc881",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:7",
+     "words": [
+      "o060110070101"
+     ],
+     "check": {
+      "o060110070101": "מֵר֖וֹם"
+     },
+     "lexemes": {
+      "o060110070101": "hbo:4792"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e2481fcc881"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Merom",
+     "label": {
+      "en": "Waters of Merom"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110070122.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:7",
+     "words": [
+      "o060110070122"
+     ],
+     "check": {
+      "o060110070122": "יִּפְּל֖וּ"
+     },
+     "lexemes": {
+      "o060110070122": "hbo:5307"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080021.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080021"
+     ],
+     "check": {
+      "o060110080021": "יְהוָ֥ה"
+     },
+     "lexemes": {
+      "o060110080021": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080041.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080041"
+     ],
+     "check": {
+      "o060110080041": "יִשְׂרָאֵל֮"
+     },
+     "lexemes": {
+      "o060110080041": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080052.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080052"
+     ],
+     "check": {
+      "o060110080052": "יַּכּוּ"
+     },
+     "lexemes": {
+      "o060110080052": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080062.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080062"
+     ],
+     "check": {
+      "o060110080062": "יִּרְדְּפ֞וּ"
+     },
+     "lexemes": {
+      "o060110080062": "hbo:7291"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080081.e8c12b01da5",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080081"
+     ],
+     "check": {
+      "o060110080081": "צִיד֣וֹן"
+     },
+     "lexemes": {
+      "o060110080081": "hbo:6721"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8c12b01da5"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Sidon",
+     "label": {
+      "en": "Sidon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080091.e8c12b01da5",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080091"
+     ],
+     "check": {
+      "o060110080091": "רַבָּ֗ה"
+     },
+     "lexemes": {
+      "o060110080091": "hbo:7227"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8c12b01da5"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Sidon",
+     "label": {
+      "en": "Sidon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080111.ebb47e4c8c8",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080111"
+     ],
+     "check": {
+      "o060110080111": "מִשְׂרְפ֣וֹת"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ebb47e4c8c8"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Misrephoth-maim",
+     "label": {
+      "en": "Misrephoth-maim"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080121.ebb47e4c8c8",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080121"
+     ],
+     "check": {
+      "o060110080121": "מַ֔יִם"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ebb47e4c8c8"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Misrephoth-maim",
+     "label": {
+      "en": "Misrephoth-maim"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080141.eb4baca95bc",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080141"
+     ],
+     "check": {
+      "o060110080141": "בִּקְעַ֥ת"
+     },
+     "lexemes": {
+      "o060110080141": "hbo:1237"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eb4baca95bc"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:MizpehValley",
+     "label": {
+      "en": "Valley of Mizpeh"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080151.eb4baca95bc",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080151"
+     ],
+     "check": {
+      "o060110080151": "מִצְפֶּ֖ה"
+     },
+     "lexemes": {
+      "o060110080151": "hbo:4708"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eb4baca95bc"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:MizpehValley",
+     "label": {
+      "en": "Valley of Mizpeh"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080172.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080172"
+     ],
+     "check": {
+      "o060110080172": "יַּכֻּ֕"
+     },
+     "lexemes": {
+      "o060110080172": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110080201.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:8",
+     "words": [
+      "o060110080201"
+     ],
+     "check": {
+      "o060110080201": "הִשְׁאִֽיר"
+     },
+     "lexemes": {
+      "o060110080201": "hbo:7604"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110090031.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:9",
+     "words": [
+      "o060110090031"
+     ],
+     "check": {
+      "o060110090031": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060110090031": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110090062.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:9",
+     "words": [
+      "o060110090062"
+     ],
+     "check": {
+      "o060110090062": "וֹ"
+     },
+     "lexemes": {
+      "o060110090062": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110090071.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:9",
+     "words": [
+      "o060110090071"
+     ],
+     "check": {
+      "o060110090071": "יְהוָ֑ה"
+     },
+     "lexemes": {
+      "o060110090071": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110090091.e9b194cd440",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:9",
+     "words": [
+      "o060110090091"
+     ],
+     "check": {
+      "o060110090091": "סוּסֵי"
+     },
+     "lexemes": {
+      "o060110090091": "hbo:5483"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e9b194cd440",
+     "label": {
+      "hbo": "אַבִּיר"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Horse",
+     "label": {
+      "en": "Horse"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110090092.e9b194cd440",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:9",
+     "words": [
+      "o060110090092"
+     ],
+     "check": {
+      "o060110090092": "הֶ֣ם"
+     },
+     "lexemes": {
+      "o060110090092": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e9b194cd440",
+     "label": {
+      "hbo": "אַבִּיר"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:fauna:Horse",
+     "label": {
+      "en": "Horse"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110090101.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:9",
+     "words": [
+      "o060110090101"
+     ],
+     "check": {
+      "o060110090101": "עִקֵּ֔ר"
+     },
+     "lexemes": {
+      "o060110090101": "hbo:6131"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110090121.e0aea74eee8",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:9",
+     "words": [
+      "o060110090121"
+     ],
+     "check": {
+      "o060110090121": "מַרְכְּבֹתֵי"
+     },
+     "lexemes": {
+      "o060110090121": "hbo:4818"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e0aea74eee8",
+     "label": {
+      "hbo": "מֶרְכָּב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Chariot",
+     "label": {
+      "en": "Chariot"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110090122.e0aea74eee8",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:9",
+     "words": [
+      "o060110090122"
+     ],
+     "check": {
+      "o060110090122": "הֶ֖ם"
+     },
+     "lexemes": {
+      "o060110090122": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e0aea74eee8",
+     "label": {
+      "hbo": "מֶרְכָּב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Chariot",
+     "label": {
+      "en": "Chariot"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110090131.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:9",
+     "words": [
+      "o060110090131"
+     ],
+     "check": {
+      "o060110090131": "שָׂרַ֥ף"
+     },
+     "lexemes": {
+      "o060110090131": "hbo:8313"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110100021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:10",
+     "words": [
+      "o060110100021"
+     ],
+     "check": {
+      "o060110100021": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060110100021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110100052.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:10",
+     "words": [
+      "o060110100052"
+     ],
+     "check": {
+      "o060110100052": "יִּלְכֹּ֣ד"
+     },
+     "lexemes": {
+      "o060110100052": "hbo:3920"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110100071.e8cdc793a94",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:10",
+     "words": [
+      "o060110100071"
+     ],
+     "check": {
+      "o060110100071": "חָצ֔וֹר"
+     },
+     "lexemes": {
+      "o060110100071": "hbo:2674"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cdc793a94"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110100092.e8cdc793a94",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:10",
+     "words": [
+      "o060110100092"
+     ],
+     "check": {
+      "o060110100092": "הּ"
+     },
+     "lexemes": {
+      "o060110100092": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cdc793a94"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110100101.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:10",
+     "words": [
+      "o060110100101"
+     ],
+     "check": {
+      "o060110100101": "הִכָּ֣ה"
+     },
+     "lexemes": {
+      "o060110100101": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110100112.ec92d09391d",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:10",
+     "words": [
+      "o060110100112"
+     ],
+     "check": {
+      "o060110100112": "חָ֑רֶב"
+     },
+     "lexemes": {
+      "o060110100112": "hbo:2719"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec92d09391d",
+     "label": {
+      "hbo": "חֶרֶב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Sword",
+     "label": {
+      "en": "Sword"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110100131.e8cdc793a94",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:10",
+     "words": [
+      "o060110100131"
+     ],
+     "check": {
+      "o060110100131": "חָצ֣וֹר"
+     },
+     "lexemes": {
+      "o060110100131": "hbo:2674"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cdc793a94"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110100151.e8cdc793a94",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:10",
+     "words": [
+      "o060110100151"
+     ],
+     "check": {
+      "o060110100151": "הִ֕יא"
+     },
+     "lexemes": {
+      "o060110100151": "hbo:1931a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cdc793a94"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110110012.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:11",
+     "words": [
+      "o060110110012"
+     ],
+     "check": {
+      "o060110110012": "יַּכּוּ"
+     },
+     "lexemes": {
+      "o060110110012": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110110062.e8cdc793a94",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:11",
+     "words": [
+      "o060110110062"
+     ],
+     "check": {
+      "o060110110062": "הּ"
+     },
+     "lexemes": {
+      "o060110110062": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cdc793a94"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110110081.ec92d09391d",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:11",
+     "words": [
+      "o060110110081"
+     ],
+     "check": {
+      "o060110110081": "חֶ֨רֶב֙"
+     },
+     "lexemes": {
+      "o060110110081": "hbo:2719"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec92d09391d",
+     "label": {
+      "hbo": "חֶרֶב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Sword",
+     "label": {
+      "en": "Sword"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110110151.e8cdc793a94",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:11",
+     "words": [
+      "o060110110151"
+     ],
+     "check": {
+      "o060110110151": "חָצ֖וֹר"
+     },
+     "lexemes": {
+      "o060110110151": "hbo:2674"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cdc793a94"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110110161.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:11",
+     "words": [
+      "o060110110161"
+     ],
+     "check": {
+      "o060110110161": "שָׂרַ֥ף"
+     },
+     "lexemes": {
+      "o060110110161": "hbo:8313"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110120101.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:12",
+     "words": [
+      "o060110120101"
+     ],
+     "check": {
+      "o060110120101": "יְהוֹשֻׁ֛עַ"
+     },
+     "lexemes": {
+      "o060110120101": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110120112.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:12",
+     "words": [
+      "o060110120112"
+     ],
+     "check": {
+      "o060110120112": "יַּכֵּ֥"
+     },
+     "lexemes": {
+      "o060110120112": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110120131.ec92d09391d",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:12",
+     "words": [
+      "o060110120131"
+     ],
+     "check": {
+      "o060110120131": "חֶ֖רֶב"
+     },
+     "lexemes": {
+      "o060110120131": "hbo:2719"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec92d09391d",
+     "label": {
+      "hbo": "חֶרֶב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Sword",
+     "label": {
+      "en": "Sword"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110120141.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:12",
+     "words": [
+      "o060110120141"
+     ],
+     "check": {
+      "o060110120141": "הֶחֱרִ֣ים"
+     },
+     "lexemes": {
+      "o060110120141": "hbo:2763"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110120181.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:12",
+     "words": [
+      "o060110120181"
+     ],
+     "check": {
+      "o060110120181": "מֹשֶׁ֖ה"
+     },
+     "lexemes": {
+      "o060110120181": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110120201.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:12",
+     "words": [
+      "o060110120201"
+     ],
+     "check": {
+      "o060110120201": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060110120201": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110130091.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:13",
+     "words": [
+      "o060110130091"
+     ],
+     "check": {
+      "o060110130091": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060110130091": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110130121.e8cdc793a94",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:13",
+     "words": [
+      "o060110130121"
+     ],
+     "check": {
+      "o060110130121": "חָצ֥וֹר"
+     },
+     "lexemes": {
+      "o060110130121": "hbo:2674"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cdc793a94"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110130133.e8cdc793a94",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:13",
+     "words": [
+      "o060110130133"
+     ],
+     "check": {
+      "o060110130133": "הּ"
+     },
+     "lexemes": {
+      "o060110130133": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cdc793a94"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hazor",
+     "label": {
+      "en": "Hazor (of Galilee)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110130151.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:13",
+     "words": [
+      "o060110130151"
+     ],
+     "check": {
+      "o060110130151": "יְהוֹשֻֽׁעַ"
+     },
+     "lexemes": {
+      "o060110130151": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110140053.eec80608440",
+   "motivation": "identifying",
+   "category": [
+    "acai:fauna"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:14",
+     "words": [
+      "o060110140053"
+     ],
+     "check": {
+      "o060110140053": "בְּהֵמָ֔ה"
+     },
+     "lexemes": {
+      "o060110140053": "hbo:0929"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eec80608440",
+     "label": {
+      "hbo": "אַבִּיר"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110140091.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:14",
+     "words": [
+      "o060110140091"
+     ],
+     "check": {
+      "o060110140091": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060110140091": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110140161.ec92d09391d",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:14",
+     "words": [
+      "o060110140161"
+     ],
+     "check": {
+      "o060110140161": "חֶ֗רֶב"
+     },
+     "lexemes": {
+      "o060110140161": "hbo:2719"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec92d09391d",
+     "label": {
+      "hbo": "חֶרֶב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Sword",
+     "label": {
+      "en": "Sword"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110150031.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:15",
+     "words": [
+      "o060110150031"
+     ],
+     "check": {
+      "o060110150031": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060110150031": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110150051.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:15",
+     "words": [
+      "o060110150051"
+     ],
+     "check": {
+      "o060110150051": "מֹשֶׁ֣ה"
+     },
+     "lexemes": {
+      "o060110150051": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110150062.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:15",
+     "words": [
+      "o060110150062"
+     ],
+     "check": {
+      "o060110150062": "וֹ"
+     },
+     "lexemes": {
+      "o060110150062": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110150091.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:15",
+     "words": [
+      "o060110150091"
+     ],
+     "check": {
+      "o060110150091": "מֹשֶׁ֖ה"
+     },
+     "lexemes": {
+      "o060110150091": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110150111.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:15",
+     "words": [
+      "o060110150111"
+     ],
+     "check": {
+      "o060110150111": "יְהוֹשֻׁ֑עַ"
+     },
+     "lexemes": {
+      "o060110150111": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110150141.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:15",
+     "words": [
+      "o060110150141"
+     ],
+     "check": {
+      "o060110150141": "יְהוֹשֻׁ֔עַ"
+     },
+     "lexemes": {
+      "o060110150141": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110150161.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:15",
+     "words": [
+      "o060110150161"
+     ],
+     "check": {
+      "o060110150161": "הֵסִ֣יר"
+     },
+     "lexemes": {
+      "o060110150161": "hbo:5493"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110150211.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:15",
+     "words": [
+      "o060110150211"
+     ],
+     "check": {
+      "o060110150211": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060110150211": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110150231.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:15",
+     "words": [
+      "o060110150231"
+     ],
+     "check": {
+      "o060110150231": "מֹשֶֽׁה"
+     },
+     "lexemes": {
+      "o060110150231": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110160021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:16",
+     "words": [
+      "o060110160021"
+     ],
+     "check": {
+      "o060110160021": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060110160021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110160102.e53b83c1675",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:16",
+     "words": [
+      "o060110160102"
+     ],
+     "check": {
+      "o060110160102": "נֶּ֨גֶב֙"
+     },
+     "lexemes": {
+      "o060110160102": "hbo:5045"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e53b83c1675"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Negeb",
+     "label": {
+      "en": "Negev"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110160142.eb487b12822",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:16",
+     "words": [
+      "o060110160142"
+     ],
+     "check": {
+      "o060110160142": "גֹּ֔שֶׁן"
+     },
+     "lexemes": {
+      "o060110160142": "hbo:1657"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eb487b12822",
+     "label": {
+      "hbo": "גֹּשֶׁן"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Goshen.2",
+     "label": {
+      "en": "Goshen (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110160162.ebef42615ce",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:16",
+     "words": [
+      "o060110160162"
+     ],
+     "check": {
+      "o060110160162": "שְּׁפֵלָ֖ה"
+     },
+     "lexemes": {
+      "o060110160162": "hbo:8219"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ebef42615ce"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shephelah",
+     "label": {
+      "en": "Shephelah"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110160182.e19a47f7251",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:16",
+     "words": [
+      "o060110160182"
+     ],
+     "check": {
+      "o060110160182": "עֲרָבָ֑ה"
+     },
+     "lexemes": {
+      "o060110160182": "hbo:6160"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19a47f7251"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110160211.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:16",
+     "words": [
+      "o060110160211"
+     ],
+     "check": {
+      "o060110160211": "יִשְׂרָאֵ֖ל"
+     },
+     "lexemes": {
+      "o060110160211": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110160222.ebef42615ce",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:16",
+     "words": [
+      "o060110160222"
+     ],
+     "check": {
+      "o060110160222": "שְׁפֵלָתֹֽ"
+     },
+     "lexemes": {
+      "o060110160222": "hbo:8219"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ebef42615ce"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shephelah",
+     "label": {
+      "en": "Shephelah"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170032.e94d5aa4aa4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170032"
+     ],
+     "check": {
+      "o060110170032": "חָלָק֙"
+     },
+     "lexemes": {
+      "o060110170032": "hbo:2510"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e94d5aa4aa4"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:HalakMount",
+     "label": {
+      "en": "Mount Halak"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170051.ed228d8ad4f",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170051"
+     ],
+     "check": {
+      "o060110170051": "שֵׂעִ֔יר"
+     },
+     "lexemes": {
+      "o060110170051": "hbo:8165"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed228d8ad4f"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Seir",
+     "label": {
+      "en": "Seir (Region)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170071.e4b39ae3e5d",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170071"
+     ],
+     "check": {
+      "o060110170071": "בַּ֤עַל"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4b39ae3e5d"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:HermonMount",
+     "label": {
+      "en": "Mount Hermon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170081.e4b39ae3e5d",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170081"
+     ],
+     "check": {
+      "o060110170081": "גָּד֙"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4b39ae3e5d"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:HermonMount",
+     "label": {
+      "en": "Mount Hermon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170092.e7e4108acee",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170092"
+     ],
+     "check": {
+      "o060110170092": "בִקְעַ֣ת"
+     },
+     "lexemes": {
+      "o060110170092": "hbo:1237"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7e4108acee",
+     "label": {
+      "hbo": "לְבָנֹון"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:LebanonValley",
+     "label": {
+      "en": "Valley of Lebanon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170102.e7e4108acee",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170102"
+     ],
+     "check": {
+      "o060110170102": "לְּבָנ֔וֹן"
+     },
+     "lexemes": {
+      "o060110170102": "hbo:3844"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7e4108acee",
+     "label": {
+      "hbo": "לְבָנֹון"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:LebanonValley",
+     "label": {
+      "en": "Valley of Lebanon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170131.e4b39ae3e5d",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170131"
+     ],
+     "check": {
+      "o060110170131": "חֶרְמ֑וֹן"
+     },
+     "lexemes": {
+      "o060110170131": "hbo:2768"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4b39ae3e5d"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:HermonMount",
+     "label": {
+      "en": "Mount Hermon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170171.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170171"
+     ],
+     "check": {
+      "o060110170171": "לָכַ֔ד"
+     },
+     "lexemes": {
+      "o060110170171": "hbo:3920"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170182.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170182"
+     ],
+     "check": {
+      "o060110170182": "יַּכֵּ֖"
+     },
+     "lexemes": {
+      "o060110170182": "hbo:5221"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110170192.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:17",
+     "words": [
+      "o060110170192"
+     ],
+     "check": {
+      "o060110170192": "יְמִיתֵֽ"
+     },
+     "lexemes": {
+      "o060110170192": "hbo:4191"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110180041.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:18",
+     "words": [
+      "o060110180041"
+     ],
+     "check": {
+      "o060110180041": "יְהוֹשֻׁ֛עַ"
+     },
+     "lexemes": {
+      "o060110180041": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110190081.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:19",
+     "words": [
+      "o060110190081"
+     ],
+     "check": {
+      "o060110190081": "יִשְׂרָאֵ֔ל"
+     },
+     "lexemes": {
+      "o060110190081": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110190102.e5f959799c1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:19",
+     "words": [
+      "o060110190102"
+     ],
+     "check": {
+      "o060110190102": "חִוִּ֖י"
+     },
+     "lexemes": {
+      "o060110190102": "hbo:2340"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5f959799c1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Hivites",
+     "label": {
+      "en": "Hivites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110190111.e5f959799c1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:19",
+     "words": [
+      "o060110190111"
+     ],
+     "check": {
+      "o060110190111": "יֹשְׁבֵ֣י"
+     },
+     "lexemes": {
+      "o060110190111": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5f959799c1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Hivites",
+     "label": {
+      "en": "Hivites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110190121.eee14653e09",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:19",
+     "words": [
+      "o060110190121"
+     ],
+     "check": {
+      "o060110190121": "גִבְע֑וֹן"
+     },
+     "lexemes": {
+      "o060110190121": "hbo:1391"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eee14653e09"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gibeon",
+     "label": {
+      "en": "Gibeon"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110200031.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:20",
+     "words": [
+      "o060110200031"
+     ],
+     "check": {
+      "o060110200031": "יְהוָ֣ה"
+     },
+     "lexemes": {
+      "o060110200031": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110200052.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:20",
+     "words": [
+      "o060110200052"
+     ],
+     "check": {
+      "o060110200052": "חַזֵּ֣ק"
+     },
+     "lexemes": {
+      "o060110200052": "hbo:2388"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110200111.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:20",
+     "words": [
+      "o060110200111"
+     ],
+     "check": {
+      "o060110200111": "יִשְׂרָאֵל֙"
+     },
+     "lexemes": {
+      "o060110200111": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110200131.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:20",
+     "words": [
+      "o060110200131"
+     ],
+     "check": {
+      "o060110200131": "הַֽחֲרִימָ֔"
+     },
+     "lexemes": {
+      "o060110200131": "hbo:2763"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110200201.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:20",
+     "words": [
+      "o060110200201"
+     ],
+     "check": {
+      "o060110200201": "הַשְׁמִידָ֔"
+     },
+     "lexemes": {
+      "o060110200201": "hbo:8045"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110200231.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:20",
+     "words": [
+      "o060110200231"
+     ],
+     "check": {
+      "o060110200231": "יְהוָ֖ה"
+     },
+     "lexemes": {
+      "o060110200231": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110200251.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:20",
+     "words": [
+      "o060110200251"
+     ],
+     "check": {
+      "o060110200251": "מֹשֶֽׁה"
+     },
+     "lexemes": {
+      "o060110200251": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210021"
+     ],
+     "check": {
+      "o060110210021": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060110210021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210052.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210052"
+     ],
+     "check": {
+      "o060110210052": "יַּכְרֵ֤ת"
+     },
+     "lexemes": {
+      "o060110210052": "hbo:3772"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210072.e002acfce66",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210072"
+     ],
+     "check": {
+      "o060110210072": "עֲנָקִים֙"
+     },
+     "lexemes": {
+      "o060110210072": "hbo:6062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e002acfce66",
+     "label": {
+      "hbo": "עֲנָק"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210111.e16686578be",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210111"
+     ],
+     "check": {
+      "o060110210111": "חֶבְרוֹן֙"
+     },
+     "lexemes": {
+      "o060110210111": "hbo:2275"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e16686578be"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Hebron",
+     "label": {
+      "en": "Hebron"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210131.ebf9920658b",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210131"
+     ],
+     "check": {
+      "o060110210131": "דְּבִ֣ר"
+     },
+     "lexemes": {
+      "o060110210131": "hbo:1688"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ebf9920658b"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Debir",
+     "label": {
+      "en": "Debir (of Judah)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210151.ecc722fab9c",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210151"
+     ],
+     "check": {
+      "o060110210151": "עֲנָ֔ב"
+     },
+     "lexemes": {
+      "o060110210151": "hbo:6024"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ecc722fab9c"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Anab",
+     "label": {
+      "en": "Anab"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210181.e9eb35bbe50",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210181"
+     ],
+     "check": {
+      "o060110210181": "יְהוּדָ֔ה"
+     },
+     "lexemes": {
+      "o060110210181": "hbo:3063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e9eb35bbe50"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210211.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210211"
+     ],
+     "check": {
+      "o060110210211": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060110210211": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210232.e002acfce66",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210232"
+     ],
+     "check": {
+      "o060110210232": "הֶ֖ם"
+     },
+     "lexemes": {
+      "o060110210232": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e002acfce66",
+     "label": {
+      "hbo": "עֲנָק"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210242.e002acfce66",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210242"
+     ],
+     "check": {
+      "o060110210242": "ם"
+     },
+     "lexemes": {
+      "o060110210242": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e002acfce66",
+     "label": {
+      "hbo": "עֲנָק"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110210251.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:21",
+     "words": [
+      "o060110210251"
+     ],
+     "check": {
+      "o060110210251": "יְהוֹשֻֽׁעַ"
+     },
+     "lexemes": {
+      "o060110210251": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110220031.e002acfce66",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:22",
+     "words": [
+      "o060110220031"
+     ],
+     "check": {
+      "o060110220031": "עֲנָקִ֔ים"
+     },
+     "lexemes": {
+      "o060110220031": "hbo:6062"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e002acfce66",
+     "label": {
+      "hbo": "עֲנָק"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110220061.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:22",
+     "words": [
+      "o060110220061"
+     ],
+     "check": {
+      "o060110220061": "יִשְׂרָאֵ֑ל"
+     },
+     "lexemes": {
+      "o060110220061": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110220082.e35585a1b4b",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:22",
+     "words": [
+      "o060110220082"
+     ],
+     "check": {
+      "o060110220082": "עַזָּ֛ה"
+     },
+     "lexemes": {
+      "o060110220082": "hbo:5804"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e35585a1b4b"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gaza",
+     "label": {
+      "en": "Gaza"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110220092.e0ebd45f8af",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:22",
+     "words": [
+      "o060110220092"
+     ],
+     "check": {
+      "o060110220092": "גַ֥ת"
+     },
+     "lexemes": {
+      "o060110220092": "hbo:1661"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e0ebd45f8af"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gath",
+     "label": {
+      "en": "Gath"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110220103.ed4782f5fd5",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:22",
+     "words": [
+      "o060110220103"
+     ],
+     "check": {
+      "o060110220103": "אַשְׁדּ֖וֹד"
+     },
+     "lexemes": {
+      "o060110220103": "hbo:0795"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed4782f5fd5"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ashdod",
+     "label": {
+      "en": "Ashdod"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110220111.e002acfce66",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:22",
+     "words": [
+      "o060110220111"
+     ],
+     "check": {
+      "o060110220111": "נִשְׁאָֽרוּ"
+     },
+     "lexemes": {
+      "o060110220111": "hbo:7604"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e002acfce66",
+     "label": {
+      "hbo": "עֲנָק"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110230021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:23",
+     "words": [
+      "o060110230021"
+     ],
+     "check": {
+      "o060110230021": "יְהוֹשֻׁ֜עַ"
+     },
+     "lexemes": {
+      "o060110230021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110230091.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:23",
+     "words": [
+      "o060110230091"
+     ],
+     "check": {
+      "o060110230091": "יְהוָה֮"
+     },
+     "lexemes": {
+      "o060110230091": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110230111.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:23",
+     "words": [
+      "o060110230111"
+     ],
+     "check": {
+      "o060110230111": "מֹשֶׁה֒"
+     },
+     "lexemes": {
+      "o060110230111": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110230131.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:23",
+     "words": [
+      "o060110230131"
+     ],
+     "check": {
+      "o060110230131": "יְהוֹשֻׁ֨עַ"
+     },
+     "lexemes": {
+      "o060110230131": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110230152.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:23",
+     "words": [
+      "o060110230152"
+     ],
+     "check": {
+      "o060110230152": "יִשְׂרָאֵ֛ל"
+     },
+     "lexemes": {
+      "o060110230152": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110230163.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:23",
+     "words": [
+      "o060110230163"
+     ],
+     "check": {
+      "o060110230163": "ם"
+     },
+     "lexemes": {
+      "o060110230163": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060110230173.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 11:23",
+     "words": [
+      "o060110230173"
+     ],
+     "check": {
+      "o060110230173": "הֶ֑ם"
+     },
+     "lexemes": {
+      "o060110230173": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  }
+ ]
+}

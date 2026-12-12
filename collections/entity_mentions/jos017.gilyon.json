@@ -1,0 +1,6014 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/entity_mentions/jos017.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Entity mentions in JOS 17",
+  "description": "Who or what the words of Joshua refer to: the bcv-commons Entity Mentions dataset (v0.3), converted to Gilyon. Each annotation is one row of the source: one Hebrew word, by its MACULA identifier, and one entity (a person, place, group, deity, object, plant or animal). `source.kind` says what the word is: `explicit` (a name or noun), `pronominal` (a pronoun or pronoun suffix), `subject` (a verb whose implied subject the entity is), `other`. `source.route` says where the link comes from: `acai` (the ACAI entity data's own word link), `chain` (the reference MACULA gives from the word, followed to a word ACAI links) or `acai+chain` (both, the same entity). `source.agree` is `differs` where the two routes name different entities: the word then has one annotation for each, and neither is preferred. The source names entities by neutral codes, here in `links` with the authority `bcv-entity` and a Hebrew lemma as the label where the source has one. Added in the conversion: the ACAI identifier and English label of the entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity, and that entity to this code alone. The rows of route `acai` say what the ACAI collection of this catalogue says; the rows of route `chain` (pronouns, suffixes and implied subjects that ACAI does not link) are what this collection adds. Not included: the tables of entities and of kinship. Source: https://huggingface.co/datasets/bcv-commons/entity-mentions/tree/b020c13c68015aadc92beefedebda764217df2a8",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Entity Mentions v0.3, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/entity-mentions. Built from ACAI Biblical Entity Data, © Mission Mutual / BiblioNexus, CC BY-SA 4.0, github.com/BibleAquifer/ACAI, and MACULA Hebrew (Clear Bible / Biblica, CC BY 4.0). Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Entity Mentions v0.3",
+   "url": "https://huggingface.co/datasets/bcv-commons/entity-mentions/tree/b020c13c68015aadc92beefedebda764217df2a8",
+   "date": "2026-12-10"
+  },
+  "generator": {
+   "name": "tools/convert_bcv_layers.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010041.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010041"
+     ],
+     "check": {
+      "o060170010041": "מְנַשֶּׁ֔ה"
+     },
+     "lexemes": {
+      "o060170010041": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010061.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010061"
+     ],
+     "check": {
+      "o060170010061": "ה֖וּא"
+     },
+     "lexemes": {
+      "o060170010061": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010081.e8cbf1ea9f4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010081"
+     ],
+     "check": {
+      "o060170010081": "יוֹסֵ֑ף"
+     },
+     "lexemes": {
+      "o060170010081": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cbf1ea9f4"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010092.ea28ecc38ec",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010092"
+     ],
+     "check": {
+      "o060170010092": "מָכִיר֩"
+     },
+     "lexemes": {
+      "o060170010092": "hbo:4353"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea28ecc38ec"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Machir",
+     "label": {
+      "en": "Machir"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010111.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010111"
+     ],
+     "check": {
+      "o060170010111": "מְנַשֶּׁ֜ה"
+     },
+     "lexemes": {
+      "o060170010111": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010132.ee3f82f7d4e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010132"
+     ],
+     "check": {
+      "o060170010132": "גִּלְעָ֗ד"
+     },
+     "lexemes": {
+      "o060170010132": "hbo:1568"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee3f82f7d4e",
+     "label": {
+      "hbo": "גִּלְעָד"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010151.ea28ecc38ec",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010151"
+     ],
+     "check": {
+      "o060170010151": "ה֤וּא"
+     },
+     "lexemes": {
+      "o060170010151": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea28ecc38ec"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Machir",
+     "label": {
+      "en": "Machir"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010202.ea28ecc38ec",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010202"
+     ],
+     "check": {
+      "o060170010202": "וֹ"
+     },
+     "lexemes": {
+      "o060170010202": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea28ecc38ec"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Machir",
+     "label": {
+      "en": "Machir"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010212.ee3f82f7d4e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010212"
+     ],
+     "check": {
+      "o060170010212": "גִּלְעָ֥ד"
+     },
+     "lexemes": {
+      "o060170010212": "hbo:1568"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee3f82f7d4e",
+     "label": {
+      "hbo": "גִּלְעָד"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170010223.e1bf7d7593d",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:1",
+     "words": [
+      "o060170010223"
+     ],
+     "check": {
+      "o060170010223": "בָּשָֽׁן"
+     },
+     "lexemes": {
+      "o060170010223": "hbo:1316"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e1bf7d7593d",
+     "label": {
+      "hbo": "בָּשָׁן"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bashan",
+     "label": {
+      "en": "Bashan"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170020031.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:2",
+     "words": [
+      "o060170020031"
+     ],
+     "check": {
+      "o060170020031": "מְנַשֶּׁ֥ה"
+     },
+     "lexemes": {
+      "o060170020031": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170020071.eec2b88d0ca",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:2",
+     "words": [
+      "o060170020071"
+     ],
+     "check": {
+      "o060170020071": "אֲבִיעֶ֜זֶר"
+     },
+     "lexemes": {
+      "o060170020071": "hbo:0044"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eec2b88d0ca"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Abiezer",
+     "label": {
+      "en": "Abiezer"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170020091.e759372b6fe",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:2",
+     "words": [
+      "o060170020091"
+     ],
+     "check": {
+      "o060170020091": "חֵ֗לֶק"
+     },
+     "lexemes": {
+      "o060170020091": "hbo:2507"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e759372b6fe"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Helek",
+     "label": {
+      "en": "Helek"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170020111.e92d9664ad6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:2",
+     "words": [
+      "o060170020111"
+     ],
+     "check": {
+      "o060170020111": "אַשְׂרִיאֵל֙"
+     },
+     "lexemes": {
+      "o060170020111": "hbo:0844"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e92d9664ad6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Asriel",
+     "label": {
+      "en": "Asriel"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170020131.e71c6258150",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:2",
+     "words": [
+      "o060170020131"
+     ],
+     "check": {
+      "o060170020131": "שֶׁ֔כֶם"
+     },
+     "lexemes": {
+      "o060170020131": "hbo:7928"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e71c6258150"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Shechem.2",
+     "label": {
+      "en": "Shechem (Numbers 26:31)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170020151.eb50245ee6b",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:2",
+     "words": [
+      "o060170020151"
+     ],
+     "check": {
+      "o060170020151": "חֵ֖פֶר"
+     },
+     "lexemes": {
+      "o060170020151": "hbo:2660"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eb50245ee6b"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Hepher",
+     "label": {
+      "en": "Hepher"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170020171.e5232c1d104",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:2",
+     "words": [
+      "o060170020171"
+     ],
+     "check": {
+      "o060170020171": "שְׁמִידָ֑ע"
+     },
+     "lexemes": {
+      "o060170020171": "hbo:8061"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5232c1d104"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Shemida",
+     "label": {
+      "en": "Shemida"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170020201.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:2",
+     "words": [
+      "o060170020201"
+     ],
+     "check": {
+      "o060170020201": "מְנַשֶּׁ֧ה"
+     },
+     "lexemes": {
+      "o060170020201": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170020221.e8cbf1ea9f4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:2",
+     "words": [
+      "o060170020221"
+     ],
+     "check": {
+      "o060170020221": "יוֹסֵ֛ף"
+     },
+     "lexemes": {
+      "o060170020221": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cbf1ea9f4"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030013.ea6a516b245",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030013"
+     ],
+     "check": {
+      "o060170030013": "צְלָפְחָד֩"
+     },
+     "lexemes": {
+      "o060170030013": "hbo:6765"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea6a516b245",
+     "label": {
+      "hbo": "צְלׇפְחָד"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Zelophehad",
+     "label": {
+      "en": "Zelophehad"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030031.eb50245ee6b",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030031"
+     ],
+     "check": {
+      "o060170030031": "חֵ֨פֶר"
+     },
+     "lexemes": {
+      "o060170030031": "hbo:2660"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eb50245ee6b"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Hepher",
+     "label": {
+      "en": "Hepher"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030051.ee3f82f7d4e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030051"
+     ],
+     "check": {
+      "o060170030051": "גִּלְעָ֜ד"
+     },
+     "lexemes": {
+      "o060170030051": "hbo:1568"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee3f82f7d4e",
+     "label": {
+      "hbo": "גִּלְעָד"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030071.ea28ecc38ec",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030071"
+     ],
+     "check": {
+      "o060170030071": "מָכִ֣יר"
+     },
+     "lexemes": {
+      "o060170030071": "hbo:4353"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea28ecc38ec"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Machir",
+     "label": {
+      "en": "Machir"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030091.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030091"
+     ],
+     "check": {
+      "o060170030091": "מְנַשֶּׁ֗ה"
+     },
+     "lexemes": {
+      "o060170030091": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030122.ea6a516b245",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030122"
+     ],
+     "check": {
+      "o060170030122": "וֹ"
+     },
+     "lexemes": {
+      "o060170030122": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea6a516b245",
+     "label": {
+      "hbo": "צְלׇפְחָד"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Zelophehad",
+     "label": {
+      "en": "Zelophehad"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030191.e19c9f45049",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030191"
+     ],
+     "check": {
+      "o060170030191": "בְּנֹתָ֔י"
+     },
+     "lexemes": {
+      "o060170030191": "hbo:1323"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19c9f45049"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:GenericDaughters",
+     "label": {
+      "en": "A Group of Daughters"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030192.ea6a516b245",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030192"
+     ],
+     "check": {
+      "o060170030192": "ו"
+     },
+     "lexemes": {
+      "o060170030192": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea6a516b245",
+     "label": {
+      "hbo": "צְלׇפְחָד"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Zelophehad",
+     "label": {
+      "en": "Zelophehad"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030201.e2834fd132d",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030201"
+     ],
+     "check": {
+      "o060170030201": "מַחְלָ֣ה"
+     },
+     "lexemes": {
+      "o060170030201": "hbo:4244"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e2834fd132d",
+     "label": {
+      "hbo": "מַחְלָה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Mahlah",
+     "label": {
+      "en": "Mahlah"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030212.eab308fd0ba",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030212"
+     ],
+     "check": {
+      "o060170030212": "נֹעָ֔ה"
+     },
+     "lexemes": {
+      "o060170030212": "hbo:5270"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:eab308fd0ba",
+     "label": {
+      "hbo": "נֹעָה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Noah.2",
+     "label": {
+      "en": "Noah"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030221.e50a3947f5e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030221"
+     ],
+     "check": {
+      "o060170030221": "חָגְלָ֥ה"
+     },
+     "lexemes": {
+      "o060170030221": "hbo:2295"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e50a3947f5e",
+     "label": {
+      "hbo": "חָגְלָה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Hoglah",
+     "label": {
+      "en": "Hoglah"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030231.e7921153c1d",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030231"
+     ],
+     "check": {
+      "o060170030231": "מִלְכָּ֖ה"
+     },
+     "lexemes": {
+      "o060170030231": "hbo:4435"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7921153c1d",
+     "label": {
+      "hbo": "מִלְכָּה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Milcah.2",
+     "label": {
+      "en": "Milcah"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170030242.e52b1bc435c",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:3",
+     "words": [
+      "o060170030242"
+     ],
+     "check": {
+      "o060170030242": "תִרְצָֽה"
+     },
+     "lexemes": {
+      "o060170030242": "hbo:8656a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e52b1bc435c"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Tirzah",
+     "label": {
+      "en": "Tirzah"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040012.e19c9f45049",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040012"
+     ],
+     "check": {
+      "o060170040012": "תִּקְרַ֡בְנָה"
+     },
+     "lexemes": {
+      "o060170040012": "hbo:7126"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19c9f45049"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:GenericDaughters",
+     "label": {
+      "en": "A Group of Daughters"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040031.e276a29f790",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040031"
+     ],
+     "check": {
+      "o060170040031": "אֶלְעָזָ֨ר"
+     },
+     "lexemes": {
+      "o060170040031": "hbo:0499"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e276a29f790",
+     "label": {
+      "hbo": "אֶלְעָזָר"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Eleazar.2",
+     "label": {
+      "en": "Eleazar (Son of Aaron)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040061.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040061"
+     ],
+     "check": {
+      "o060170040061": "יְהוֹשֻׁ֣עַ"
+     },
+     "lexemes": {
+      "o060170040061": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040081.e5339423061",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040081"
+     ],
+     "check": {
+      "o060170040081": "נ֗וּן"
+     },
+     "lexemes": {
+      "o060170040081": "hbo:5126"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5339423061",
+     "label": {
+      "hbo": "נוּן"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Nun",
+     "label": {
+      "en": "Nun"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040112.e19c9f45049",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040112"
+     ],
+     "check": {
+      "o060170040112": "אמֹ֔ר"
+     },
+     "lexemes": {
+      "o060170040112": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19c9f45049"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:GenericDaughters",
+     "label": {
+      "en": "A Group of Daughters"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040121.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040121"
+     ],
+     "check": {
+      "o060170040121": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060170040121": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040151.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040151"
+     ],
+     "check": {
+      "o060170040151": "מֹשֶׁ֔ה"
+     },
+     "lexemes": {
+      "o060170040151": "hbo:4872"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040162.ea2d2c837d6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040162"
+     ],
+     "check": {
+      "o060170040162": "תֶת"
+     },
+     "lexemes": {
+      "o060170040162": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea2d2c837d6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Moses",
+     "label": {
+      "en": "Moses"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040172.e19c9f45049",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040172"
+     ],
+     "check": {
+      "o060170040172": "נוּ"
+     },
+     "lexemes": {
+      "o060170040172": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19c9f45049"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:GenericDaughters",
+     "label": {
+      "en": "A Group of Daughters"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040202.e19c9f45049",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040202"
+     ],
+     "check": {
+      "o060170040202": "נוּ"
+     },
+     "lexemes": {
+      "o060170040202": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19c9f45049"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:GenericDaughters",
+     "label": {
+      "en": "A Group of Daughters"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040212.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040212"
+     ],
+     "check": {
+      "o060170040212": "יִּתֵּ֨ן"
+     },
+     "lexemes": {
+      "o060170040212": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040222.e19c9f45049",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040222"
+     ],
+     "check": {
+      "o060170040222": "הֶ֜ם"
+     },
+     "lexemes": {
+      "o060170040222": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19c9f45049"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:GenericDaughters",
+     "label": {
+      "en": "A Group of Daughters"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040251.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040251"
+     ],
+     "check": {
+      "o060170040251": "יְהוָה֙"
+     },
+     "lexemes": {
+      "o060170040251": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170040292.e19c9f45049",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:4",
+     "words": [
+      "o060170040292"
+     ],
+     "check": {
+      "o060170040292": "הֶֽן"
+     },
+     "lexemes": {
+      "o060170040292": "hbo:2004"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e19c9f45049"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:GenericDaughters",
+     "label": {
+      "en": "A Group of Daughters"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170050031.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:5",
+     "words": [
+      "o060170050031"
+     ],
+     "check": {
+      "o060170050031": "מְנַשֶּׁ֖ה"
+     },
+     "lexemes": {
+      "o060170050031": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170050072.ee5eb560410",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:5",
+     "words": [
+      "o060170050072"
+     ],
+     "check": {
+      "o060170050072": "גִּלְעָד֙"
+     },
+     "lexemes": {
+      "o060170050072": "hbo:1568"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee5eb560410"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gilead",
+     "label": {
+      "en": "Gilead"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170050083.e1bf7d7593d",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:5",
+     "words": [
+      "o060170050083"
+     ],
+     "check": {
+      "o060170050083": "בָּשָׁ֔ן"
+     },
+     "lexemes": {
+      "o060170050083": "hbo:1316"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e1bf7d7593d",
+     "label": {
+      "hbo": "בָּשָׁן"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Bashan",
+     "label": {
+      "en": "Bashan"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170050112.efbaabdc18d",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:5",
+     "words": [
+      "o060170050112"
+     ],
+     "check": {
+      "o060170050112": "יַּרְדֵּֽן"
+     },
+     "lexemes": {
+      "o060170050112": "hbo:3383"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:efbaabdc18d"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Jordan",
+     "label": {
+      "en": "Jordan River"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170060031.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:6",
+     "words": [
+      "o060170060031"
+     ],
+     "check": {
+      "o060170060031": "מְנַשֶּׁ֔ה"
+     },
+     "lexemes": {
+      "o060170060031": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170060072.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:6",
+     "words": [
+      "o060170060072"
+     ],
+     "check": {
+      "o060170060072": "ו"
+     },
+     "lexemes": {
+      "o060170060072": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170060092.ee5eb560410",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:6",
+     "words": [
+      "o060170060092"
+     ],
+     "check": {
+      "o060170060092": "גִּלְעָ֔ד"
+     },
+     "lexemes": {
+      "o060170060092": "hbo:1568"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee5eb560410"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Gilead",
+     "label": {
+      "en": "Gilead"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170060121.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:6",
+     "words": [
+      "o060170060121"
+     ],
+     "check": {
+      "o060170060121": "מְנַשֶּׁ֖ה"
+     },
+     "lexemes": {
+      "o060170060121": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170070031.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:7",
+     "words": [
+      "o060170070031"
+     ],
+     "check": {
+      "o060170070031": "מְנַשֶּׁה֙"
+     },
+     "lexemes": {
+      "o060170070031": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170070042.ea1c99092e3",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:7",
+     "words": [
+      "o060170070042"
+     ],
+     "check": {
+      "o060170070042": "אָשֵׁ֔ר"
+     },
+     "lexemes": {
+      "o060170070042": "hbo:0836"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea1c99092e3"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170070052.e0576ef7062",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:7",
+     "words": [
+      "o060170070052"
+     ],
+     "check": {
+      "o060170070052": "מִּכְמְתָ֔ת"
+     },
+     "lexemes": {
+      "o060170070052": "hbo:4366"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e0576ef7062",
+     "label": {
+      "hbo": "מִכְמְתָת"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Michmethath",
+     "label": {
+      "en": "Michmethath"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170070091.e717273e607",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:7",
+     "words": [
+      "o060170070091"
+     ],
+     "check": {
+      "o060170070091": "שְׁכֶ֑ם"
+     },
+     "lexemes": {
+      "o060170070091": "hbo:7927a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e717273e607"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Shechem",
+     "label": {
+      "en": "Shechem"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170070161.e88e3996a52",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:7",
+     "words": [
+      "o060170070161"
+     ],
+     "check": {
+      "o060170070161": "עֵ֥ין"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e88e3996a52"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Tappuah",
+     "label": {
+      "en": "Tappuah (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170070171.e88e3996a52",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:7",
+     "words": [
+      "o060170070171"
+     ],
+     "check": {
+      "o060170070171": "תַּפּֽוּחַ"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e88e3996a52"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Tappuah",
+     "label": {
+      "en": "Tappuah (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170080012.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:8",
+     "words": [
+      "o060170080012"
+     ],
+     "check": {
+      "o060170080012": "מְנַשֶּׁ֕ה"
+     },
+     "lexemes": {
+      "o060170080012": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170080041.e88e3996a52",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:8",
+     "words": [
+      "o060170080041"
+     ],
+     "check": {
+      "o060170080041": "תַּפּ֑וּחַ"
+     },
+     "lexemes": {
+      "o060170080041": "hbo:8599"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e88e3996a52"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Tappuah",
+     "label": {
+      "en": "Tappuah (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170080052.e88e3996a52",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:8",
+     "words": [
+      "o060170080052"
+     ],
+     "check": {
+      "o060170080052": "תַפּ֛וּחַ"
+     },
+     "lexemes": {
+      "o060170080052": "hbo:8599"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e88e3996a52"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Tappuah",
+     "label": {
+      "en": "Tappuah (of Ephraim)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170080081.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:8",
+     "words": [
+      "o060170080081"
+     ],
+     "check": {
+      "o060170080081": "מְנַשֶּׁ֖ה"
+     },
+     "lexemes": {
+      "o060170080081": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170080101.e92d5c51f10",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:8",
+     "words": [
+      "o060170080101"
+     ],
+     "check": {
+      "o060170080101": "אֶפְרָֽיִם"
+     },
+     "lexemes": {
+      "o060170080101": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e92d5c51f10"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170090041.e85c6467d34",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:9",
+     "words": [
+      "o060170090041"
+     ],
+     "check": {
+      "o060170090041": "קָנָ֜ה"
+     },
+     "lexemes": {
+      "o060170090041": "hbo:7071"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e85c6467d34"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Kanah.2",
+     "label": {
+      "en": "Kanah (Brook)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170090092.e92d5c51f10",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:9",
+     "words": [
+      "o060170090092"
+     ],
+     "check": {
+      "o060170090092": "אֶפְרַ֔יִם"
+     },
+     "lexemes": {
+      "o060170090092": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e92d5c51f10"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170090121.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:9",
+     "words": [
+      "o060170090121"
+     ],
+     "check": {
+      "o060170090121": "מְנַשֶּׁ֑ה"
+     },
+     "lexemes": {
+      "o060170090121": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170090141.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:9",
+     "words": [
+      "o060170090141"
+     ],
+     "check": {
+      "o060170090141": "מְנַשֶּׁה֙"
+     },
+     "lexemes": {
+      "o060170090141": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170100022.e92d5c51f10",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:10",
+     "words": [
+      "o060170100022"
+     ],
+     "check": {
+      "o060170100022": "אֶפְרַ֗יִם"
+     },
+     "lexemes": {
+      "o060170100022": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e92d5c51f10"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170100042.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:10",
+     "words": [
+      "o060170100042"
+     ],
+     "check": {
+      "o060170100042": "מְנַשֶּׁ֔ה"
+     },
+     "lexemes": {
+      "o060170100042": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170100072.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:10",
+     "words": [
+      "o060170100072"
+     ],
+     "check": {
+      "o060170100072": "וֹ"
+     },
+     "lexemes": {
+      "o060170100072": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170100083.ea1c99092e3",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:10",
+     "words": [
+      "o060170100083"
+     ],
+     "check": {
+      "o060170100083": "אָשֵׁר֙"
+     },
+     "lexemes": {
+      "o060170100083": "hbo:0836"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea1c99092e3"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170100091.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:10",
+     "words": [
+      "o060170100091"
+     ],
+     "check": {
+      "o060170100091": "יִפְגְּע֣וּ"
+     },
+     "lexemes": {
+      "o060170100091": "hbo:6293"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170100113.e9d287d1aba",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:10",
+     "words": [
+      "o060170100113"
+     ],
+     "check": {
+      "o060170100113": "יִשָּׂשכָ֖ר"
+     },
+     "lexemes": {
+      "o060170100113": "hbo:3485"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e9d287d1aba"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110022.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110022"
+     ],
+     "check": {
+      "o060170110022": "מְנַשֶּׁ֜ה"
+     },
+     "lexemes": {
+      "o060170110022": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110032.e9d287d1aba",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110032"
+     ],
+     "check": {
+      "o060170110032": "יִשָּׂשכָ֣ר"
+     },
+     "lexemes": {
+      "o060170110032": "hbo:3485"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e9d287d1aba"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110043.ea1c99092e3",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110043"
+     ],
+     "check": {
+      "o060170110043": "אָשֵׁ֗ר"
+     },
+     "lexemes": {
+      "o060170110043": "hbo:0836"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea1c99092e3"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110051.e85d51205b1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110051"
+     ],
+     "check": {
+      "o060170110051": "בֵּית"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e85d51205b1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-shan",
+     "label": {
+      "en": "Beth-shan"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110061.e85d51205b1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110061"
+     ],
+     "check": {
+      "o060170110061": "שְׁאָ֣ן"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e85d51205b1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-shan",
+     "label": {
+      "en": "Beth-shan"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110073.e85d51205b1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110073"
+     ],
+     "check": {
+      "o060170110073": "הָ"
+     },
+     "lexemes": {
+      "o060170110073": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e85d51205b1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-shan",
+     "label": {
+      "en": "Beth-shan"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110082.e7ac93cece7",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110082"
+     ],
+     "check": {
+      "o060170110082": "יִבְלְעָ֨ם"
+     },
+     "lexemes": {
+      "o060170110082": "hbo:2991"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7ac93cece7"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Ibleam",
+     "label": {
+      "en": "Ibleam"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110121.e5b87ebc2d7",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110121"
+     ],
+     "check": {
+      "o060170110121": "דֹ֣אר"
+     },
+     "lexemes": {
+      "o060170110121": "hbo:1756"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e5b87ebc2d7"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Dor",
+     "label": {
+      "en": "Dor"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110151.ea86c93f800",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110151"
+     ],
+     "check": {
+      "o060170110151": "עֵֽין"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea86c93f800",
+     "label": {
+      "hbo": "עֵין הַקֹּורֵא"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:En-dor",
+     "label": {
+      "en": "Endor"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110161.ea86c93f800",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110161"
+     ],
+     "check": {
+      "o060170110161": "דֹּר֙"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea86c93f800",
+     "label": {
+      "hbo": "עֵין הַקֹּורֵא"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:En-dor",
+     "label": {
+      "en": "Endor"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110191.e8cc7b6f6ea",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110191"
+     ],
+     "check": {
+      "o060170110191": "תַעְנַךְ֙"
+     },
+     "lexemes": {
+      "o060170110191": "hbo:8590"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cc7b6f6ea"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Taanach",
+     "label": {
+      "en": "Taanach"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170110221.e161593a317",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:11",
+     "words": [
+      "o060170110221"
+     ],
+     "check": {
+      "o060170110221": "מְגִדּ֖וֹ"
+     },
+     "lexemes": {
+      "o060170110221": "hbo:4023"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e161593a317"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Megiddo",
+     "label": {
+      "en": "Megiddo"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170120041.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:12",
+     "words": [
+      "o060170120041"
+     ],
+     "check": {
+      "o060170120041": "מְנַשֶּׁ֔ה"
+     },
+     "lexemes": {
+      "o060170120041": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170120082.e85d51205b1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:12",
+     "words": [
+      "o060170120082"
+     ],
+     "check": {
+      "o060170120082": "אֵ֑לֶּה"
+     },
+     "lexemes": {
+      "o060170120082": "hbo:0428"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e85d51205b1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-shan",
+     "label": {
+      "en": "Beth-shan"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170120102.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:12",
+     "words": [
+      "o060170120102"
+     ],
+     "check": {
+      "o060170120102": "כְּנַעֲנִ֔י"
+     },
+     "lexemes": {
+      "o060170120102": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170120112.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:12",
+     "words": [
+      "o060170120112"
+     ],
+     "check": {
+      "o060170120112": "שֶׁ֖בֶת"
+     },
+     "lexemes": {
+      "o060170120112": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170120132.e9d287d1aba",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:12",
+     "words": [
+      "o060170120132"
+     ],
+     "check": {
+      "o060170120132": "זֹּֽאת"
+     },
+     "lexemes": {
+      "o060170120132": "hbo:2063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e9d287d1aba"
+    }
+   ],
+   "source": {
+    "kind": "other",
+    "route": "chain",
+    "agree": "differs"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170120132.ea1c99092e3",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:12",
+     "words": [
+      "o060170120132"
+     ],
+     "check": {
+      "o060170120132": "זֹּֽאת"
+     },
+     "lexemes": {
+      "o060170120132": "hbo:2063"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ea1c99092e3"
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai",
+    "agree": "differs"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170130051.e4ce8b3495e",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:13",
+     "words": [
+      "o060170130051"
+     ],
+     "check": {
+      "o060170130051": "יִשְׂרָאֵ֔ל"
+     },
+     "lexemes": {
+      "o060170130051": "hbo:3478"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e4ce8b3495e"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170130082.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:13",
+     "words": [
+      "o060170130082"
+     ],
+     "check": {
+      "o060170130082": "כְּנַעֲנִ֖י"
+     },
+     "lexemes": {
+      "o060170130082": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170130122.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:13",
+     "words": [
+      "o060170130122"
+     ],
+     "check": {
+      "o060170130122": "וֹ"
+     },
+     "lexemes": {
+      "o060170130122": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170140021.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:14",
+     "words": [
+      "o060170140021"
+     ],
+     "check": {
+      "o060170140021": "בְּנֵ֣י"
+     },
+     "lexemes": {
+      "o060170140021": "hbo:1121"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170140031.e8cbf1ea9f4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:14",
+     "words": [
+      "o060170140031"
+     ],
+     "check": {
+      "o060170140031": "יוֹסֵ֔ף"
+     },
+     "lexemes": {
+      "o060170140031": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cbf1ea9f4"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170140051.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:14",
+     "words": [
+      "o060170140051"
+     ],
+     "check": {
+      "o060170140051": "יְהוֹשֻׁ֖עַ"
+     },
+     "lexemes": {
+      "o060170140051": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170140062.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:14",
+     "words": [
+      "o060170140062"
+     ],
+     "check": {
+      "o060170140062": "אמֹ֑ר"
+     },
+     "lexemes": {
+      "o060170140062": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170140081.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:14",
+     "words": [
+      "o060170140081"
+     ],
+     "check": {
+      "o060170140081": "נָתַ֨תָּה"
+     },
+     "lexemes": {
+      "o060170140081": "hbo:5414"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170140092.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:14",
+     "words": [
+      "o060170140092"
+     ],
+     "check": {
+      "o060170140092": "י"
+     },
+     "lexemes": {
+      "o060170140092": "hbo:2967a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170140152.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:14",
+     "words": [
+      "o060170140152"
+     ],
+     "check": {
+      "o060170140152": "אֲנִ֣י"
+     },
+     "lexemes": {
+      "o060170140152": "hbo:0589"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170140222.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:14",
+     "words": [
+      "o060170140222"
+     ],
+     "check": {
+      "o060170140222": "נִי"
+     },
+     "lexemes": {
+      "o060170140222": "hbo:5204a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170140231.ec7ca2dfa3b",
+   "motivation": "identifying",
+   "category": [
+    "acai:deity"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:14",
+     "words": [
+      "o060170140231"
+     ],
+     "check": {
+      "o060170140231": "יְהוָֽה"
+     },
+     "lexemes": {
+      "o060170140231": "hbo:3068"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ec7ca2dfa3b",
+     "label": {
+      "hbo": "יהוה"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:deity:Lord",
+     "label": {
+      "en": "LORD"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150022.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150022"
+     ],
+     "check": {
+      "o060170150022": "הֶ֜ם"
+     },
+     "lexemes": {
+      "o060170150022": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150031.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150031"
+     ],
+     "check": {
+      "o060170150031": "יְהוֹשֻׁ֗עַ"
+     },
+     "lexemes": {
+      "o060170150031": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150071.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150071"
+     ],
+     "check": {
+      "o060170150071": "אַתָּה֙"
+     },
+     "lexemes": {
+      "o060170150071": "hbo:0859"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150081.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150081"
+     ],
+     "check": {
+      "o060170150081": "עֲלֵ֣ה"
+     },
+     "lexemes": {
+      "o060170150081": "hbo:5927"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150092.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150092"
+     ],
+     "check": {
+      "o060170150092": "ךָ֣"
+     },
+     "lexemes": {
+      "o060170150092": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150102.e2f4a69ca02",
+   "motivation": "identifying",
+   "category": [
+    "acai:flora"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150102"
+     ],
+     "check": {
+      "o060170150102": "יַּ֔עְרָ"
+     },
+     "lexemes": {
+      "o060170150102": "hbo:3293"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e2f4a69ca02",
+     "label": {
+      "hbo": "אַלְגּוּמִּים"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:flora:Sandalwood",
+     "label": {
+      "en": "Sandalwood"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150103.e2f4a69ca02",
+   "motivation": "identifying",
+   "category": [
+    "acai:flora"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150103"
+     ],
+     "check": {
+      "o060170150103": "ה"
+     },
+     "lexemes": {
+      "o060170150103": "hbo:1886c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e2f4a69ca02",
+     "label": {
+      "hbo": "אַלְגּוּמִּים"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:flora:Sandalwood",
+     "label": {
+      "en": "Sandalwood"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150112.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150112"
+     ],
+     "check": {
+      "o060170150112": "בֵרֵאתָ֤"
+     },
+     "lexemes": {
+      "o060170150112": "hbo:1254b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150122.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150122"
+     ],
+     "check": {
+      "o060170150122": "ךָ֙"
+     },
+     "lexemes": {
+      "o060170150122": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150152.e220f5090a1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150152"
+     ],
+     "check": {
+      "o060170150152": "פְּרִזִּ֖י"
+     },
+     "lexemes": {
+      "o060170150152": "hbo:6522"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e220f5090a1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Perizzites",
+     "label": {
+      "en": "Perizzites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150163.e48e79f6637",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150163"
+     ],
+     "check": {
+      "o060170150163": "רְפָאִ֑ים"
+     },
+     "lexemes": {
+      "o060170150163": "hbo:7497"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e48e79f6637"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Rephaim",
+     "label": {
+      "en": "Rephaim"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150192.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150192"
+     ],
+     "check": {
+      "o060170150192": "ךָ֖"
+     },
+     "lexemes": {
+      "o060170150192": "hbo:3509b"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170150211.e92d5c51f10",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:15",
+     "words": [
+      "o060170150211"
+     ],
+     "check": {
+      "o060170150211": "אֶפְרָֽיִם"
+     },
+     "lexemes": {
+      "o060170150211": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e92d5c51f10"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160021.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160021"
+     ],
+     "check": {
+      "o060170160021": "בְּנֵ֣י"
+     },
+     "lexemes": {
+      "o060170160021": "hbo:1121"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160031.e8cbf1ea9f4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160031"
+     ],
+     "check": {
+      "o060170160031": "יוֹסֵ֔ף"
+     },
+     "lexemes": {
+      "o060170160031": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cbf1ea9f4"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160062.ed8ac113df6",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160062"
+     ],
+     "check": {
+      "o060170160062": "נוּ"
+     },
+     "lexemes": {
+      "o060170160062": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ed8ac113df6"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:group:Joseph",
+     "label": {
+      "en": "Josephites"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160082.e0aea74eee8",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160082"
+     ],
+     "check": {
+      "o060170160082": "רֶ֣כֶב"
+     },
+     "lexemes": {
+      "o060170160082": "hbo:7393"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e0aea74eee8",
+     "label": {
+      "hbo": "מֶרְכָּב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Chariot",
+     "label": {
+      "en": "Chariot"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160112.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160112"
+     ],
+     "check": {
+      "o060170160112": "כְּנַעֲנִי֙"
+     },
+     "lexemes": {
+      "o060170160112": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160122.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160122"
+     ],
+     "check": {
+      "o060170160122": "יֹּשֵׁ֣ב"
+     },
+     "lexemes": {
+      "o060170160122": "hbo:3427"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160142.e320971b967",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160142"
+     ],
+     "check": {
+      "o060170160142": "עֵ֔מֶק"
+     },
+     "lexemes": {
+      "o060170160142": "hbo:6010"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e320971b967",
+     "label": {
+      "hbo": "יִזְרְעֶאל"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:JezreelValley",
+     "label": {
+      "en": "Valley of Jezreel"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160162.e85d51205b1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160162"
+     ],
+     "check": {
+      "o060170160162": "בֵית"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e85d51205b1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-shan",
+     "label": {
+      "en": "Beth-shan"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160171.e85d51205b1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160171"
+     ],
+     "check": {
+      "o060170160171": "שְׁאָן֙"
+     },
+     "lexemes": {}
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e85d51205b1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-shan",
+     "label": {
+      "en": "Beth-shan"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160183.e85d51205b1",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160183"
+     ],
+     "check": {
+      "o060170160183": "הָ"
+     },
+     "lexemes": {
+      "o060170160183": "hbo:1886d"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e85d51205b1"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:Beth-shan",
+     "label": {
+      "en": "Beth-shan"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160202.e320971b967",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160202"
+     ],
+     "check": {
+      "o060170160202": "עֵ֥מֶק"
+     },
+     "lexemes": {
+      "o060170160202": "hbo:6010"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e320971b967",
+     "label": {
+      "hbo": "יִזְרְעֶאל"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:JezreelValley",
+     "label": {
+      "en": "Valley of Jezreel"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170160211.e320971b967",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/place"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:16",
+     "words": [
+      "o060170160211"
+     ],
+     "check": {
+      "o060170160211": "יִזְרְעֶֽאל"
+     },
+     "lexemes": {
+      "o060170160211": "hbo:3157a"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e320971b967",
+     "label": {
+      "hbo": "יִזְרְעֶאל"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:place:JezreelValley",
+     "label": {
+      "en": "Valley of Jezreel"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170170021.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:17",
+     "words": [
+      "o060170170021"
+     ],
+     "check": {
+      "o060170170021": "יְהוֹשֻׁ֨עַ֙"
+     },
+     "lexemes": {
+      "o060170170021": "hbo:3091"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170170051.e8cbf1ea9f4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:17",
+     "words": [
+      "o060170170051"
+     ],
+     "check": {
+      "o060170170051": "יוֹסֵ֔ף"
+     },
+     "lexemes": {
+      "o060170170051": "hbo:3130"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e8cbf1ea9f4"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joseph.10",
+     "label": {
+      "en": "Joseph"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170170062.e92d5c51f10",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:17",
+     "words": [
+      "o060170170062"
+     ],
+     "check": {
+      "o060170170062": "אֶפְרַ֥יִם"
+     },
+     "lexemes": {
+      "o060170170062": "hbo:0669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e92d5c51f10"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170170073.e89f95f0dbd",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:17",
+     "words": [
+      "o060170170073"
+     ],
+     "check": {
+      "o060170170073": "מְנַשֶּׁ֖ה"
+     },
+     "lexemes": {
+      "o060170170073": "hbo:4519"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e89f95f0dbd"
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170170082.ee1a799baab",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/person"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:17",
+     "words": [
+      "o060170170082"
+     ],
+     "check": {
+      "o060170170082": "אמֹ֑ר"
+     },
+     "lexemes": {
+      "o060170170082": "hbo:0559"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    }
+   ],
+   "source": {
+    "kind": "subject",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170180061.e2f4a69ca02",
+   "motivation": "identifying",
+   "category": [
+    "acai:flora"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:18",
+     "words": [
+      "o060170180061"
+     ],
+     "check": {
+      "o060170180061": "יַ֣עַר"
+     },
+     "lexemes": {
+      "o060170180061": "hbo:3293"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e2f4a69ca02",
+     "label": {
+      "hbo": "אַלְגּוּמִּים"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:flora:Sandalwood",
+     "label": {
+      "en": "Sandalwood"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170180083.e2f4a69ca02",
+   "motivation": "identifying",
+   "category": [
+    "acai:flora"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:18",
+     "words": [
+      "o060170180083"
+     ],
+     "check": {
+      "o060170180083": "וֹ"
+     },
+     "lexemes": {
+      "o060170180083": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e2f4a69ca02",
+     "label": {
+      "hbo": "אַלְגּוּמִּים"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:flora:Sandalwood",
+     "label": {
+      "en": "Sandalwood"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170180152.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:18",
+     "words": [
+      "o060170180152"
+     ],
+     "check": {
+      "o060170180152": "כְּנַעֲנִ֗י"
+     },
+     "lexemes": {
+      "o060170180152": "hbo:3669"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170180171.e0aea74eee8",
+   "motivation": "identifying",
+   "category": [
+    "acai:realia"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:18",
+     "words": [
+      "o060170180171"
+     ],
+     "check": {
+      "o060170180171": "רֶ֤כֶב"
+     },
+     "lexemes": {
+      "o060170180171": "hbo:7393"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e0aea74eee8",
+     "label": {
+      "hbo": "מֶרְכָּב"
+     }
+    },
+    {
+     "rel": "denotes",
+     "entity": "acai:realia:Chariot",
+     "label": {
+      "en": "Chariot"
+     }
+    }
+   ],
+   "source": {
+    "kind": "explicit",
+    "route": "acai",
+    "agree": "acai_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170180192.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:18",
+     "words": [
+      "o060170180192"
+     ],
+     "check": {
+      "o060170180192": "וֹ"
+     },
+     "lexemes": {
+      "o060170180192": "hbo:2050c"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "chain",
+    "agree": "chain_only"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/entity_mentions/a/o060170180221.e7dbee3dae4",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:entity/group"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Words",
+     "ref": "JOS 17:18",
+     "words": [
+      "o060170180221"
+     ],
+     "check": {
+      "o060170180221": "הֽוּא"
+     },
+     "lexemes": {
+      "o060170180221": "hbo:1931"
+     }
+    },
+    "anchoring": {
+     "status": "authored"
+    }
+   },
+   "links": [
+    {
+     "rel": "denotes",
+     "entity": "bcv-entity:e7dbee3dae4",
+     "label": {
+      "hbo": "כְּנַעֲנִי"
+     }
+    }
+   ],
+   "source": {
+    "kind": "pronominal",
+    "route": "acai+chain",
+    "agree": "same"
+   }
+  }
+ ]
+}

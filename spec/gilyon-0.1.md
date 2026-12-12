@@ -696,7 +696,7 @@ top level:
 | `gilyon:figure/...` | Figures of speech and rhetorical devices. |
 | `gilyon:structure/chiasm`, `/parallelism`, `/inclusio`, `/acrostic`, `/refrain` | Structures (§12). |
 | `gilyon:entity/person`, `/place`, `/group`, `/event` | Entity mentions. |
-| `gilyon:discourse/speaker`, `/quotation` | Who speaks; quoted speech. |
+| `gilyon:discourse/speaker`, `/addressee`, `/quotation` | Who speaks; who is spoken to; quoted speech. |
 
 The `gilyon:figure` subtree is deliberately shallow in 0.1 (`comparison`,
 `omission`, `addition`, `substitution`, `arrangement`, each with a few leaves
@@ -732,8 +732,9 @@ Each link has:
 
 Registered entity authorities in 0.1 (`registries/authorities.json`):
 `acai` (e.g. `acai:person:Joshua`), `tipnr`, `openbible` (places),
-`pleiades`, `wikidata`, `strong` (as a de facto name identifier where no
-better one exists).
+`pleiades`, `wikidata`, `bcv-entity` and `bcv-speaker` (the entity codes and
+speaker identifiers of the bcv-commons datasets), `strong` (as a de facto
+name identifier where no better one exists).
 
 ### 11.2 Cross references *(informative)*
 

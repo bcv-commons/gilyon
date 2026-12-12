@@ -1,0 +1,613 @@
+{
+ "gilyon": "0.1",
+ "conformsTo": 1,
+ "id": "https://gilyon.org/collections/addressees/jos002.gilyon.json",
+ "bodies": "separate",
+ "meta": {
+  "title": "Addressees of the speeches in JOS 2",
+  "description": "Who each speech in Joshua is said to: the quotations of the bcv-commons Addressees dataset (v0.8) that have a hearer, converted to Gilyon. Each annotation is on the words of one quotation of the Hebrew Bible Speaker Layer (the same words and the same last part of the identifier as in the collection of that layer). `links` name the hearer (`addressee`): the word of the text that names the hearer, where the clause introducing the speech has one, and the hearer's entity code; and the speaker's entity code (`speaker`). `source.basis` says how the hearer was found: `inquit` (the clause that introduces the speech names the hearer), `second_person` (whom the second-person words of the speech refer to), `turn` (a reply to the speech before), `messenger` (the hearer of the messenger's own speech). `source.number` is the hearer's number, `source.relation` the relation of speaker to hearer where the source gives one (`divine_to_human`, `to_group`, `parent_to_child` ...), `source.addressee` the lemma of a hearer that is no entity ('the people'). The source states that nothing was checked by hand. Added in the conversion: the ACAI identifier and English label of an entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity. Not included: quotations without a hearer, the second-person check on its own, and the table of persons. Source: https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+  "license": "CC-BY-SA-4.0",
+  "attribution": "Addressees v0.8, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/addressees. Built from MACULA Hebrew (Clear Bible / Biblica, CC BY 4.0), ACAI Biblical Entity Data (Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI) and the bcv-commons speaker layers. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
+  "status": "draft",
+  "source": {
+   "title": "Addressees v0.8",
+   "url": "https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+   "date": "2026-12-10"
+  },
+  "generator": {
+   "name": "tools/convert_bcv_layers.py (bcv-commons/gilyon)",
+   "type": "Software",
+   "version": "0.1"
+  },
+  "created": "2026-12-12T00:00:00Z"
+ },
+ "texts": {
+  "heb": {
+   "role": "base",
+   "edition": "WLCM",
+   "release": "26.04.13",
+   "revision": "47db250bd55d0d8577f2a94fba114ef16c35b23c"
+  }
+ },
+ "annotations": [
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01243",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 2:2",
+     "first": "o060020020051",
+     "last": "o060020020142",
+     "check": {
+      "o060020020051": "הִנֵּ֣ה",
+      "o060020020142": "אָֽרֶץ"
+     },
+     "lexemes": {
+      "o060020020051": "hbo:2009",
+      "o060020020142": "hbo:0776"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 2:2",
+       "words": [
+        "o060020020022"
+       ],
+       "check": {
+        "o060020020022": "מֶ֥לֶךְ"
+       },
+       "lexemes": {
+        "o060020020022": "hbo:4428"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:ed2ad8eb3ba"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Messenger",
+     "label": {
+      "en": "A Messenger"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01243",
+    "basis": "inquit",
+    "addressee": "lemma:4428",
+    "number": "singular",
+    "numberBasis": "inquit_word"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01244",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 2:3",
+     "first": "o060020030071",
+     "last": "o060020030191",
+     "check": {
+      "o060020030071": "ה֠וֹצִיאִי",
+      "o060020030191": "בָּֽאוּ"
+     },
+     "lexemes": {
+      "o060020030071": "hbo:3318",
+      "o060020030191": "hbo:0935"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 2:3",
+       "words": [
+        "o060020030051"
+       ],
+       "check": {
+        "o060020030051": "רָחָ֖ב"
+       },
+       "lexemes": {
+        "o060020030051": "hbo:7343"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "addressee",
+     "entity": "bcv-entity:e5e085172e7"
+    },
+    {
+     "rel": "addressee",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:e41e8ced44d"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:person:KingOfJericho",
+     "label": {
+      "en": "King of Jericho"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01244",
+    "basis": "inquit",
+    "number": "singular",
+    "numberBasis": "second_person"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01245",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 2:4-5",
+     "first": "o060020040081",
+     "last": "o060020050162",
+     "check": {
+      "o060020040081": "כֵּ֗ן",
+      "o060020050162": "ם"
+     },
+     "lexemes": {
+      "o060020040081": "hbo:3651a",
+      "o060020050162": "hbo:3963a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "entity": "bcv-entity:e41e8ced44d"
+    },
+    {
+     "rel": "addressee",
+     "entity": "acai:person:KingOfJericho",
+     "label": {
+      "en": "King of Jericho"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:e5e085172e7"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01245",
+    "basis": "turn",
+    "number": "plural",
+    "numberBasis": "second_person"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01246",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 2:9-13",
+     "first": "o060020090041",
+     "last": "o060020130182",
+     "check": {
+      "o060020090041": "יָדַ֕עְתִּי",
+      "o060020130182": "מָּֽוֶת"
+     },
+     "lexemes": {
+      "o060020090041": "hbo:3045",
+      "o060020130182": "hbo:4194"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 2:9",
+       "words": [
+        "o060020090032"
+       ],
+       "check": {
+        "o060020090032": "אֲנָשִׁ֔ים"
+       },
+       "lexemes": {
+        "o060020090032": "hbo:0376"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:e5e085172e7"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01246",
+    "basis": "inquit",
+    "addressee": "lemma:0376",
+    "number": "plural",
+    "numberBasis": "second_person"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01247",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 2:14",
+     "first": "o060020140041",
+     "last": "o060020140222",
+     "check": {
+      "o060020140041": "נַפְשֵׁ֤",
+      "o060020140222": "אֱמֶֽת"
+     },
+     "lexemes": {
+      "o060020140041": "hbo:5315",
+      "o060020140222": "hbo:0571"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 2:14",
+       "words": [
+        "o060020140022"
+       ],
+       "check": {
+        "o060020140022": "הּ"
+       },
+       "lexemes": {
+        "o060020140022": "hbo:1886d"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:e00dc4e8d35"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:group:Spies",
+     "label": {
+      "en": "Spies"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01247",
+    "basis": "inquit",
+    "addressee": "lemma:0802",
+    "number": "plural",
+    "numberBasis": "second_person"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01248",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 2:16",
+     "first": "o060020160031",
+     "last": "o060020160183",
+     "check": {
+      "o060020160031": "הָ",
+      "o060020160183": "כֶֽם"
+     },
+     "lexemes": {
+      "o060020160031": "hbo:1886a",
+      "o060020160183": "hbo:3641b"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 2:16",
+       "words": [
+        "o060020160022"
+       ],
+       "check": {
+        "o060020160022": "הֶם֙"
+       },
+       "lexemes": {
+        "o060020160022": "hbo:3963a"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "addressee",
+     "entity": "bcv-entity:e00dc4e8d35"
+    },
+    {
+     "rel": "addressee",
+     "entity": "acai:group:Spies",
+     "label": {
+      "en": "Spies"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:e5e085172e7"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:person:Rahab",
+     "label": {
+      "en": "Rahab"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01248",
+    "basis": "inquit",
+    "number": "plural",
+    "numberBasis": "second_person",
+    "relation": "to_group"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01249",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 2:17-20",
+     "first": "o060020170041",
+     "last": "o060020200102",
+     "check": {
+      "o060020170041": "נְקִיִּ֣ם",
+      "o060020200102": "נוּ"
+     },
+     "lexemes": {
+      "o060020170041": "hbo:5355",
+      "o060020200102": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 2:17",
+       "words": [
+        "o060020170022"
+       ],
+       "check": {
+        "o060020170022": "הָ"
+       },
+       "lexemes": {
+        "o060020170022": "hbo:1886d"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:e00dc4e8d35"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:group:Spies",
+     "label": {
+      "en": "Spies"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01249",
+    "basis": "inquit",
+    "addressee": "lemma:0802",
+    "number": "singular",
+    "numberBasis": "second_person"
+   }
+  },
+  {
+   "id": "https://gilyon.org/collections/addressees/a/q01251",
+   "motivation": "identifying",
+   "category": [
+    "gilyon:discourse/addressee"
+   ],
+   "target": {
+    "text": "heb",
+    "selector": {
+     "type": "Range",
+     "ref": "JOS 2:24",
+     "first": "o060020240041",
+     "last": "o060020240163",
+     "check": {
+      "o060020240041": "כִּֽי",
+      "o060020240163": "נוּ"
+     },
+     "lexemes": {
+      "o060020240041": "hbo:3588",
+      "o060020240163": "hbo:5105a"
+     }
+    },
+    "anchoring": {
+     "status": "derived",
+     "method": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer"
+    }
+   },
+   "links": [
+    {
+     "rel": "addressee",
+     "target": {
+      "text": "heb",
+      "selector": {
+       "type": "Words",
+       "ref": "JOS 2:24",
+       "words": [
+        "o060020240031"
+       ],
+       "check": {
+        "o060020240031": "יְהוֹשֻׁ֔עַ"
+       },
+       "lexemes": {
+        "o060020240031": "hbo:3091"
+       }
+      },
+      "anchoring": {
+       "status": "authored"
+      }
+     }
+    },
+    {
+     "rel": "addressee",
+     "entity": "bcv-entity:ee1a799baab"
+    },
+    {
+     "rel": "addressee",
+     "entity": "acai:person:Joshua.2",
+     "label": {
+      "en": "Joshua (Son of Nun)"
+     }
+    },
+    {
+     "rel": "speaker",
+     "entity": "bcv-entity:e00dc4e8d35"
+    },
+    {
+     "rel": "speaker",
+     "entity": "acai:group:Spies",
+     "label": {
+      "en": "Spies"
+     }
+    }
+   ],
+   "source": {
+    "quotation": "q01251",
+    "basis": "inquit",
+    "number": "singular",
+    "numberBasis": "entity"
+   }
+  }
+ ]
+}

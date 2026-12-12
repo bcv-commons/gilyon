@@ -4,7 +4,8 @@
   "vocabularies": [
     { "prefix": "gilyon", "title": "Gilyon core categories", "status": "draft" },
     { "prefix": "uw", "title": "unfoldingWord translationAcademy support references", "example": "uw:figs-metaphor", "url": "https://git.door43.org/unfoldingWord/en_ta" },
-    { "prefix": "acai", "title": "ACAI record types that have no term in gilyon:entity (deity, fauna, flora, realia)", "example": "acai:deity", "url": "https://github.com/BibleAquifer/ACAI" }
+    { "prefix": "acai", "title": "ACAI record types that have no term in gilyon:entity (deity, fauna, flora, realia)", "example": "acai:deity", "url": "https://github.com/BibleAquifer/ACAI" },
+    { "prefix": "pf", "title": "Kinds and codes of the bcv-commons Passage Facts dataset, as <kind>/<code>; the dataset's table codes.tsv explains each code", "example": "pf:force/fc.imp", "url": "https://huggingface.co/datasets/bcv-commons/passage-facts" }
   ],
   "terms": {
     "note": {
@@ -42,7 +43,7 @@
       "refrain": "A recurring line or stanza."
     },
     "entity": { "person": "", "place": "", "group": "", "event": "" },
-    "discourse": { "speaker": "Who speaks.", "quotation": "Quoted speech." }
+    "discourse": { "speaker": "Who speaks.", "addressee": "Who is spoken to.", "quotation": "Quoted speech." }
   },
   "legacyMappings": {
     "make-tanakh inline note kinds": { "T": "gilyon:note/textual or gilyon:note/literal (project-dependent)", "E": "gilyon:note/study", "H": "gilyon:crossref/see-also", "N": "gilyon:note/review or gilyon:note/glossary (project-dependent)" },
