@@ -45,13 +45,13 @@ const mark = (n) => '⁽' + [...String(n)].map((d) => MARKS[Number(d)]).join('')
 // ---------------------------------------------------------------- 1. the chapter's text
 
 /** -> Map verse number -> text, the verse text every bcv-commons tool agrees on. */
-async function chapterText(helloaoId, book, chapter) {
+export async function chapterText(helloaoId, book, chapter) {
   const data = JSON.parse(text(await gilyon.get(`${HELLOAO}/${helloaoId}/${book}/${chapter}.json`)));
   const usj = mergeBookUsj(book, [data]);
   return new Map((extractUsj(usj)[String(chapter)] || []).map((v) => [Number(v.verse), v.text]));
 }
 
-async function chapterFingerprint(verses) {
+export async function chapterFingerprint(verses) {
   const lines = [];
   for (const v of [...verses.keys()].sort((a, b) => a - b)) {
     const tokens = tokenize(verses.get(v));
@@ -65,7 +65,7 @@ async function chapterFingerprint(verses) {
 /** -> {aligned: Map 'chapter:verse' -> {verseKeys, words: Map word key -> [token position]}, message}
  *  The alignment file is named by the fingerprint of the text it was made on. We take the
  *  latest one for the book and use it only if our chapter is that text. */
-async function alignment(iso, name, book, chapter, fingerprint) {
+export async function alignment(iso, name, book, chapter, fingerprint) {
   const folder = `${iso[0]}/${iso}/${name}`;
   const listing = await gilyon.get(`${ALIGN_META}/${folder}/_fingerprints.txt`, true);
   const found = (listing ? text(listing) : '').split('\n').find((ln) => ln.startsWith(book + ' '));
@@ -101,13 +101,13 @@ async function alignment(iso, name, book, chapter, fingerprint) {
 }
 
 /** Base-text verse -> the translation's verse, where the numbering differs. */
-async function verseMap(scheme) {
+export async function verseMap(scheme) {
   if (scheme === 'org') return {};
   const data = await gilyon.get(`${ALIGN}/_index/_versification_${scheme}.json`, true);
   return data ? JSON.parse(text(data)).map : {};
 }
 
-function editionPlace(vmap, book, chapter, verse) {
+export function editionPlace(vmap, book, chapter, verse) {
   const ref = vmap[`${book} ${chapter}:${verse}`];
   if (ref === undefined) return [chapter, verse];
   const [c, v] = ref.split(' ')[1].split(':');
@@ -115,7 +115,7 @@ function editionPlace(vmap, book, chapter, verse) {
 }
 
 /** The chapters of the base text a chapter of the translation draws on (spec §16.5 rule 8). */
-function baseChapters(vmap, book, chapter) {
+export function baseChapters(vmap, book, chapter) {
   const out = new Set([chapter]);
   for (const [spine, edition] of Object.entries(vmap)) {
     if (spine.startsWith(book + ' ') && edition.startsWith(`${book} ${chapter}:`)) out.add(Number(spine.split(' ')[1].split(':')[0]));
@@ -228,7 +228,10 @@ function withMarks(verse, marks) {
 }
 
 // ---------------------------------------------------------------- command line
+// The functions above are also used by speakers_in_edition.mjs; the rest runs only when this file is started.
 
+import { pathToFileURL } from 'node:url';
+if (import.meta.url === pathToFileURL(process.argv[1]).href) {
 const opt = { collection: DEFAULT, anchors: null, language: null, helloao: 'BSB', alignment: 'eng_BSB', iso: 'eng', scheme: 'eng' };
 const positional = [];
 const argv = process.argv.slice(2);
@@ -275,3 +278,4 @@ for (const v of [...verses.keys()].sort((a, b) => a - b)) {
 console.log();
 if (notes.length) console.log(notes.join('\n'));
 for (const line of elsewhere) console.log(`  * ${line}`);
+}

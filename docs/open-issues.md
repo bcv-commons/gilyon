@@ -472,6 +472,14 @@ themselves. Nothing below is decided.
   (`acai` or `gloss`), so a reader can show a gloss differently. The format
   has no member for it. Some glosses are poor labels where the source's
   naming words are odd ('land', 'our', 'are the names his daughters').
+- **Names in other languages.** An application can find a speaker's or
+  hearer's name in the translation it shows, through the words that name
+  them and the alignment (`examples/code/*/speakers_in_edition`): 191 of
+  213 names in Joshua in an Indonesian edition. The rest, and applications
+  without an alignment, would need labels per language. The format has
+  language maps for labels but no way to publish them apart from the
+  annotations, as it does for bodies (§16.2), nor a translation status for
+  a label.
 - **One identity for a speaker in both collections.** The speaker collection
   now also names the speaker by entity code and ACAI identifier, as the
   addressee collection does, where the Entity mentions dataset joins the

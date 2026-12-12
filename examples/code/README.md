@@ -21,7 +21,8 @@ python3 show_in_edition.py JOS 1          # node show_in_edition.mjs JOS 1
 | `list_collections` | Lists the collections in the Gilyon catalogue, all of them or those readable in one language. |
 | `fetch_chapter` | Fetches the annotations of one chapter of a collection: the manifest, then only the files for that chapter, each checked against its SHA-256. |
 | `show_in_edition` | Shows a chapter of a translation with the annotations placed in its text. |
-| `gilyon.py`, `gilyon.mjs` | The shared reader the three scripts use: catalogue, manifest (also in parts), choosing files by their coverage, joining the wording to the anchors. About 150 lines. |
+| `speakers_in_edition` | Lists who speaks to whom in a chapter, with the names as a translation spells them. |
+| `gilyon.py`, `gilyon.mjs` | The shared reader the scripts use: catalogue, manifest (also in parts), choosing files by their coverage, joining the wording to the anchors. About 150 lines. |
 
 ## Annotations in a translation
 
@@ -110,6 +111,41 @@ such.
 - Only the first line of a note is printed, and Markdown is not rendered.
 - Psalms from helloAO have their titles inside verse 1, so their fingerprint
   does not match and their notes fall back to the verse.
+
+## Speakers named in a translation
+
+The speaker and addressee collections give each speaker and hearer an
+English label. They also name the Hebrew words that name the speaker in the
+text, and an entity. `speakers_in_edition` uses those words to find the name
+in the translation being read, through the same alignment, so no list of
+names per language is needed:
+
+```
+$ python3 speakers_in_edition.py JOS 9 --helloao ind_ayt --alignment ind_ayt --iso ind
+JOS 9:7        Orang-orang Israel → Hewi
+JOS 9:8        Hewi → Yosua
+```
+
+The same speeches in German (`deu_l12`): `Israel → Heviter`, `Heviter → Josua`;
+in French (`fra_lsg`): `hommes d’Israël → Héviens`, `Héviens → Josué`.
+
+A name is taken, in this order:
+
+1. for a person or group that has a name: how the translation renders the
+   names of the same entity in the chapter (from the entity mention
+   collection), so a hearer named only by a pronoun ("said to him") is still
+   called by name;
+2. the translation's words for the Hebrew words that name the speaker in
+   this speech ("the officers of the people");
+3. the collection's label in the language asked for (`--language`), else in
+   English, marked as such.
+
+Each line says which of these it used. In the Indonesian edition above, 191
+of the 213 speaker and hearer names in Joshua come from the translation, and
+22 fall back to English: mostly hearers named only by a pronoun that has no
+named entity, whose words the content-word alignment does not cover.
+A list of names per language, kept beside the collection, would cover those
+(open issues §26).
 
 ## Licence
 
