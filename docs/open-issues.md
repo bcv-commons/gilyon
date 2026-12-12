@@ -463,6 +463,23 @@ themselves. Nothing below is decided.
   the dataset's address as `method`, though the conversion itself derived
   nothing. For the ACAI collection the same kind of data was given as
   `authored`. The two should agree.
+- **A label that is a description, not a name.** At a reader's request,
+  every speaker and hearer link in the speaker and addressee collections
+  has an English label: ACAI's name of the entity where it has one,
+  otherwise the MACULA glosses of the words that name the speaker or hearer
+  ('the officers of the people', 'the half of the tribe of Manasseh').
+  Which kind a label is goes in an extension member, `x-labelBasis`
+  (`acai` or `gloss`), so a reader can show a gloss differently. The format
+  has no member for it. Some glosses are poor labels where the source's
+  naming words are odd ('land', 'our', 'are the names his daughters').
+- **One identity for a speaker in both collections.** The speaker collection
+  now also names the speaker by entity code and ACAI identifier, as the
+  addressee collection does, where the Entity mentions dataset joins the
+  speaker layer's character to one entity. Of the 84 speeches with a
+  speaker entity in both, all 84 agree. ACAI's names are added to a
+  collection licensed CC BY 4.0, while ACAI is CC BY-SA 4.0. Names of
+  persons are taken to be facts, not a substantial part of ACAI's data; not
+  checked with anyone.
 - **A fact whose content is a code.** A passage fact is `classifying`, and
   its category is the source's own kind and code (`pf:force/fc.imp`). The
   English meaning is in a table of the source, outside the collection. A

@@ -4,7 +4,7 @@
  "title": {
   "en": "Addressees of the speeches in Joshua"
  },
- "description": "Who each speech in Joshua is said to: the quotations of the bcv-commons Addressees dataset (v0.8) that have a hearer, converted to Gilyon. Each annotation is on the words of one quotation of the Hebrew Bible Speaker Layer (the same words and the same last part of the identifier as in the collection of that layer). `links` name the hearer (`addressee`): the word of the text that names the hearer, where the clause introducing the speech has one, and the hearer's entity code; and the speaker's entity code (`speaker`). `source.basis` says how the hearer was found: `inquit` (the clause that introduces the speech names the hearer), `second_person` (whom the second-person words of the speech refer to), `turn` (a reply to the speech before), `messenger` (the hearer of the messenger's own speech). `source.number` is the hearer's number, `source.relation` the relation of speaker to hearer where the source gives one (`divine_to_human`, `to_group`, `parent_to_child` ...), `source.addressee` the lemma of a hearer that is no entity ('the people'). The source states that nothing was checked by hand. Added in the conversion: the ACAI identifier and English label of an entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity. Not included: quotations without a hearer, the second-person check on its own, and the table of persons. Source: https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+ "description": "Who each speech in Joshua is said to: the quotations of the bcv-commons Addressees dataset (v0.8) that have a hearer, converted to Gilyon. Each annotation is on the words of one quotation of the Hebrew Bible Speaker Layer (the same words and the same last part of the identifier as in the collection of that layer). `links` name the hearer (`addressee`): the word of the text that names the hearer, where the clause introducing the speech has one, and the hearer's entity code; and the speaker's entity code (`speaker`). `source.basis` says how the hearer was found: `inquit` (the clause that introduces the speech names the hearer), `second_person` (whom the second-person words of the speech refer to), `turn` (a reply to the speech before), `messenger` (the hearer of the messenger's own speech). `source.number` is the hearer's number, `source.relation` the relation of speaker to hearer where the source gives one (`divine_to_human`, `to_group`, `parent_to_child` ...), `source.addressee` the lemma of a hearer that is no entity ('the people'). The source states that nothing was checked by hand. Added in the conversion: the ACAI identifier and English label of an entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity; and an English label on every link that has none from ACAI, made from the MACULA glosses: of the words that name the hearer; where those words are a pronoun ('them'), of the lemma the source gives for the hearer ('men'); for an entity without such words, of its most frequent name or noun (in this book, else in the Hebrew Bible). Marked `x-labelBasis`: `gloss` (a description, such as 'the officers of the people') as against `acai` (a name). Not included: quotations without a hearer, the second-person check on its own, and the table of persons. Source: https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
  "license": "CC-BY-SA-4.0",
  "attribution": "Addressees v0.8, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/addressees. Built from MACULA Hebrew (Clear Bible / Biblica, CC BY 4.0), ACAI Biblical Entity Data (Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI) and the bcv-commons speaker layers. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
  "texts": {
@@ -25,7 +25,7 @@
    ],
    "ref": "JOS 1",
    "annotations": 6,
-   "sha256": "482a8b08bd5003eef34b00e3624e306508b88723c337bdca2d9b71e71784bf08"
+   "sha256": "1248ded63f89e7e8c5ff9e7af0256d12c56af156a673c4f5dcaff5eed6f259b5"
   },
   {
    "path": "jos002.gilyon.json",
@@ -35,7 +35,7 @@
    ],
    "ref": "JOS 2",
    "annotations": 8,
-   "sha256": "ad8ae5cbfd0234709c2714ba353d1257d09bac0cb45e47ea12291d9f6853d1c8"
+   "sha256": "6f25dff09cb9646d1fac42fca0ff12c6c90415a9ab152a1cda5a28b45f35b229"
   },
   {
    "path": "jos003.gilyon.json",
@@ -45,7 +45,7 @@
    ],
    "ref": "JOS 3",
    "annotations": 6,
-   "sha256": "cd43c74d8e4e06cc62fb7629fb75cdcd5ad2e11e118167a96822b526061fdafa"
+   "sha256": "8db807a613e451d63708e6f5b978afa613537d47125f4f68263092915a74ff2f"
   },
   {
    "path": "jos004.gilyon.json",
@@ -55,7 +55,7 @@
    ],
    "ref": "JOS 4",
    "annotations": 7,
-   "sha256": "786239944b5ba71d152a547e8fab6da7850440befea1ace4831f9f53d0495eab"
+   "sha256": "c4df422e53aece1a30fd81fe1c528e255b611dac73b8b0b2079634cfff660c43"
   },
   {
    "path": "jos005.gilyon.json",
@@ -65,7 +65,7 @@
    ],
    "ref": "JOS 5",
    "annotations": 6,
-   "sha256": "860fae5d11907036d55c234c8e1574d622bd500c609c93ee475f3e8e6b57f818"
+   "sha256": "ea1f2a54e64c8a8c2f7e702fd2d0937725c8ead70ee96e3f5a6ddc2916671a11"
   },
   {
    "path": "jos006.gilyon.json",
@@ -75,7 +75,7 @@
    ],
    "ref": "JOS 6",
    "annotations": 6,
-   "sha256": "146bc4d6efbd16c8bd284fb21d8acd147ff82e9b7aa975b62c85b40bf0f703f3"
+   "sha256": "e6b7cc084e62ca082c883d4a6a3c8e7ccd5033259daa9b9b697639837dccdfa4"
   },
   {
    "path": "jos007.gilyon.json",
@@ -85,7 +85,7 @@
    ],
    "ref": "JOS 7",
    "annotations": 7,
-   "sha256": "5791bcd9e61721251618675a963f78e84e311e6d1c1db331886bff983a49c509"
+   "sha256": "c6e6f00fd26b71dbf9c68b5816ed4db7de2c05e25c854910eaadabebe6f066d6"
   },
   {
    "path": "jos008.gilyon.json",
@@ -95,7 +95,7 @@
    ],
    "ref": "JOS 8",
    "annotations": 3,
-   "sha256": "ccae0cb39ed11a31a4f2a02df2a7c4aeaa008e4fa29488d3eaf1e031f56f888b"
+   "sha256": "abc50f410eb0754e1f605fec6e58384b512643938d13252e160405cccc780616"
   },
   {
    "path": "jos009.gilyon.json",
@@ -105,7 +105,7 @@
    ],
    "ref": "JOS 9",
    "annotations": 11,
-   "sha256": "5b715c955f582a6a0ecd831620baa1a0947a0de04c2f6a86778f5aa447eaf29b"
+   "sha256": "ab2f680c10d94ec83c52a0e44cfee6f6ffa3c3403bf145f3111a4a684214533f"
   },
   {
    "path": "jos010.gilyon.json",
@@ -115,7 +115,7 @@
    ],
    "ref": "JOS 10",
    "annotations": 5,
-   "sha256": "4e4bc1304425ddb435fdebc90302b7bb96dcd6bca17a555889a3bbfaa3912a06"
+   "sha256": "2d410886a9ec4e7c154d0716a15eb9e5079eb56b85f3d6e132e8046601c16c56"
   },
   {
    "path": "jos011.gilyon.json",
@@ -125,7 +125,7 @@
    ],
    "ref": "JOS 11",
    "annotations": 1,
-   "sha256": "769308cf67fa996f3a48b40bc08c35caced630c276bce4c1be334937a6de8bab"
+   "sha256": "a8f2070a2ae3858c56397c5a14cb80cca1dd34902ecb06bd4603472ff96086d8"
   },
   {
    "path": "jos013.gilyon.json",
@@ -135,7 +135,7 @@
    ],
    "ref": "JOS 13",
    "annotations": 1,
-   "sha256": "747bf47f6d88e08d71cc38606667397760fc6ba3aa77535d533962df81b65d49"
+   "sha256": "8d25ae720a15da6583de512643030e9267843082ea69c460dd93cc82f8199e3c"
   },
   {
    "path": "jos014.gilyon.json",
@@ -145,7 +145,7 @@
    ],
    "ref": "JOS 14",
    "annotations": 1,
-   "sha256": "80c519f5a9b0346ddb1bae2dc44e4539d5573c6a1f0d23e6fbd3d4467145a5c2"
+   "sha256": "43a031b9875d485e33b595aeafbf43773131d8b7ce3595e26b2024bcbaf36043"
   },
   {
    "path": "jos015.gilyon.json",
@@ -155,7 +155,7 @@
    ],
    "ref": "JOS 15",
    "annotations": 2,
-   "sha256": "685482028e753c4f460ce263e95933eb0953561ae89768938505458af4ab935c"
+   "sha256": "4b64f285d1a8f428d44e64d7aa8b5c34b96167c051362be062e6d1eb9bd5d4ae"
   },
   {
    "path": "jos017.gilyon.json",
@@ -165,7 +165,7 @@
    ],
    "ref": "JOS 17",
    "annotations": 4,
-   "sha256": "d96990355f7d8e0fbf5d9d558c20cda8b102409ad836db88f9968c49d9daae18"
+   "sha256": "16624fc827674813a28543db20059f2c5533c970fe69337ac9a270a85baad699"
   },
   {
    "path": "jos018.gilyon.json",
@@ -175,7 +175,7 @@
    ],
    "ref": "JOS 18",
    "annotations": 1,
-   "sha256": "047528eafa0be12aa060c69e39bb5f5547a4248317d7a43f6514806149cc7249"
+   "sha256": "2a720f0cecb1e4d78b655473477facf183fe1a5a618f61a4db5a0cb604aa4b1a"
   },
   {
    "path": "jos020.gilyon.json",
@@ -185,7 +185,7 @@
    ],
    "ref": "JOS 20",
    "annotations": 2,
-   "sha256": "a6e4a4be8149befca0433531352c7cfe873079f142f6310435aee7cc1128a6f0"
+   "sha256": "66d1b574a1cba2555adc777adb5296ca8d9cff3b82cbbe285605d16fb30f2805"
   },
   {
    "path": "jos021.gilyon.json",
@@ -195,7 +195,7 @@
    ],
    "ref": "JOS 21",
    "annotations": 1,
-   "sha256": "616b26880ef411370c71742941785f24bbb5276ba8cfef83d6029538040ae4d9"
+   "sha256": "45baec91d0a6d48520145b748446759b3852c068fa2341a985a20651b767ed5b"
   },
   {
    "path": "jos022.gilyon.json",
@@ -205,7 +205,7 @@
    ],
    "ref": "JOS 22",
    "annotations": 5,
-   "sha256": "f670491937d118f10adf1429efa990290378e6ea7da59da2f308cdb71b7c5abe"
+   "sha256": "db75e43b18cc8d192e31afde2dd272490530f8a492c0fa94c8e942f9f62bb0eb"
   },
   {
    "path": "jos023.gilyon.json",
@@ -215,7 +215,7 @@
    ],
    "ref": "JOS 23",
    "annotations": 1,
-   "sha256": "69cf31d51ec0126da0bdf0c93e7a36e31874b77904efd2a9ec15e906eef2ffd1"
+   "sha256": "b925abc1c6c6327e7c59d3940f1ecd997fbf699a733de87e162748a974ca85ac"
   },
   {
    "path": "jos024.gilyon.json",
@@ -225,7 +225,7 @@
    ],
    "ref": "JOS 24",
    "annotations": 7,
-   "sha256": "7e0247c267662e28ccc9277cd4ffbbab9e0f5c347b4b99acfb18b304ff50a72a"
+   "sha256": "d6178c3b20d414d41adc2af91c37bdb96d59a0ca81638e907c03d4fe53833928"
   }
  ]
 }

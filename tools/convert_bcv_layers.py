@@ -64,6 +64,26 @@ TYPES = {"person": "gilyon:entity/person", "place": "gilyon:entity/place", "grou
 FROM_A_TRANSLATION = {"clear", "layer", "tn", "ult", "bsb"}     # passage-facts sources whose words were found so
 
 
+PRONOUNS = {"i", "me", "you", "he", "him", "she", "her", "it", "we", "us", "they", "them", "to them", "to him",
+            "to her", "to us", "to you", "your", "his", "their", "our", "my", "its"}
+
+
+def gloss_phrase(glosses):
+    """MACULA glosses (`the.officers`, `of.(the)`, `Reubenite[s]`) as one English phrase: dots become spaces,
+    bracketed glosses in round brackets are left out, square brackets are dropped and their words kept."""
+    parts = [re.sub(r"\([^)]*\)", "", g or "").replace(".", " ").replace("[", "").replace("]", "") for g in glosses]
+    phrase = re.sub(r"\s+", " ", " ".join(parts)).strip()
+    return phrase or None
+
+
+def bare(phrase):
+    """A gloss as a label of its own: without a leading `of`, `and`, `to` or a trailing `of`."""
+    if not phrase:
+        return None
+    phrase = re.sub(r"^(?:(?:of|and|to|for|from|with)\s+)+", "", phrase)
+    return re.sub(r"\s+of$", "", phrase) or None
+
+
 def nfc(s):
     return unicodedata.normalize("NFC", s)
 
@@ -80,10 +100,10 @@ class Words:
 
     def __init__(self, path, book):
         self.book, self.tokens, self.order, self.list = book, {}, {}, []
-        for key, ch, v, text, lexeme in sqlite3.connect(path).execute(
-                "select key, ch, v, text, lexeme from tokens where book=? order by key", (book,)):
+        for key, ch, v, text, lexeme, gloss in sqlite3.connect(path).execute(
+                "select key, ch, v, text, lexeme, gloss from tokens where book=? order by key", (book,)):
             if re.fullmatch(r"\d{12}", key) and re.search("[א-ת]", text):
-                t = dict(id="o" + key, ch=ch, v=v, text=nfc(text), lexeme=lexeme)
+                t = dict(id="o" + key, ch=ch, v=v, text=nfc(text), lexeme=lexeme, gloss=gloss or "")
                 self.order[t["id"]] = len(self.list)
                 self.tokens[t["id"]] = t
                 self.list.append(t)
@@ -118,6 +138,20 @@ class Words:
             return None
         ts = sorted({"o" + k: self.tokens["o" + k] for k in keys}.values(), key=lambda t: self.order[t["id"]])
         return dict(type="Words", ref=self.ref(ts), words=[t["id"] for t in ts], **self.hints(ts))
+
+    def english(self, keys):
+        """An English phrase for the words that name someone (bare keys): the MACULA glosses of the words from the
+        first to the last, so that the `of` and `and` between them are kept, or of these words alone where they
+        lie far apart. None if there is none."""
+        ts = sorted((self.tokens["o" + k] for k in keys if "o" + k in self.tokens), key=lambda t: self.order[t["id"]])
+        if not ts:
+            return None
+        whole = self.list[self.order[ts[0]["id"]]:self.order[ts[-1]["id"]] + 1]
+        return gloss_phrase(t["gloss"] for t in (whole if len(whole) <= 2 * len(ts) + 4 else ts))
+
+    def pronoun(self, keys):
+        """True where the words are only pronouns or pronoun suffixes (`them`, `him` ...)."""
+        return all(gloss_phrase([self.tokens["o" + k]["gloss"]]) in PRONOUNS for k in keys if "o" + k in self.tokens)
 
     def verse(self, key):
         return f"{self.book} {int(key[2:5])}:{int(key[5:8])}"
@@ -209,15 +243,51 @@ def acai_names(acai, mentions, book_prefix):
     return {code: (e, label.get(e)) for code, e in one.items() if back[e] == 1}
 
 
-def entity_link(rel, code, names, lemma=None):
-    """Links for one entity: its code, and its ACAI identifier where known."""
+class English:
+    """English words for entities and lemmas, from the MACULA glosses of the whole Hebrew Bible, for a label
+    where ACAI gives none."""
+
+    def __init__(self, path, mentions, book_prefix):
+        db = sqlite3.connect(path)
+        gloss = dict(db.execute("select key, gloss from tokens"))
+        here, anywhere = defaultdict(Counter), defaultdict(Counter)
+        for m in mentions:                                    # the gloss each entity's names and nouns have
+            g = m["kind"] == "explicit" and bare(gloss_phrase([gloss.get(m["key"])]))
+            if g and g.lower() not in PRONOUNS:
+                (here if m["key"].startswith(book_prefix) else anywhere)[m["entity"]][g] += 1
+        self.entity = {c: n.most_common(1)[0][0] for c, n in anywhere.items()}
+        self.entity.update({c: n.most_common(1)[0][0] for c, n in here.items()})     # the book's own first
+        self.lexeme = {}
+        for lexeme, g, n in db.execute("select lexeme, gloss, count(*) from tokens where lexeme != '' "
+                                       "group by lexeme, gloss order by lexeme, count(*) desc"):
+            g = bare(gloss_phrase([g]))
+            if g and lexeme not in self.lexeme and g.lower() not in PRONOUNS:
+                self.lexeme[lexeme] = g
+
+
+def english_label(link, en, basis):
+    """Add an English label to a link, and say what it is: `acai` (ACAI's name of the entity) or `gloss` (the
+    MACULA glosses of the words that name it, a description rather than a name)."""
+    if en:
+        link["label"] = {**link.get("label", {}), "en": en}
+        link["x-labelBasis"] = basis
+    return link
+
+
+def entity_link(rel, code, names, lemma=None, gloss=None):
+    """Links for one entity: its code, and its ACAI identifier where known. Both have an English label: ACAI's
+    name where the entity has an ACAI identifier, otherwise `gloss` (the glosses of words that name it)."""
     link = {"rel": rel, "entity": "bcv-entity:" + code}
     if lemma:
         link["label"] = lemma
+    if code in names and names[code][1]:
+        english_label(link, names[code][1], "acai")
+    else:
+        english_label(link, gloss, "gloss")
     links = [link]
     if code in names:
         e, en = names[code]
-        links.append({"rel": rel, "entity": e, **({"label": {"en": en}} if en else {})})
+        links.append(english_label({"rel": rel, "entity": e}, en, "acai"))
     return links
 
 
@@ -238,25 +308,47 @@ def speakers(a):
     home, method = BASE + a.name, HF + "hebrew-speaker-layer"
     url = f"{method}/tree/{a.revision}"
     rows = [r for r in tsv(Path(a.source) / "quotations.tsv") if r["first"].startswith(prefix)]
+    names, entity_of, glosses = {}, {}, {}
+    if a.mentions:                                            # speaker -> entity code -> ACAI, as in `addressees`
+        mentions = parquet(Path(a.mentions) / "data" / "mentions.parquet")
+        names = acai_names(a.acai, mentions, prefix)
+        glosses = English(a.words, mentions, prefix).entity
+        joined = defaultdict(set)
+        for e in parquet(Path(a.mentions) / "data" / "entities.parquet"):
+            for c in e["characters"] or ():
+                joined[c].add(e["entity"])
+        entity_of = {c: next(iter(es)) for c, es in joined.items() if len(es) == 1}
     out, lost, named, far = [], [], 0, 0
+    labelled = Counter()
     for r in rows:
         ann = {"id": f"{home}/a/{r['id']}", "motivation": "classifying", "category": ["gilyon:discourse/quotation"],
                "target": target(words, words.span(r["first"], r["last"]), "derived", method, r["first"], lost)}
         links = []
         name = {"hbo": nfc(r["speaker"])} if r["speaker"] else None
         refs = r["speaker_ref"].split()
+        said = words.english(refs) if refs else None          # the glosses of the words naming the speaker here
         if refs:
             sel = words.these(refs)
             if sel:
-                links.append({"rel": "speaker", "target": target(words, sel, "authored"),
-                              **({"label": name} if name else {})})
+                links.append(english_label({"rel": "speaker", "target": target(words, sel, "authored"),
+                                            **({"label": name} if name else {})}, said, "gloss"))
                 named += 1
             else:
                 far += 1
+        code = entity_of.get(r["speaker_id"])
         if r["speaker_id"]:
             proper = {"hbo": nfc(r["speaker_name"])} if r["speaker_name"] else name
-            links.append({"rel": "speaker", "entity": "bcv-speaker:" + r["speaker_id"],
-                          **({"label": proper} if proper else {})})
+            link = {"rel": "speaker", "entity": "bcv-speaker:" + r["speaker_id"], **({"label": proper} if proper else {})}
+            if code in names and names[code][1]:
+                english_label(link, names[code][1], "acai")
+            else:
+                english_label(link, said or glosses.get(code), "gloss")
+            links.append(link)
+        if code:
+            links += entity_link("speaker", code, names, None, said or glosses.get(code))
+        if links:
+            labelled["acai" if any(l.get("x-labelBasis") == "acai" for l in links) else
+                     "gloss" if any("en" in l.get("label", {}) for l in links) else "none"] += 1
         if links:
             ann["links"] = links
         src = {"quotation": r["id"], "level": int(r["level"]), "found": r["basis"]}
@@ -276,7 +368,9 @@ def speakers(a):
         f"({a.version}), converted to Gilyon. Each annotation is one quotation, on the Hebrew words from its first "
         "to its last, by the source's own MACULA identifiers. The speaker is in `links`: the words of the text "
         "that name the speaker (a link to those words, with the Hebrew lemmas as its label), and the speaker "
-        "layer's identifier of the person or group, the same in every quotation they speak. A quotation inside "
+        "layer's identifier of the person or group, the same in every quotation they speak; where the "
+        "Entity mentions dataset joins that identifier to one entity, also the entity's code (`bcv-entity:`, as "
+        "in the collections of addressees and entity mentions) and its ACAI identifier where known. A quotation inside "
         "another has `source.level` 2 or more and names the quotation around it in `source.parent`; the last part "
         "of that annotation's identifier is the same value. `source.found` says how the source found the "
         "quotation, `source.speakerBasis` where the speaker's name comes from (`inquit`: the clause that "
@@ -285,7 +379,10 @@ def speakers(a):
         "the source starts from the quotation marks of English translations, carried to the Hebrew words through "
         "a word alignment (MACULA Quotation and Speaker Data), and then moves the edges to the Hebrew clauses, "
         "adds quotations inside quotations and applies corrections; no person has confirmed the spans. Changes "
-        "from the original: the source's other tables (clause segments, corrections, review rows, parallels) are "
+        "from the original: English labels are added (`label.en`) and marked by `x-labelBasis`: `acai` for the "
+        "name ACAI gives the entity, `gloss` for the MACULA glosses of the words that name the speaker (a "
+        "description, such as 'the officers of the people', not a name); the entity code and ACAI identifier "
+        "are added as said; the source's other tables (clause segments, corrections, review rows, parallels) are "
         "not included; a link to the speaker's words is left out where those words are in another book. "
         "Source: " + url)
     attribution = (f"Hebrew Bible Speaker Layer {a.version}, bcv-commons, CC BY 4.0, {method}. It builds on MACULA "
@@ -295,7 +392,8 @@ def speakers(a):
     write(a, a.name, "Speakers and quotations", description, "CC-BY-4.0", attribution,
           {"title": "Hebrew Bible Speaker Layer " + a.version, "url": url, "date": a.source_date},
           f"; {named} with the words that name the speaker, {far} with those words in another book, "
-          f"{len(lost)} on a word the pinned text lacks", out)
+          f"{len(lost)} on a word the pinned text lacks; English speaker label " +
+          ", ".join(f"{k}: {v}" for k, v in sorted(labelled.items())), out)
 
 
 def addressees(a):
@@ -307,6 +405,8 @@ def addressees(a):
     mentions = parquet(Path(a.mentions) / "data" / "mentions.parquet")
     lemmas = {e["entity"]: lemma_label(e["lemmas"]) for e in parquet(Path(a.mentions) / "data" / "entities.parquet")}
     names = acai_names(a.acai, mentions, prefix)
+    english = English(a.words, mentions, prefix)
+    glosses = english.entity
     out, lost, stats = [], [], Counter()
     for r in parquet(Path(a.source) / "data" / "quotations.parquet"):
         if r["corpus"] != "hbo" or not r["first"].startswith(prefix) or not r["addressee"]:
@@ -315,8 +415,15 @@ def addressees(a):
             sys.exit(f"quotation {r['quote']} is not in the speaker layer given")
         links = []
         hearer_words = words.these(r["addressee_words"].split()) if r["addressee_words"] else None
+        keys = r["addressee_words"].split()
+        heard = words.english(keys) if hearer_words else None
+        if heard and words.pronoun(keys):                      # 'them': say whom, from the source's lemma or entity
+            lemma = r["addressee"][len("lemma:"):] if r["addressee"].startswith("lemma:") else None
+            heard = (english.lexeme.get(lemma) if lemma else None) or \
+                (names[r["addressee"]][1] if r["addressee"] in names else glosses.get(r["addressee"])) or heard
         if hearer_words:
-            links.append({"rel": "addressee", "target": target(words, hearer_words, "authored")})
+            links.append(english_label({"rel": "addressee", "target": target(words, hearer_words, "authored")},
+                                       heard, "gloss" if not (r["addressee"] in names and heard == names[r["addressee"]][1]) else "acai"))
         src = {"quotation": r["quote"], "basis": r["basis"]}
         if r["addressee"].startswith("lemma:"):
             src["addressee"] = r["addressee"]
@@ -324,10 +431,11 @@ def addressees(a):
             if not hearer_words:
                 continue
         else:
-            links += entity_link("addressee", r["addressee"], names, lemmas.get(r["addressee"]))
+            links += entity_link("addressee", r["addressee"], names, lemmas.get(r["addressee"]),
+                                 heard or glosses.get(r["addressee"]))
             stats["an entity"] += 1
         if r["speaker"]:
-            links += entity_link("speaker", r["speaker"], names, lemmas.get(r["speaker"]))
+            links += entity_link("speaker", r["speaker"], names, lemmas.get(r["speaker"]), glosses.get(r["speaker"]))
         for k, col in (("number", "number"), ("numberBasis", "number_basis"), ("relation", "relation"),
                        ("around", "around")):
             if r[col]:
@@ -349,7 +457,12 @@ def addressees(a):
         "where the source gives one (`divine_to_human`, `to_group`, `parent_to_child` ...), `source.addressee` "
         "the lemma of a hearer that is no entity ('the people'). The source states that nothing was checked by "
         "hand. Added in the conversion: the ACAI identifier and English label of an entity, where the words the "
-        "source and the ACAI collection of this catalogue share point to one ACAI entity. Not included: "
+        "source and the ACAI collection of this catalogue share point to one ACAI entity; and an English label "
+        "on every link that has none from ACAI, made from the MACULA glosses: of the words that name the hearer; "
+        "where those words are a pronoun ('them'), of the lemma the source gives for the hearer ('men'); for an "
+        "entity without such words, of its most frequent name or noun (in this book, else in the Hebrew Bible). Marked "
+        "`x-labelBasis`: `gloss` (a description, such as 'the officers of the people') as against `acai` (a name). "
+        "Not included: "
         "quotations without a hearer, the second-person check on its own, and the table of persons. Source: " + url)
     attribution = (f"Addressees {a.version}, bcv-commons, CC BY-SA 4.0, {HF}addressees. Built from {MACULA}, ACAI "
                    "Biblical Entity Data (Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI) and the "
@@ -530,8 +643,8 @@ def main():
     ap.add_argument("--out", required=True)
     ap.add_argument("--name", help="folder name of the collection (default: by kind)")
     ap.add_argument("--quotations", help="addressees: quotations.tsv of the speaker layer")
-    ap.add_argument("--mentions", help="addressees: folder of the entity-mentions dataset")
-    ap.add_argument("--acai", help="addressees, entities: folder of the ACAI collection")
+    ap.add_argument("--mentions", help="addressees, speakers: folder of the entity-mentions dataset")
+    ap.add_argument("--acai", help="addressees, entities, speakers: folder of the ACAI collection")
     ap.add_argument("--notes", help="facts: folder of the Translation Notes collection")
     ap.add_argument("--notes-name", default="eng_tn")
     ap.add_argument("--speakers", default="speakers", help="facts: folder name of the speaker collection")

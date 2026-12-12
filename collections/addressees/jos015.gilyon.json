@@ -5,7 +5,7 @@
  "bodies": "separate",
  "meta": {
   "title": "Addressees of the speeches in JOS 15",
-  "description": "Who each speech in Joshua is said to: the quotations of the bcv-commons Addressees dataset (v0.8) that have a hearer, converted to Gilyon. Each annotation is on the words of one quotation of the Hebrew Bible Speaker Layer (the same words and the same last part of the identifier as in the collection of that layer). `links` name the hearer (`addressee`): the word of the text that names the hearer, where the clause introducing the speech has one, and the hearer's entity code; and the speaker's entity code (`speaker`). `source.basis` says how the hearer was found: `inquit` (the clause that introduces the speech names the hearer), `second_person` (whom the second-person words of the speech refer to), `turn` (a reply to the speech before), `messenger` (the hearer of the messenger's own speech). `source.number` is the hearer's number, `source.relation` the relation of speaker to hearer where the source gives one (`divine_to_human`, `to_group`, `parent_to_child` ...), `source.addressee` the lemma of a hearer that is no entity ('the people'). The source states that nothing was checked by hand. Added in the conversion: the ACAI identifier and English label of an entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity. Not included: quotations without a hearer, the second-person check on its own, and the table of persons. Source: https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+  "description": "Who each speech in Joshua is said to: the quotations of the bcv-commons Addressees dataset (v0.8) that have a hearer, converted to Gilyon. Each annotation is on the words of one quotation of the Hebrew Bible Speaker Layer (the same words and the same last part of the identifier as in the collection of that layer). `links` name the hearer (`addressee`): the word of the text that names the hearer, where the clause introducing the speech has one, and the hearer's entity code; and the speaker's entity code (`speaker`). `source.basis` says how the hearer was found: `inquit` (the clause that introduces the speech names the hearer), `second_person` (whom the second-person words of the speech refer to), `turn` (a reply to the speech before), `messenger` (the hearer of the messenger's own speech). `source.number` is the hearer's number, `source.relation` the relation of speaker to hearer where the source gives one (`divine_to_human`, `to_group`, `parent_to_child` ...), `source.addressee` the lemma of a hearer that is no entity ('the people'). The source states that nothing was checked by hand. Added in the conversion: the ACAI identifier and English label of an entity, where the words the source and the ACAI collection of this catalogue share point to one ACAI entity; and an English label on every link that has none from ACAI, made from the MACULA glosses: of the words that name the hearer; where those words are a pronoun ('them'), of the lemma the source gives for the hearer ('men'); for an entity without such words, of its most frequent name or noun (in this book, else in the Hebrew Bible). Marked `x-labelBasis`: `gloss` (a description, such as 'the officers of the people') as against `acai` (a name). Not included: quotations without a hearer, the second-person check on its own, and the table of persons. Source: https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
   "license": "CC-BY-SA-4.0",
   "attribution": "Addressees v0.8, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/addressees. Built from MACULA Hebrew (Clear Bible / Biblica, CC BY 4.0), ACAI Biblical Entity Data (Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI) and the bcv-commons speaker layers. Converted to Gilyon by the bcv-commons team; changes are listed in the description.",
   "status": "draft",
@@ -83,29 +83,43 @@
       "anchoring": {
        "status": "authored"
       }
-     }
+     },
+     "label": {
+      "en": "Achsah"
+     },
+     "x-labelBasis": "acai"
     },
     {
      "rel": "addressee",
-     "entity": "bcv-entity:e5435af6262"
+     "entity": "bcv-entity:e5435af6262",
+     "label": {
+      "en": "Achsah"
+     },
+     "x-labelBasis": "acai"
     },
     {
      "rel": "addressee",
      "entity": "acai:person:Achsah",
      "label": {
       "en": "Achsah"
-     }
+     },
+     "x-labelBasis": "acai"
     },
     {
      "rel": "speaker",
-     "entity": "bcv-entity:e8eb39a349e"
+     "entity": "bcv-entity:e8eb39a349e",
+     "label": {
+      "en": "Caleb"
+     },
+     "x-labelBasis": "acai"
     },
     {
      "rel": "speaker",
      "entity": "acai:person:Caleb",
      "label": {
       "en": "Caleb"
-     }
+     },
+     "x-labelBasis": "acai"
     }
    ],
    "source": {
@@ -146,25 +160,35 @@
    "links": [
     {
      "rel": "addressee",
-     "entity": "bcv-entity:e8eb39a349e"
+     "entity": "bcv-entity:e8eb39a349e",
+     "label": {
+      "en": "Caleb"
+     },
+     "x-labelBasis": "acai"
     },
     {
      "rel": "addressee",
      "entity": "acai:person:Caleb",
      "label": {
       "en": "Caleb"
-     }
+     },
+     "x-labelBasis": "acai"
     },
     {
      "rel": "speaker",
-     "entity": "bcv-entity:e5435af6262"
+     "entity": "bcv-entity:e5435af6262",
+     "label": {
+      "en": "Achsah"
+     },
+     "x-labelBasis": "acai"
     },
     {
      "rel": "speaker",
      "entity": "acai:person:Achsah",
      "label": {
       "en": "Achsah"
-     }
+     },
+     "x-labelBasis": "acai"
     }
    ],
    "source": {
