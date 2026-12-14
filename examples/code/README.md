@@ -152,8 +152,12 @@ words the content-word alignment does not cover. These renderings are in
 lower case (`gemeinde` in German). Three have no name: entities the book
 never names (open issues §27).
 
-`--speakers bcv:speakers` reads the speaker layer itself from Hugging Face,
-for any book of the Hebrew Bible (`adapters/js/bcv.mjs`, JavaScript only).
+`--bcv` reads the three bcv-commons datasets themselves from Hugging Face
+instead of the Joshua collections, for any book of the Hebrew Bible
+(`adapters/js/bcv.mjs`, JavaScript only; `--speakers bcv:speakers` and so on
+one at a time). Without the collections' marks of a named person, a name
+then comes from the words that name them in the speech more often than from
+the entity's names in the chapter.
 
 ## Licence
 

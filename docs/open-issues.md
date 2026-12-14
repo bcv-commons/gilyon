@@ -574,6 +574,11 @@ in the application, and an anchor table gives some of them word anchors
   language (bcv-commons/lexeme-alignments, in lower case). Three are
   entities the book never names. Searching the rest of the book for the
   entity's name would find none of the 22.
+- **A hearer that is a verb.** The Addressees dataset gives the hearer of
+  Ruth 1:20 as `lemma:1949`, the verb of "the whole town was stirred", not
+  a noun for the women spoken to. A reader that names such a hearer by the
+  lemma shows the verb ('gempar' in Indonesian). Not yet reported to the
+  dataset's maintainers.
 
 ## 28. Not yet verified
 

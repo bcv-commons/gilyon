@@ -154,7 +154,8 @@ const ISO3 = { en: 'eng', ar: 'arb', fr: 'fra', hi: 'hin', id: 'ind', pt: 'por',
 
 /** A collection named 'aquifer:<Resource>' or 'aquifer:<Resource>@<revision>' is read from Bible
  *  Aquifer and converted in memory (adapters/js/aquifer.mjs); 'bcv:<dataset>' or
- *  'bcv:<dataset>@<revision>' is read from a bcv-commons dataset on Hugging Face (adapters/js/bcv.mjs);
+ *  'bcv:<dataset>@<revision>' (speakers, addressees, entities) is read from bcv-commons datasets on
+ *  Hugging Face (adapters/js/bcv.mjs; the revision is that of the dataset's own repository);
  *  any other name is a manifest address.
  *  `anchors`: with aquifer:, the manifest address of an anchor table for it, if there is one.
  *  -> {manifestUrl, read}: what chapter() takes as its first and last argument. */
@@ -162,7 +163,8 @@ export async function adapted(name, book, language = null, anchors = null) {
   const b = /^bcv:([a-z]+)(?:@([\w.-]+))?$/.exec(name);
   if (b) {
     const bcv = await import('../../../adapters/js/bcv.mjs');
-    const collection = await bcv.load({ dataset: b[1], book, revision: b[2] || 'main' });
+    const collection = await bcv.load({ dataset: b[1], book,
+      revisions: b[2] ? { [bcv.DATASETS[b[1]]?.repository]: b[2] } : {} });
     return { manifestUrl: collection.manifestUrl, read: bcv.reader(collection, getJson), report: collection.report };
   }
   const m = /^aquifer:([A-Za-z0-9]+)(?:@([\w.-]+))?$/.exec(name);

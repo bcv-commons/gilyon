@@ -14,7 +14,7 @@ the adapter is changed here, and an application takes the new version.
 | Adapter | Reads | Gives |
 |---|---|---|
 | [`js/aquifer.mjs`](js/aquifer.mjs) | The resources of [Bible Aquifer](https://github.com/BibleAquifer) that are ordered by Bible passage (study notes, translation notes), one JSON file per language and book | One annotation per note, at its verses, with the wording of each language asked for |
-| [`js/bcv.mjs`](js/bcv.mjs) | A bcv-commons dataset on Hugging Face (so far the Hebrew Bible Speaker Layer, `quotations.tsv`), any book of the Hebrew Bible | One annotation per quotation, on its Hebrew words, with the speaker by the words that name them and by the layer's identifier |
+| [`js/bcv.mjs`](js/bcv.mjs) | The bcv-commons datasets Hebrew Bible Speaker Layer, Addressees and Entity mentions on Hugging Face, any book of the Hebrew Bible | Speeches with their speakers, the hearers of speeches, and the entity each word refers to, on the Hebrew words |
 
 ## Use
 
@@ -85,36 +85,37 @@ address is an argument, not part of the adapter.
 ```js
 import { load } from './adapters/js/bcv.mjs';
 
-const collection = await load({ dataset: 'speakers', book: 'GEN' });
+const speakers = await load({ dataset: 'speakers', book: 'GEN' });
+const hearers = await load({ dataset: 'addressees', book: 'GEN' });
+const mentions = await load({ dataset: 'entities', book: 'GEN' });
 ```
 
-The adapter reads the dataset's file from Hugging Face (`revision`: `main`,
-or a commit) and gives one annotation per quotation, as the converted
-`speakers` collection of Joshua in `collections/` has them, with fewer
-links. A selector has no `check` or `lexemes` hints (they need the word
-table; the specification makes them optional), and a span of more than one
-word is always a `Range`. The identifiers are
-`https://gilyon.org/adapted/bcv/hebrew-speaker-layer/a/<quotation id>`.
+| `dataset` | Reads from Hugging Face | Gives, per book |
+|---|---|---|
+| `speakers` | `hebrew-speaker-layer/quotations.tsv` (whole Bible, 0.9 MB); `addressees/data/quotations/<BOOK>.jsonl` for the speaker's entity code | One annotation per quotation, on its Hebrew words, with the speaker by the words that name them, the layer's identifier and the entity code |
+| `addressees` | `addressees/data/quotations/<BOOK>.jsonl`; `quotations.tsv` for the last word of each speech; `entity-mentions/data/entities.jsonl` (0.9 MB) for Hebrew lemmas | One annotation per speech that has a hearer, with the hearer and the speaker |
+| `entities` | `entity-mentions/data/mentions/<BOOK>.jsonl` (0.4 MB for Joshua); `data/entities.jsonl` | One annotation per word and the entity it refers to |
+
+`revisions` (`{ 'entity-mentions': '<commit>' }`) pins what is read; the
+default is `main`. For Joshua the adapter gives the same annotations and
+links as `tools/convert_bcv_layers.py` on the same revisions, with three
+differences: a selector has no `check` or `lexemes` hints (they need the
+word table; the specification makes them optional), a span of more than one
+word is always a `Range`, and nothing in English or from ACAI is added. The
+identifiers are `https://gilyon.org/adapted/bcv/<repository>/a/<id>`.
 
 The datasets carry no English, on purpose, and neither does the adapter. A
-speaker is named by the Hebrew words that name them (labelled with their
-Hebrew lemmas) and by the speaker layer's identifier. A reader finds the
-name in the translation it shows, through that translation's word
-alignment: see `speakers_in_edition` in `examples/code/`. The links to
-entity codes that the Joshua collection has need the Entity mentions
-dataset.
+person is named by the Hebrew words that name them, by the datasets'
+neutral entity code and by a Hebrew lemma. A reader finds the name in the
+translation it shows, through that translation's word alignment: see
+`speakers_in_edition` in `examples/code/`.
 
 Try it (from `examples/code/js`):
 
 ```
-node speakers_in_edition.mjs GEN 3 --speakers bcv:speakers
-node fetch_chapter.mjs RUT 1 bcv:speakers
+node speakers_in_edition.mjs RUT 1 --helloao ind_ayt --alignment ind_ayt --iso ind --bcv
+node fetch_chapter.mjs GEN 3 bcv:addressees
 ```
-
-The Addressees and Entity mentions datasets are published as Parquet only,
-which a page cannot read without a library. The adapter will read them
-once they are also published as one JSON Lines file per book (asked of
-their maintainers on 2026-12-14).
 
 ## What an adapter must do
 

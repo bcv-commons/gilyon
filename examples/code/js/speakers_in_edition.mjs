@@ -25,8 +25,9 @@
 //
 // Options: --helloao, --alignment, --iso, --scheme as in show_in_edition.mjs (default: the
 // Berean Standard Bible); --language TAG for labels where the translation gives no name;
-// --speakers, --addressees, --mentions to read the collections from other addresses. --speakers bcv:speakers
-// reads the bcv-commons speaker layer itself, for any book of the Hebrew Bible (adapters/js/bcv.mjs).
+// --speakers, --addressees, --mentions to read the collections from other addresses. bcv:speakers,
+// bcv:addressees and bcv:entities read the bcv-commons datasets themselves, for any book of the Hebrew
+// Bible (adapters/js/bcv.mjs); --bcv sets all three.
 import { tokenizeWritten } from './verse_text/tokenize_written.js';
 import * as gilyon from './gilyon.mjs';
 import { alignment, baseChapters, chapterFingerprint, chapterText, editionPlace, verseMap } from './show_in_edition.mjs';
@@ -146,9 +147,11 @@ const opt = { helloao: 'BSB', alignment: 'eng_BSB', iso: 'eng', scheme: 'eng', l
 const positional = [];
 const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) {
-  if (argv[i].startsWith('--')) opt[argv[i].slice(2)] = argv[++i];
+  if (argv[i] === '--bcv') opt.bcv = true;
+  else if (argv[i].startsWith('--')) opt[argv[i].slice(2)] = argv[++i];
   else positional.push(argv[i]);
 }
+if ('bcv' in opt) Object.assign(opt, { speakers: 'bcv:speakers', addressees: 'bcv:addressees', mentions: 'bcv:entities' });
 if (positional.length < 2) {
   console.error('usage: speakers_in_edition.mjs <BOOK> <chapter> [--helloao ID] [--alignment NAME] [--iso CODE] [--scheme NAME] [--language TAG]');
   process.exit(1);
@@ -159,10 +162,11 @@ const verses = await chapterText(opt.helloao, book, chapter);
 const { aligned, message } = await alignment(opt.iso, opt.alignment, book, chapter, await chapterFingerprint(verses));
 const vmap = await verseMap(opt.scheme);
 const chapters = baseChapters(vmap, book, chapter);
-const spoken = await gilyon.adapted(opt.speakers, book);     // a manifest, or bcv:speakers
-const { annotations: speeches } = await gilyon.chapter(spoken.manifestUrl, book, chapters, null, spoken.read);
-const { annotations: heard } = await gilyon.chapter(opt.addressees, book, chapters);
-const { annotations: named } = await gilyon.chapter(opt.mentions, book, chapters);
+const read = async (name) => {                                // a manifest, or bcv:speakers, bcv:addressees, bcv:entities
+  const c = await gilyon.adapted(name, book);
+  return (await gilyon.chapter(c.manifestUrl, book, chapters, null, c.read)).annotations;
+};
+const [speeches, heard, named] = await Promise.all([read(opt.speakers), read(opt.addressees), read(opt.mentions)]);
 const hearers = new Map(heard.map((ann) => [ann.source.quotation, { links: ann.links, noun: ann.source.addressee }]));
 const mentions = new Map();                                   // entity -> the words that name it (not pronouns)
 for (const ann of named) {
