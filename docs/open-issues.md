@@ -570,9 +570,10 @@ in the application, and an anchor table gives some of them word anchors
   in an Indonesian translation, 191 of 213 names come from the translation.
   Of the other 22, 19 are hearers that are common nouns or pronouns ('them',
   'the men') whose words the alignment does not render; the example then
-  shows the Hebrew word, often a bare pronoun suffix. Three are entities the
-  book never names. Searching the rest of the book for the entity's name
-  would find none of the 22.
+  shows the commonest rendering of the Hebrew noun in the Bibles of that
+  language (bcv-commons/lexeme-alignments, in lower case). Three are
+  entities the book never names. Searching the rest of the book for the
+  entity's name would find none of the 22.
 
 ## 28. Not yet verified
 

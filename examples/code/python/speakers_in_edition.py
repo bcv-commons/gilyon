@@ -12,8 +12,12 @@ calls them (Yosua, Josua, Josué ...):
   2. for a named person or group: how the translation renders the names of the
      same entity in the chapter (entity mention collection), so that a speaker
      or hearer named only by a pronoun ('to him') is still called by name;
-  3. otherwise a label of the collection in the language asked for, or the
-     Hebrew word, marked as such. No English is used unless asked for.
+  3. otherwise a label of the collection in the language asked for;
+  4. otherwise the commonest rendering of the Hebrew lexeme in the Bibles of the
+     translation's language (bcv-commons/lexeme-alignments, `iso=<iso>/top.json`):
+     for a hearer that is a common noun, the noun the Addressees dataset names
+     ('the men'), else the lexemes of the words that name them;
+  5. otherwise the Hebrew word, marked as such. No English is used unless asked for.
 
 Usage:
     python3 speakers_in_edition.py <BOOK> <chapter> [options]
@@ -32,6 +36,26 @@ import show_in_edition as edition
 from show_in_edition import tokenize_written
 
 COLLECTIONS = "https://gilyon.org/collections/"
+GLOSSES = "https://huggingface.co/datasets/bcv-commons/lexeme-alignments/resolve/main/iso={}/top.json"
+
+
+def lexeme_glosses(iso):
+    """Lexeme ('hbo:0376') -> the commonest rendering in the Bibles of this language; empty if there are none."""
+    try:
+        return {lx: r[0][0] for lx, r in gilyon.get_json(GLOSSES.format(iso))["lexemes"].items() if r}
+    except Exception:                                      # no table for this language
+        return {}
+
+
+def gloss(lexemes, glosses):
+    """The renderings of these lexemes, joined; None where one has none."""
+    out = []
+    for lx in lexemes:
+        if lx not in glosses:
+            return None
+        if glosses[lx] not in out:
+            out.append(glosses[lx])
+    return " ".join(out) or None
 
 
 def rendered(word_ids, aligned, verses, vmap, book):
@@ -71,17 +95,14 @@ def token_spans(text):
 
 
 def label(link, language):
-    """The collection's own label: in the language asked for, else in Hebrew. -> (text, basis) or None."""
+    """The collection's own label in the language asked for. -> (text, basis) or None."""
     labels = link.get("label", {})
     if language and language in labels:
         return labels[language], "label"
-    for tag in ("hbo", "arc"):
-        if tag in labels:
-            return labels[tag], "Hebrew"
     return None
 
 
-def name(links, rel, mentions, aligned, verses, vmap, book, language):
+def name(links, rel, mentions, aligned, verses, vmap, book, language, glosses, noun=None):
     """-> (name, where it comes from) for the speaker or hearer of one speech."""
     links = [ln for ln in links if ln["rel"] == rel]
     words = next((ln for ln in links if ln.get("target", {}).get("selector", {}).get("type") == "Words"), None)
@@ -98,6 +119,19 @@ def name(links, rel, mentions, aligned, verses, vmap, book, language):
         found = label(ln, language)
         if found:
             return found
+    candidates = []
+    if noun and noun[6:10].isdigit():                                  # 'lemma:0376': the noun the hearer is
+        candidates.append([f"hbo:{noun[6:]}"])
+    if words:
+        candidates.append(list(words["target"]["selector"].get("lexemes", {}).values()))
+    for lexemes in candidates:
+        found = lexemes and gloss(lexemes, glosses)
+        if found:
+            return found, "commonest rendering of the Hebrew word in this language"
+    for ln in links:
+        for tag in ("hbo", "arc"):
+            if tag in ln.get("label", {}):
+                return ln["label"][tag], "Hebrew"
     if words and words["target"]["selector"].get("check"):            # the Hebrew words themselves
         return " ".join(words["target"]["selector"]["check"].values()), "Hebrew"
     return "?", "no name"
@@ -124,7 +158,8 @@ def main():
     _, speeches = gilyon.chapter(a.speakers, a.book, chapters)
     _, heard = gilyon.chapter(a.addressees, a.book, chapters)
     _, named = gilyon.chapter(a.mentions, a.book, chapters)
-    hearers = {ann["source"]["quotation"]: ann["links"] for ann in heard}
+    hearers = {ann["source"]["quotation"]: (ann["links"], ann["source"].get("addressee")) for ann in heard}
+    glosses = lexeme_glosses(a.iso)
     mentions = {}                                          # entity -> the words that name it (not pronouns)
     for ann in named:
         if ann.get("source", {}).get("kind") == "explicit":
@@ -137,9 +172,9 @@ def main():
     sources = Counter()
     for ann in speeches:
         q = ann["source"]["quotation"]
-        args = (mentions, aligned, verses, vmap, a.book, a.language)
+        args = (mentions, aligned, verses, vmap, a.book, a.language, glosses)
         speaker, s_from = name(ann.get("links", []), "speaker", *args)
-        hearer, h_from = name(hearers.get(q, []), "addressee", *args) if q in hearers else ("", "")
+        hearer, h_from = name(hearers[q][0], "addressee", *args, hearers[q][1]) if q in hearers else ("", "")
         sources[s_from] += 1
         if h_from:
             sources[h_from] += 1

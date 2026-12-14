@@ -136,14 +136,21 @@ A name is taken, in this order:
    called by name;
 2. the translation's words for the Hebrew words that name the speaker in
    this speech ("the officers of the people");
-3. the collection's label in the language asked for (`--language`), else the
-   Hebrew word, marked as such. English is used only when asked for.
+3. the collection's label in the language asked for (`--language`);
+4. the commonest rendering of the Hebrew word in the Bibles of the
+   translation's language, from `iso=<iso>/top.json` of
+   [bcv-commons/lexeme-alignments](https://huggingface.co/datasets/bcv-commons/lexeme-alignments)
+   (CC0): for a hearer that is a common noun, the noun the Addressees dataset
+   names, else the word's own lexeme;
+5. the Hebrew word, marked as such. English is used only when asked for.
 
 Each line says which of these it used. In the Indonesian edition above, 191
 of the 213 speaker and hearer names in Joshua come from the translation.
-For 19 others the Hebrew word is shown: hearers named only by a pronoun or a
-common noun, whose words the content-word alignment does not cover. Three
-have no name: entities the book never names (open issues §27).
+19 others come from the language's commonest renderings (`orang`, `imam`,
+`umat`, `mereka`): hearers named only by a pronoun or a common noun, whose
+words the content-word alignment does not cover. These renderings are in
+lower case (`gemeinde` in German). Three have no name: entities the book
+never names (open issues §27).
 
 `--speakers bcv:speakers` reads the speaker layer itself from Hugging Face,
 for any book of the Hebrew Bible (`adapters/js/bcv.mjs`, JavaScript only).

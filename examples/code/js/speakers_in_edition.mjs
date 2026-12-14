@@ -12,8 +12,12 @@
 //   2. for a named person or group: how the translation renders the names of the same entity in
 //      the chapter (entity mention collection), so that a speaker or hearer named only by a
 //      pronoun ('to him') is still called by name;
-//   3. otherwise a label of the collection in the language asked for, or the Hebrew word, marked as
-//      such. No English is used unless asked for.
+//   3. otherwise a label of the collection in the language asked for;
+//   4. otherwise the commonest rendering of the Hebrew lexeme in the Bibles of the translation's
+//      language (bcv-commons/lexeme-alignments, `iso=<iso>/top.json`): for a hearer that is a common
+//      noun, the noun the Addressees dataset names ('the men'), else the lexemes of the words that
+//      name them;
+//   5. otherwise the Hebrew word, marked as such. No English is used unless asked for.
 //
 // Usage:
 //     node speakers_in_edition.mjs <BOOK> <chapter> [options]
@@ -28,6 +32,27 @@ import * as gilyon from './gilyon.mjs';
 import { alignment, baseChapters, chapterFingerprint, chapterText, editionPlace, verseMap } from './show_in_edition.mjs';
 
 const COLLECTIONS = 'https://gilyon.org/collections/';
+const GLOSSES = 'https://huggingface.co/datasets/bcv-commons/lexeme-alignments/resolve/main/iso={}/top.json';
+
+/** Lexeme ('hbo:0376') -> the commonest rendering in the Bibles of this language; empty if there are none. */
+async function lexemeGlosses(iso) {
+  try {
+    const top = await gilyon.getJson(GLOSSES.replace('{}', iso));
+    return new Map(Object.entries(top.lexemes).filter(([, r]) => r.length).map(([lx, r]) => [lx, r[0][0]]));
+  } catch {                                                   // no table for this language
+    return new Map();
+  }
+}
+
+/** The renderings of these lexemes, joined; null where one has none. */
+function gloss(lexemes, glosses) {
+  const out = [];
+  for (const lx of lexemes) {
+    if (!glosses.has(lx)) return null;
+    if (!out.includes(glosses.get(lx))) out.push(glosses.get(lx));
+  }
+  return out.join(' ') || null;
+}
 
 /** Token position -> [start, end] in the verse text, for the tokens the alignment counts. */
 function tokenSpans(verse) {
@@ -70,16 +95,15 @@ function rendered(wordIds, ctx) {
   return out.join(' ').replace(/^[\s,.;:“”"']+|[\s,.;:“”"']+$/g, '') || null;
 }
 
-/** The collection's own label: in the language asked for, else in Hebrew. -> [text, basis] or null. */
+/** The collection's own label in the language asked for. -> [text, basis] or null. */
 function label(link, language) {
   const labels = link.label || {};
   if (language && labels[language]) return [labels[language], 'label'];
-  for (const tag of ['hbo', 'arc']) if (labels[tag]) return [labels[tag], 'Hebrew'];
   return null;
 }
 
 /** -> [name, where it comes from] for the speaker or hearer of one speech. */
-function name(allLinks, rel, ctx) {
+function name(allLinks, rel, ctx, noun = null) {
   const links = allLinks.filter((ln) => ln.rel === rel);
   const words = links.find((ln) => ln.target?.selector?.type === 'Words');
   const entity = links.find((ln) => (ln.entity || '').startsWith('bcv-entity:'))?.entity;
@@ -101,6 +125,14 @@ function name(allLinks, rel, ctx) {
     const found = label(ln, ctx.language);
     if (found) return found;
   }
+  const candidates = [];
+  if (noun && /^\d{4}/.test(noun.slice(6))) candidates.push([`hbo:${noun.slice(6)}`]);   // 'lemma:0376': the noun the hearer is
+  if (words) candidates.push(Object.values(words.target.selector.lexemes || {}));
+  for (const lexemes of candidates) {
+    const found = lexemes.length ? gloss(lexemes, ctx.glosses) : null;
+    if (found) return [found, 'commonest rendering of the Hebrew word in this language'];
+  }
+  for (const ln of links) for (const tag of ['hbo', 'arc']) if (ln.label?.[tag]) return [ln.label[tag], 'Hebrew'];
   const check = words?.target.selector.check;               // the Hebrew words themselves
   if (check) return [Object.values(check).join(' '), 'Hebrew'];
   return ['?', 'no name'];
@@ -131,7 +163,7 @@ const spoken = await gilyon.adapted(opt.speakers, book);     // a manifest, or b
 const { annotations: speeches } = await gilyon.chapter(spoken.manifestUrl, book, chapters, null, spoken.read);
 const { annotations: heard } = await gilyon.chapter(opt.addressees, book, chapters);
 const { annotations: named } = await gilyon.chapter(opt.mentions, book, chapters);
-const hearers = new Map(heard.map((ann) => [ann.source.quotation, ann.links]));
+const hearers = new Map(heard.map((ann) => [ann.source.quotation, { links: ann.links, noun: ann.source.addressee }]));
 const mentions = new Map();                                   // entity -> the words that name it (not pronouns)
 for (const ann of named) {
   if (ann.source?.kind !== 'explicit') continue;
@@ -141,7 +173,7 @@ for (const ann of named) {
     mentions.get(ln.entity).push(...ann.target.selector.words);
   }
 }
-const ctx = { aligned, verses, vmap, book, mentions, language: opt.language };
+const ctx = { aligned, verses, vmap, book, mentions, language: opt.language, glosses: await lexemeGlosses(opt.iso) };
 
 console.log(`${book} ${chapter} in ${opt.helloao}: who speaks to whom`);
 console.log(`Alignment: bcv-commons/compact-alignments (${opt.alignment}); ${message}\n`);
@@ -150,7 +182,7 @@ const count = (k) => sources.set(k, (sources.get(k) || 0) + 1);
 for (const ann of speeches) {
   const q = ann.source.quotation;
   const [speaker, sFrom] = name(ann.links || [], 'speaker', ctx);
-  const [hearer, hFrom] = hearers.has(q) ? name(hearers.get(q), 'addressee', ctx) : ['', ''];
+  const [hearer, hFrom] = hearers.has(q) ? name(hearers.get(q).links, 'addressee', ctx, hearers.get(q).noun) : ['', ''];
   count(sFrom);
   if (hFrom) count(hFrom);
   const indent = '  '.repeat((ann.source.level || 1) - 1);
