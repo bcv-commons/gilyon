@@ -155,9 +155,10 @@ never names (open issues §27).
 `--bcv` reads the three bcv-commons datasets themselves from Hugging Face
 instead of the Joshua collections, for any book of the Hebrew Bible
 (`adapters/js/bcv.mjs`, JavaScript only; `--speakers bcv:speakers` and so on
-one at a time). Without the collections' marks of a named person, a name
-then comes from the words that name them in the speech more often than from
-the entity's names in the chapter.
+one at a time). The adapter marks a speaker with a proper name (`x-named`)
+and naming words that are only a pronoun or a verb (`x-kind`); the example
+prefers the entity's name for the first and does not show the second as a
+name. In Joshua 2 the names are then the same as from the collections.
 
 ## Licence
 

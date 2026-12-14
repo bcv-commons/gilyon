@@ -108,8 +108,9 @@ function name(allLinks, rel, ctx, noun = null) {
   const links = allLinks.filter((ln) => ln.rel === rel);
   const words = links.find((ln) => ln.target?.selector?.type === 'Words');
   const entity = links.find((ln) => (ln.entity || '').startsWith('bcv-entity:'))?.entity;
-  const named = links.some((ln) => ln['x-labelBasis'] === 'acai');        // a person or group with a name
-  const here = words ? rendered(words.target.selector.words, ctx) : null;
+  const named = links.some((ln) => ln['x-labelBasis'] === 'acai' || ln['x-named']);   // a person or group with a name
+  const pronoun = ['pronominal', 'subject'].includes(words?.['x-kind']);   // 'to her': not a name
+  const here = words && !pronoun ? rendered(words.target.selector.words, ctx) : null;
   if (ctx.mentions.has(entity) && (named || !here)) {
     const seen = new Map();
     for (const w of ctx.mentions.get(entity)) {

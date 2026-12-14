@@ -20,4 +20,8 @@ licence of this repository (`LICENSE`) does not apply to them.
 | `passage_facts/` | 955 facts about the passages of Joshua from the bcv-commons Passage Facts dataset: narrator, introducing verbs, commands and questions, paragraph marks, repeated lines, places of Translation Notes on speech and poetry. Each fact is a code of the source. Made by `tools/convert_bcv_layers.py facts`. No wording. | CC BY-SA 4.0 as a whole; facts that are CC BY 4.0 in the source say so |
 | `anchors_aquifer_tn/` | Not a collection of notes: an anchor table for the Aquifer adapter (`adapters/README.md`). The Hebrew words of 990 of the 1,030 Translation Notes on Joshua as Bible Aquifer publishes them, taken from `eng_tn/` and matched by verse, wording and Hebrew quotation. Anchors only; the adapter joins them to Aquifer's wording, in any language Aquifer has. Made by `tools/build_aquifer_anchors.py`. Not listed in the catalogue. | CC BY-SA 4.0, as `eng_tn/` |
 
+`entity_mentions/` contains ACAI's own word links (route `acai`) besides
+the ones it adds: a reader that shows `acai/` and `entity_mentions/` together
+lists those entities twice, and should show one of the two.
+
 The folder names `c`, `lang` and `publisher` are taken by the catalogue.

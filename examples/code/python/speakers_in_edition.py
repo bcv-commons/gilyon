@@ -107,8 +107,9 @@ def name(links, rel, mentions, aligned, verses, vmap, book, language, glosses, n
     links = [ln for ln in links if ln["rel"] == rel]
     words = next((ln for ln in links if ln.get("target", {}).get("selector", {}).get("type") == "Words"), None)
     entity = next((ln["entity"] for ln in links if ln.get("entity", "").startswith("bcv-entity:")), None)
-    named = any(ln.get("x-labelBasis") == "acai" for ln in links)         # a person or group with a name
-    here = words and rendered(words["target"]["selector"]["words"], aligned, verses, vmap, book)
+    named = any(ln.get("x-labelBasis") == "acai" or ln.get("x-named") for ln in links)   # a person or group with a name
+    pronoun = words and words.get("x-kind") in ("pronominal", "subject")  # 'to her': not a name
+    here = words and not pronoun and rendered(words["target"]["selector"]["words"], aligned, verses, vmap, book)
     if entity in mentions and (named or not here):
         seen = Counter(r for w in mentions[entity] if (r := rendered([w], aligned, verses, vmap, book)))
         if seen:

@@ -16,5 +16,5 @@ its comment lines; CC BY 4.0, bcv-commons, building on MACULA Quotation and
 Speaker Data (Clear Bible, CC BY 4.0). `addressees-jos.jsonl` is the rows of
 the same four quotations from Addressees v0.9 (revision `864086b4`);
 `mentions-jos.jsonl` the rows of Joshua 1:1 and `entities-jos.jsonl` the
-entities they name, from Entity mentions v0.4 (revision `e804c582`); these
+entities they name (and `mentions-jhn.jsonl` the rows of John 1:1), from Entity mentions v0.4 (revision `e804c582`); these
 three are CC BY-SA 4.0, bcv-commons. All unchanged apart from the selection.

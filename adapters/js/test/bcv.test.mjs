@@ -38,10 +38,12 @@ test('speakers: the naming words, the layer\'s identifier and the entity code, w
   assert.deepEqual(find(c, `${HF}/hebrew-speaker-layer/a/q01316`).links, [
     { rel: 'speaker', target: { text: 'heb', selector: { type: 'Words', ref: 'JOS 20:1', words: ['o060200010021'] },
       anchoring: { status: 'authored' } }, label: { hbo: 'יהוה' } },
-    { rel: 'speaker', entity: 'bcv-speaker:c0001', label: { hbo: 'יהוה' } },
-    { rel: 'speaker', entity: 'bcv-entity:ec7ca2dfa3b' }]);
+    { rel: 'speaker', entity: 'bcv-speaker:c0001', label: { hbo: 'יהוה' }, 'x-named': true },
+    { rel: 'speaker', entity: 'bcv-entity:ec7ca2dfa3b', 'x-named': true }]);
   assert.equal(c.manifest.license, 'CC-BY-4.0');
   assert.ok(!JSON.stringify(annotations(c)).includes('"en"'));
+  const words = find(c, `${HF}/hebrew-speaker-layer/a/q01238`).links[0];     // יהוה in JOS 1:1, a name
+  assert.equal(words['x-kind'], 'explicit');
   const bare = await convert({ dataset: 'speakers', book: 'JOS', text: await fixture('speakers-jos.tsv') });
   assert.equal(find(bare, `${HF}/hebrew-speaker-layer/a/q01316`).links.length, 2);   // without the Addressees file
 });
@@ -66,12 +68,43 @@ test('entities: one annotation per word and entity', async () => {
   assert.deepEqual(a.source, { kind: 'explicit', route: 'acai', agree: 'acai_only' });
 });
 
+test('entities of the New Testament, on the Greek text', async () => {
+  const c = await convert({ dataset: 'entities', book: 'JHN',
+    files: { mentions: await fixture('mentions-jhn.jsonl'), entities: await fixture('entities-jos.jsonl') } });
+  assert.ok(c.report.annotations > 0);
+  assert.deepEqual(c.manifest.texts, { grc: { role: 'base', edition: 'N1904', release: '24.06.17' } });
+  const a = annotations(c)[0];
+  assert.equal(a.target.text, 'grc');
+  assert.match(a.target.selector.words[0], /^n43001001\d{3}$/);
+  assert.equal(a.target.selector.ref, 'JHN 1:1');
+  assert.ok(Object.keys(a.links[0].label || { grc: 1 }).every((k) => k === 'grc'));
+});
+
+test('files that several books read are fetched once', async () => {
+  const { load, clearCache } = await import('../bcv.mjs');
+  clearCache();
+  const asked = [];
+  const fetcher = async (url) => {
+    asked.push(url);
+    const name = url.endsWith('quotations.tsv') ? 'speakers-jos.tsv' : url.includes('/data/quotations/') ? 'addressees-jos.jsonl'
+      : url.endsWith('entities.jsonl') ? 'entities-jos.jsonl' : 'mentions-jos.jsonl';
+    return new Response(await fixture(name));
+  };
+  await load({ dataset: 'speakers', book: 'JOS', fetcher });
+  await load({ dataset: 'addressees', book: 'JOS', fetcher });
+  await load({ dataset: 'entities', book: 'JOS', fetcher });
+  assert.equal(asked.filter((u) => u.endsWith('quotations.tsv')).length, 1);
+  assert.equal(asked.filter((u) => u.endsWith('entities.jsonl')).length, 1);
+  clearCache();
+});
+
 test('input in another shape is refused', async () => {
   const t = (await fixture('speakers-jos.tsv')).replace('\tspeaker_ref\t', '\tspeaker_words\t');
   await assert.rejects(convert({ dataset: 'speakers', book: 'JOS', text: t }), BcvFormatError);
   await assert.rejects(convert({ dataset: 'entities', book: 'JOS', files: { ...(await files()), mentions: '{"key": 1}\nnot json' } }), BcvFormatError);
   await assert.rejects(convert({ dataset: 'addressees', book: 'JOS', text: await fixture('speakers-jos.tsv') }), /needs/);
-  await assert.rejects(convert({ dataset: 'speakers', book: 'MAT', text: await fixture('speakers-jos.tsv') }), /no such book/);
+  await assert.rejects(convert({ dataset: 'speakers', book: 'MAT', text: await fixture('speakers-jos.tsv') }), /Hebrew Bible only/);
+  await assert.rejects(convert({ dataset: 'entities', book: 'TOB', files: await files() }), /no such book/);
   await assert.rejects(convert({ dataset: 'kinship', book: 'JOS', text: '' }), /unknown dataset/);
 });
 
