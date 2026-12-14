@@ -14,7 +14,7 @@ the adapter is changed here, and an application takes the new version.
 | Adapter | Reads | Gives |
 |---|---|---|
 | [`js/aquifer.mjs`](js/aquifer.mjs) | The resources of [Bible Aquifer](https://github.com/BibleAquifer) that are ordered by Bible passage (study notes, translation notes), one JSON file per language and book | One annotation per note, at its verses, with the wording of each language asked for |
-| [`js/bcv.mjs`](js/bcv.mjs) | The bcv-commons datasets Hebrew Bible Speaker Layer, Addressees and Entity mentions on Hugging Face: any book of the Hebrew Bible; Entity mentions also the Greek New Testament | Speeches with their speakers, the hearers of speeches, and the entity each word refers to, on the Hebrew words |
+| [`js/bcv.mjs`](js/bcv.mjs) | The bcv-commons datasets Hebrew Bible Speaker Layer, Greek New Testament Clause Layout (its speeches), Addressees and Entity mentions on Hugging Face: any book of the Bible | Speeches with their speakers, the hearers of speeches, and the entity each word refers to, on the Hebrew and Greek words |
 
 ## Use
 
@@ -92,22 +92,27 @@ const mentions = await load({ dataset: 'entities', book: 'GEN' });
 
 | `dataset` | Reads from Hugging Face | Gives, per book |
 |---|---|---|
-| `speakers` | `hebrew-speaker-layer/quotations.tsv` (whole Hebrew Bible, 0.9 MB); `addressees/data/quotations/<BOOK>.jsonl` for the speaker's entity code and `entity-mentions/data/mentions/<BOOK>.jsonl` for the kind of the naming words, both optional | One annotation per quotation, on its Hebrew words, with the speaker by the words that name them, the words that give their proper name elsewhere in the book (`x-properName`), the layer's identifier and the entity code |
-| `addressees` | `addressees/data/quotations/<BOOK>.jsonl`; `quotations.tsv` for the last word of each speech; `entity-mentions/data/entities.jsonl` (0.9 MB) for Hebrew lemmas and `data/mentions/<BOOK>.jsonl` for the kind of the hearer's words, both optional | One annotation per speech that has a hearer, with the hearer and the speaker |
-| `entities` | `entity-mentions/data/mentions/<BOOK>.jsonl` (0.4 MB for Joshua); `data/entities.jsonl` | One annotation per word and the entity it refers to; also for the 27 books of the New Testament, on the Greek text (Nestle 1904) |
+| `speakers` | the book's speeches: `hebrew-speaker-layer/quotations/<BOOK>.jsonl`, for the New Testament `greek-nt-clause-layout/data/quotations/<BOOK>.jsonl`; `addressees/data/quotations/<BOOK>.jsonl` for the speaker's entity code and `entity-mentions/data/mentions/<BOOK>.jsonl` for the kind of the naming words, both optional | One annotation per quotation, on its Hebrew or Greek words, with the speaker by the words that name them (with their lexemes), the words that give their proper name elsewhere in the book (`x-properName`), the layer's identifier and the entity code |
+| `addressees` | `addressees/data/quotations/<BOOK>.jsonl`; the book's speeches for the last word of each; `entity-mentions/data/entities.jsonl` (0.9 MB) for lemmas and names, optional | One annotation per speech that has a hearer, with the hearer and the speaker |
+| `entities` | `entity-mentions/data/mentions/<BOOK>.jsonl` (0.4 MB for Joshua); `data/entities.jsonl` | One annotation per word and the entity it refers to |
 
-`revisions` (`{ 'entity-mentions': '<commit>' }`) pins what is read; the
-default is `main`. A file that several books or datasets read
-(`quotations.tsv`, `entities.jsonl`) is fetched once and kept in memory;
-`clearCache()` lets it go. Speakers and addressees of the New Testament wait
-for a table of the Greek speeches (asked of the datasets' maintainers). For Joshua the adapter gives the same annotations and
-links as `tools/convert_bcv_layers.py` on the same revisions, with three
-differences: a selector has no `check` or `lexemes` hints (they need the
-word table; the specification makes them optional), a span of more than one
-word is always a `Range`, and nothing in English or from ACAI is added. The
-identifiers are `https://gilyon.org/adapted/bcv/<repository>/a/<id>`. The speakers dataset also links the words that give the
-speaker's proper name (`speaker_name_ref`), marked `x-properName`, which the
-converter in `tools/` does not.
+All three cover the 39 books of the Hebrew Bible and the 27 of the New
+Testament (Greek text: Nestle 1904). `revisions` (`{ 'entity-mentions':
+'<commit>' }`) pins what is read; the default is `main`; `repositoryOf(dataset,
+book)` names the repository whose revision pins a dataset (for speakers it
+differs between the testaments). Each file is fetched once and kept in
+memory (`entities.jsonl`, and the files of the last books read);
+`clearCache()` lets them go. A book without speeches has no file in the
+datasets (Philemon, 2 and 3 John …): the adapter gives an empty collection
+and names the file in `report.empty`. For Joshua the adapter gives the same
+annotations and links as `tools/convert_bcv_layers.py` on the same
+revisions, with three differences: a selector has no `check` hint (it needs
+the word table; the specification makes it optional), a span of more than
+one word is always a `Range`, and nothing in English or from ACAI is added.
+The identifiers are `https://gilyon.org/adapted/bcv/<repository>/a/<id>`. The
+speakers dataset also links the words that give the speaker's proper name
+(`speaker_name_ref`), marked `x-properName`, which the converter in `tools/`
+does not.
 
 The datasets carry no English, on purpose, and neither does the adapter. A
 person is named by the Hebrew words that name them, by the datasets'
@@ -115,13 +120,21 @@ neutral entity code and by a Hebrew lemma. A reader finds the name in the
 translation it shows, through that translation's word alignment: see
 `speakers_in_edition` in `examples/code/`. Two marks help it choose a name:
 
-- `x-named: true` on a speaker's identifier and entity code: the speaker
-  layer gives the speaker a proper name, so the person's name is better
-  than the words at the speech ("Rahab" rather than "the woman").
-- `x-kind` on a link to words: how Entity mentions says they refer to the
-  person, `explicit` (a name or noun), `pronominal` ("to her") or `subject`
-  (a verb whose subject the person is). Only `explicit` words should be
-  shown as a name.
+- `x-named: true` on a person's identifier or entity code: the speaker
+  layer gives the speaker a proper name, or (for a hearer) Entity mentions
+  counts proper nouns among the entity's mentions (`proper`), so the
+  person's name is better than the words at the speech ("Rahab" rather than
+  "the woman").
+- `x-kind` on a link to words: how they refer to the person, `explicit` (a
+  name or noun), `pronominal` ("to her") or `subject` (a verb whose subject
+  the person is); for a hearer the Addressees dataset's own
+  `addressee_words_kind`, for a speaker Entity mentions. Only `explicit`
+  words should be shown as a name.
+
+The words that name a speaker carry their lexemes (`lexemes`, from the
+speaker layers' `speaker_lexemes`), the identifiers of lexeme-alignments'
+`top.json`: a reader without a name in the translation can still give the
+commonest rendering of the word in the translation's language.
 
 The Entity mentions rows of route `acai` are ACAI's own word links. A
 reader that shows both an ACAI collection and Entity mentions lists those
@@ -131,6 +144,7 @@ Try it (from `examples/code/js`):
 
 ```
 node speakers_in_edition.mjs RUT 1 --helloao ind_ayt --alignment ind_ayt --iso ind --bcv
+node speakers_in_edition.mjs JHN 4 --helloao ind_ayt --alignment ind_ayt --iso ind --bcv
 node fetch_chapter.mjs GEN 3 bcv:addressees
 ```
 

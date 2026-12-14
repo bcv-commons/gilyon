@@ -164,7 +164,7 @@ export async function adapted(name, book, language = null, anchors = null) {
   if (b) {
     const bcv = await import('../../../adapters/js/bcv.mjs');
     const collection = await bcv.load({ dataset: b[1], book,
-      revisions: b[2] ? { [bcv.DATASETS[b[1]]?.repository]: b[2] } : {} });
+      revisions: b[2] ? { [bcv.repositoryOf(b[1], book)]: b[2] } : {} });
     return { manifestUrl: collection.manifestUrl, read: bcv.reader(collection, getJson), report: collection.report };
   }
   const m = /^aquifer:([A-Za-z0-9]+)(?:@([\w.-]+))?$/.exec(name);

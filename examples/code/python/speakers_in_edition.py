@@ -102,8 +102,13 @@ def label(link, language):
     return None
 
 
+NEW_TESTAMENT = set("MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV".split())
+
+
 def name(links, rel, mentions, aligned, verses, vmap, book, language, glosses, noun=None):
     """-> (name, where it comes from) for the speaker or hearer of one speech."""
+    greek = book in NEW_TESTAMENT
+    original = "Greek" if greek else "Hebrew"
     links = [ln for ln in links if ln["rel"] == rel]
     words = next((ln for ln in links if ln.get("target", {}).get("selector", {}).get("type") == "Words"), None)
     entity = next((ln["entity"] for ln in links if ln.get("entity", "").startswith("bcv-entity:")), None)
@@ -121,20 +126,20 @@ def name(links, rel, mentions, aligned, verses, vmap, book, language, glosses, n
         if found:
             return found
     candidates = []
-    if noun and noun[6:10].isdigit():                                  # 'lemma:0376': the noun the hearer is
-        candidates.append([f"hbo:{noun[6:]}"])
+    if noun and (noun[6:7].isdigit() if greek else noun[6:10].isdigit()):   # 'lemma:0376': the noun the hearer is
+        candidates.append([f"{'grc' if greek else 'hbo'}:{noun[6:]}"])
     if words:
         candidates.append(list(words["target"]["selector"].get("lexemes", {}).values()))
     for lexemes in candidates:
         found = lexemes and gloss(lexemes, glosses)
         if found:
-            return found, "commonest rendering of the Hebrew word in this language"
+            return found, f"commonest rendering of the {original} word in this language"
     for ln in links:
-        for tag in ("hbo", "arc"):
+        for tag in ("hbo", "arc", "grc"):
             if tag in ln.get("label", {}):
-                return ln["label"][tag], "Hebrew"
-    if words and words["target"]["selector"].get("check"):            # the Hebrew words themselves
-        return " ".join(words["target"]["selector"]["check"].values()), "Hebrew"
+                return ln["label"][tag], original
+    if words and words["target"]["selector"].get("check"):            # the Hebrew or Greek words themselves
+        return " ".join(words["target"]["selector"]["check"].values()), original
     return "?", "no name"
 
 

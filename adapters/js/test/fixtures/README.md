@@ -10,11 +10,16 @@ of Tyndale Open Study Notes © 2023 Tyndale House Publishers, CC BY-SA 4.0.
 These two files are under that licence, not under the licence of this
 repository.
 
-`speakers-jos.tsv` is four quotations of Joshua (1:1-9, 1:11 and 20:2-6)
-from the Hebrew Bible Speaker Layer v0.17 (revision `de5785f5`), with two of
-its comment lines; CC BY 4.0, bcv-commons, building on MACULA Quotation and
-Speaker Data (Clear Bible, CC BY 4.0). `addressees-jos.jsonl` is the rows of
-the same four quotations from Addressees v0.9 (revision `864086b4`);
-`mentions-jos.jsonl` the rows of Joshua 1:1 and `entities-jos.jsonl` the
-entities they name (and `mentions-jhn.jsonl` the rows of John 1:1), from Entity mentions v0.4 (revision `e804c582`); these
-three are CC BY-SA 4.0, bcv-commons. All unchanged apart from the selection.
+`speakers-jos.jsonl` is four quotations of Joshua (1:1-9, 1:11 and 20:2-6)
+from the Hebrew Bible Speaker Layer v0.18 (revision `f14ed252`,
+`quotations/JOS.jsonl`); CC BY 4.0, bcv-commons, building on MACULA
+Quotation and Speaker Data (Clear Bible, CC BY 4.0). `speakers-jhn.jsonl` is
+the first three speeches of John (1:15, 1:15 inside it, 1:19) from the Greek
+New Testament Clause Layout v0.12 (revision `e05cfea6`), CC BY 4.0,
+bcv-commons, on MACULA Greek and the same speaker data.
+`addressees-jos.jsonl` and `addressees-jhn.jsonl` are the rows of the same
+speeches from Addressees v0.10 (revision `71f62a8e`); `mentions-jos.jsonl`
+and `mentions-jhn.jsonl` the rows of Joshua 1:1 and John 1:1, and
+`entities-jos.jsonl` the entities all these files name, from Entity mentions
+v0.5 (revision `f4974c5e`); these are CC BY-SA 4.0, bcv-commons. All
+unchanged apart from the selection.

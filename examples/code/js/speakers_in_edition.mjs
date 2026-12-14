@@ -3,7 +3,7 @@
 // No dependencies: built-in fetch() and Web Crypto (Node 20+ or a browser), and the copy of
 // verse-text beside this file.
 //
-// The speaker and addressee collections name a speaker or hearer by the Hebrew words of the
+// The speaker and addressee collections name a speaker or hearer by the Hebrew (or Greek) words of the
 // text that name them, and by an entity. This example finds the name in the translation being
 // read, through its word alignment, so the speaker is called
 // what that translation calls them (Yosua, Josua, Josué ...):
@@ -13,11 +13,11 @@
 //      the chapter (entity mention collection), so that a speaker or hearer named only by a
 //      pronoun ('to him') is still called by name;
 //   3. otherwise a label of the collection in the language asked for;
-//   4. otherwise the commonest rendering of the Hebrew lexeme in the Bibles of the translation's
+//   4. otherwise the commonest rendering of the Hebrew or Greek lexeme in the Bibles of the translation's
 //      language (bcv-commons/lexeme-alignments, `iso=<iso>/top.json`): for a hearer that is a common
 //      noun, the noun the Addressees dataset names ('the men'), else the lexemes of the words that
 //      name them;
-//   5. otherwise the Hebrew word, marked as such. No English is used unless asked for.
+//   5. otherwise the Hebrew or Greek word, marked as such. No English is used unless asked for.
 //
 // Usage:
 //     node speakers_in_edition.mjs <BOOK> <chapter> [options]
@@ -27,7 +27,7 @@
 // Berean Standard Bible); --language TAG for labels where the translation gives no name;
 // --speakers, --addressees, --mentions to read the collections from other addresses. bcv:speakers,
 // bcv:addressees and bcv:entities read the bcv-commons datasets themselves, for any book of the Hebrew
-// Bible (adapters/js/bcv.mjs); --bcv sets all three.
+// Bible or the New Testament (adapters/js/bcv.mjs); --bcv sets all three.
 import { tokenizeWritten } from './verse_text/tokenize_written.js';
 import * as gilyon from './gilyon.mjs';
 import { alignment, baseChapters, chapterFingerprint, chapterText, editionPlace, verseMap } from './show_in_edition.mjs';
@@ -127,19 +127,24 @@ function name(allLinks, rel, ctx, noun = null) {
     const found = label(ln, ctx.language);
     if (found) return found;
   }
+  const greek = NEW_TESTAMENT.has(ctx.book), original = greek ? 'Greek' : 'Hebrew';
   const candidates = [];
-  if (noun && /^\d{4}/.test(noun.slice(6))) candidates.push([`hbo:${noun.slice(6)}`]);   // 'lemma:0376': the noun the hearer is
+  if (noun && (greek ? /^\d/ : /^\d{4}/).test(noun.slice(6))) {
+    candidates.push([`${greek ? 'grc' : 'hbo'}:${noun.slice(6)}`]);     // 'lemma:0376': the noun the hearer is
+  }
   if (words) candidates.push(Object.values(words.target.selector.lexemes || {}));
   for (const lexemes of candidates) {
     const found = lexemes.length ? gloss(lexemes, ctx.glosses) : null;
-    if (found) return [found, 'commonest rendering of the Hebrew word in this language'];
+    if (found) return [found, `commonest rendering of the ${original} word in this language`];
   }
-  for (const ln of links) for (const tag of ['hbo', 'arc']) if (ln.label?.[tag]) return [ln.label[tag], 'Hebrew'];
-  const check = words?.target.selector.check;               // the Hebrew words themselves
-  if (check) return [Object.values(check).join(' '), 'Hebrew'];
+  for (const ln of links) for (const tag of ['hbo', 'arc', 'grc']) if (ln.label?.[tag]) return [ln.label[tag], original];
+  const check = words?.target.selector.check;               // the Hebrew or Greek words themselves
+  if (check) return [Object.values(check).join(' '), original];
   return ['?', 'no name'];
 }
 
+
+const NEW_TESTAMENT = new Set('MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split(' '));
 // ---------------------------------------------------------------- command line
 
 const opt = { helloao: 'BSB', alignment: 'eng_BSB', iso: 'eng', scheme: 'eng', language: null,

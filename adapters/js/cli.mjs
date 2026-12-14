@@ -34,7 +34,7 @@ const fetcher = async (url) => {                            // lets --anchors na
 if (anchors && !/^[a-z]+:/.test(anchors)) anchors = pathToFileURL(resolve(anchors)).href;
 const collection = resource.startsWith('bcv:')
   ? await bcv.load({ dataset: resource.slice(4), book, fetcher,
-    revisions: { [bcv.DATASETS[resource.slice(4)]?.repository]: revision } })
+    revisions: { [bcv.repositoryOf(resource.slice(4), book)]: revision } })
   : await load({ resource, book, languages, revision, anchors, fetcher });
 for (const [path, bytes] of collection.bytes) {
   await mkdir(dirname(join(out, path)), { recursive: true });

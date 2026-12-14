@@ -134,15 +134,16 @@ A name is taken, in this order:
    names of the same entity in the chapter (from the entity mention
    collection), so a hearer named only by a pronoun ("said to him") is still
    called by name;
-2. the translation's words for the Hebrew words that name the speaker in
-   this speech ("the officers of the people");
+2. the translation's words for the Hebrew or Greek words that name the
+   speaker in this speech ("the officers of the people");
 3. the collection's label in the language asked for (`--language`);
-4. the commonest rendering of the Hebrew word in the Bibles of the
+4. the commonest rendering of the Hebrew or Greek word in the Bibles of the
    translation's language, from `iso=<iso>/top.json` of
    [bcv-commons/lexeme-alignments](https://huggingface.co/datasets/bcv-commons/lexeme-alignments)
    (CC0): for a hearer that is a common noun, the noun the Addressees dataset
    names, else the word's own lexeme;
-5. the Hebrew word, marked as such. English is used only when asked for.
+5. the Hebrew or Greek word, marked as such. English is used only when
+   asked for.
 
 Each line says which of these it used. In the Indonesian edition above, 191
 of the 213 speaker and hearer names in Joshua come from the translation.
@@ -153,12 +154,17 @@ lower case (`gemeinde` in German). Three have no name: entities the book
 never names (open issues §27).
 
 `--bcv` reads the three bcv-commons datasets themselves from Hugging Face
-instead of the Joshua collections, for any book of the Hebrew Bible
-(`adapters/js/bcv.mjs`, JavaScript only; `--speakers bcv:speakers` and so on
-one at a time). The adapter marks a speaker with a proper name (`x-named`)
-and naming words that are only a pronoun or a verb (`x-kind`); the example
-prefers the entity's name for the first and does not show the second as a
-name. In Joshua 2 the names are then the same as from the collections.
+instead of the Joshua collections, for any book of the Hebrew Bible or the
+New Testament (`adapters/js/bcv.mjs`, JavaScript only; `--speakers
+bcv:speakers` and so on one at a time). The adapter marks a person with a
+proper name (`x-named`) and naming words that are only a pronoun or a verb
+(`x-kind`); the example prefers the entity's name for the first and does not
+show the second as a name. The speaker's words carry their lexemes, so step
+4 also names a speaker. In Joshua 2 the names are then the same as from the
+collections; in Joshua 9:11 the hearer is `orang` (the Addressees dataset
+now names a noun where the collections' older revision had a pronoun's
+verb). In John 4 (`JHN 4`) Jesus and the Samaritan woman are named from the
+translation throughout.
 
 ## Licence
 
