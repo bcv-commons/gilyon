@@ -1,0 +1,814 @@
+{
+ "labels": "bcv/0.1",
+ "book": "ZEC",
+ "license": "CC-BY-SA-4.0",
+ "attribution": "Made by the bcv-commons team (tools/build_bcv_labels.py, bcv-commons/gilyon) from: Hebrew Bible Speaker Layer, bcv-commons, CC BY 4.0; Addressees and Entity mentions, bcv-commons, CC BY-SA 4.0; ACAI Biblical Entity Data, copyright 2025 Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI; MACULA Hebrew (Clear Bible / Biblica), CC BY 4.0.",
+ "sources": {
+  "hebrew-speaker-layer": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer/tree/15ae891cd061bc7ce7b122b81bbd0509e643aa62",
+  "addressees": "https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+  "entity-mentions": "https://huggingface.co/datasets/bcv-commons/entity-mentions/tree/b020c13c68015aadc92beefedebda764217df2a8",
+  "acai": "https://github.com/BibleAquifer/ACAI/tree/c505654"
+ },
+ "created": "2026-12-14",
+ "entities": {
+  "e062c23bb85": {
+   "acai": "acai:person:David",
+   "name": "David",
+   "gloss": "David"
+  },
+  "e06806694bf": {
+   "acai": "acai:realia:MeasuringReed",
+   "name": "Measuring Reed",
+   "gloss": "a measuring-line"
+  },
+  "e08ad7373a5": {
+   "acai": "acai:realia:Cubit",
+   "name": "Cubit",
+   "gloss": "cubit"
+  },
+  "e0aea74eee8": {
+   "acai": "acai:realia:Chariot",
+   "name": "Chariot",
+   "gloss": "chariot"
+  },
+  "e0e42e38b0e": {
+   "acai": "acai:person:Jehozadak",
+   "name": "Jehozadak",
+   "gloss": "Jehozadak"
+  },
+  "e1032c88344": {
+   "gloss": "Olives"
+  },
+  "e1508925d1f": {
+   "acai": "acai:place:CornerGate",
+   "name": "Corner Gate",
+   "gloss": "the corners"
+  },
+  "e161593a317": {
+   "acai": "acai:place:Megiddo",
+   "name": "Megiddo",
+   "gloss": "Megiddo"
+  },
+  "e165dbf7530": {
+   "acai": "acai:place:Ain",
+   "name": "Ain (near the Sea of Galilee)",
+   "gloss": "Rimmon"
+  },
+  "e1908965890": {
+   "acai": "acai:place:Ashkelon",
+   "name": "Ashkelon",
+   "gloss": "Ashkelon"
+  },
+  "e19a47f7251": {
+   "acai": "acai:place:Arabah",
+   "name": "Arabah",
+   "gloss": "Arabah"
+  },
+  "e1bf7d7593d": {
+   "acai": "acai:place:Bashan",
+   "name": "Bashan",
+   "gloss": "Bashan"
+  },
+  "e20a6ff9159": {
+   "gloss": "Levi"
+  },
+  "e2a59df878e": {
+   "acai": "acai:group:Jews",
+   "name": "Jews",
+   "gloss": "a Jew"
+  },
+  "e2c342c1dc8": {
+   "acai": "acai:person:Uzziah",
+   "name": "Uzziah",
+   "gloss": "Uzziah"
+  },
+  "e2d3bf81e1d": {
+   "acai": "acai:place:Shinar",
+   "name": "Shinar",
+   "gloss": "Shinar"
+  },
+  "e2f4a69ca02": {
+   "acai": "acai:flora:Sandalwood",
+   "name": "Sandalwood",
+   "gloss": "the forest"
+  },
+  "e3444ac7552": {
+   "acai": "acai:group:Jebusites",
+   "name": "Jebusites",
+   "gloss": "be like a Jebusite"
+  },
+  "e35585a1b4b": {
+   "acai": "acai:place:Gaza",
+   "name": "Gaza",
+   "gloss": "Gaza"
+  },
+  "e35af7eec64": {
+   "acai": "acai:person:Berechiah.6",
+   "name": "Berechiah (Zechariah 1:1)",
+   "gloss": "Berekiah"
+  },
+  "e369992f524": {
+   "gloss": "wine"
+  },
+  "e3d78c5dda7": {
+   "acai": "acai:realia:Pit",
+   "name": "Pit",
+   "gloss": "a pit"
+  },
+  "e3f2565e330": {
+   "acai": "acai:realia:House",
+   "name": "House",
+   "gloss": "the house"
+  },
+  "e3f3dd6d979": {
+   "acai": "acai:place:Jerusalem",
+   "name": "Jerusalem",
+   "gloss": "Jerusalem"
+  },
+  "e40469dbdba": {
+   "acai": "acai:realia:Image",
+   "name": "Image",
+   "gloss": "the idols"
+  },
+  "e405bde88d4": {
+   "acai": "acai:person:Nathan",
+   "name": "Nathan",
+   "gloss": "Nathan"
+  },
+  "e44e2b88ffc": {
+   "gloss": "the Shimeites"
+  },
+  "e454d59e092": {
+   "acai": "acai:place:Bethel",
+   "name": "Bethel (of Ephraim)",
+   "gloss": "Bethel"
+  },
+  "e45ae3d3f46": {
+   "acai": "acai:place:BenjaminGate",
+   "name": "Benjamin Gate",
+   "gloss": "Benjamin"
+  },
+  "e48df27347a": {
+   "acai": "acai:place:Hadrach",
+   "name": "Hadrach",
+   "gloss": "Hadrach"
+  },
+  "e4b24f0e059": {
+   "acai": "acai:place:TowerOfHananel",
+   "name": "Tower of Hananel",
+   "gloss": "the tower"
+  },
+  "e4cb707eb79": {
+   "acai": "acai:realia:PlumbLine",
+   "name": "Plumb Line",
+   "gloss": "tin"
+  },
+  "e4ce8b3495e": {
+   "acai": "acai:person:Israel",
+   "name": "Israel",
+   "gloss": "Israel"
+  },
+  "e4d2ed2cdb5": {
+   "acai": "acai:realia:Winepress",
+   "name": "Winepress",
+   "gloss": "the winepresses"
+  },
+  "e4d8f153758": {
+   "acai": "acai:realia:Crown",
+   "name": "Crown",
+   "gloss": "a crown"
+  },
+  "e52ede9590e": {
+   "acai": "acai:fauna:Donkey",
+   "name": "Donkey",
+   "gloss": "a donkey"
+  },
+  "e53b83c1675": {
+   "acai": "acai:place:Negeb",
+   "name": "Negev",
+   "gloss": "Negev"
+  },
+  "e5e4a6149ac": {
+   "gloss": "the altar"
+  },
+  "e5f8affe7e8": {
+   "gloss": "the people"
+  },
+  "e60d7c5c369": {
+   "acai": "acai:place:Lebanon",
+   "name": "Lebanon",
+   "gloss": "Lebanon"
+  },
+  "e61d5f170b0": {
+   "acai": "acai:person:Tobijah.2",
+   "name": "Tobijah (Zechariah 6:10)",
+   "gloss": "Tobiah"
+  },
+  "e6281be286b": {
+   "gloss": "men"
+  },
+  "e6289ffa3a9": {
+   "acai": "acai:realia:Turban.2",
+   "name": "Turban",
+   "gloss": "a turban"
+  },
+  "e64b34043bb": {
+   "acai": "acai:realia:Staff",
+   "name": "Staff",
+   "gloss": "staff"
+  },
+  "e6636df2443": {
+   "gloss": "the fresh oil"
+  },
+  "e66af4f33db": {
+   "acai": "acai:person:Zephaniah.4",
+   "name": "Zephaniah (Zechariah 6:10)",
+   "gloss": "Zephaniah"
+  },
+  "e6d092801b3": {
+   "acai": "acai:place:Euphrates",
+   "name": "Euphrates River",
+   "gloss": "river"
+  },
+  "e70fa8d2cbb": {
+   "gloss": "a peg"
+  },
+  "e76c385fc9d": {
+   "acai": "acai:realia:Sling",
+   "name": "Sling",
+   "gloss": "a sling"
+  },
+  "e7775afc6ba": {
+   "acai": "acai:realia:RamsHorn",
+   "name": "Rams Horn",
+   "gloss": "horn"
+  },
+  "e797a4d6caf": {
+   "acai": "acai:place:Azal",
+   "name": "Azal",
+   "gloss": "Azal"
+  },
+  "e7d17ab3742": {
+   "acai": "acai:place:Greece",
+   "name": "Greece",
+   "gloss": "O Greece"
+  },
+  "e7f13c68c9b": {
+   "acai": "acai:place:Egypt",
+   "name": "Egypt",
+   "gloss": "Egypt"
+  },
+  "e7fb0cd41e5": {
+   "gloss": "the flock"
+  },
+  "e8157051fd4": {
+   "acai": "acai:place:Geba",
+   "name": "Geba",
+   "gloss": "Geba"
+  },
+  "e8187964582": {
+   "acai": "acai:realia:Fortification",
+   "name": "Fortification",
+   "gloss": "a fortification"
+  },
+  "e86a340cbc0": {
+   "acai": "acai:flora:Grass",
+   "name": "Grass",
+   "gloss": "vegetation"
+  },
+  "e8708d1aed9": {
+   "gloss": "O cypress"
+  },
+  "e8b5e2171e9": {
+   "acai": "acai:flora:Oak",
+   "name": "Oak",
+   "gloss": "O oaks"
+  },
+  "e8c12b01da5": {
+   "gloss": "Sidon"
+  },
+  "e8cbf1ea9f4": {
+   "acai": "acai:person:Joseph.10",
+   "name": "Joseph",
+   "gloss": "Joseph"
+  },
+  "e8cf1d8b601": {
+   "acai": "acai:realia:Sheaf",
+   "name": "Sheaf",
+   "gloss": "cut grain"
+  },
+  "e8d04d61ecf": {
+   "acai": "acai:realia:Money",
+   "name": "Money",
+   "gloss": "silver"
+  },
+  "e8e48084a9d": {
+   "acai": "acai:fauna:Lion",
+   "name": "Lion",
+   "gloss": "young lions"
+  },
+  "e8ebc452b9c": {
+   "acai": "acai:flora:Fig",
+   "name": "Fig",
+   "gloss": "a fig tree"
+  },
+  "e8f90746d68": {
+   "gloss": "Heldai"
+  },
+  "e9150d3b430": {
+   "acai": "acai:realia:Craftsman",
+   "name": "Craftsman",
+   "gloss": "craftsmen"
+  },
+  "e92d5c51f10": {
+   "gloss": "Ephraim"
+  },
+  "e93e0ecdf2c": {
+   "acai": "acai:person:Iddo.6",
+   "name": "Iddo",
+   "gloss": "Iddo"
+  },
+  "e94da7f2565": {
+   "acai": "acai:person:Josiah.2",
+   "name": "Josiah (Zechariah 6:10)",
+   "gloss": "Josiah"
+  },
+  "e9506e1873c": {
+   "acai": "acai:realia:Bowl",
+   "name": "Bowl",
+   "gloss": "a basin"
+  },
+  "e9b194cd440": {
+   "gloss": "horses"
+  },
+  "e9c3ebd9071": {
+   "acai": "acai:person:Zechariah.17",
+   "name": "Zechariah",
+   "gloss": "Zechariah"
+  },
+  "e9dceea5a3b": {
+   "acai": "acai:place:Damascus",
+   "name": "Damascus",
+   "gloss": "Damascus"
+  },
+  "e9eb35bbe50": {
+   "gloss": "Judah"
+  },
+  "ea1357b5278": {
+   "acai": "acai:deity:Satan",
+   "name": "Satan",
+   "gloss": "accuser"
+  },
+  "ea27821dfc5": {
+   "acai": "acai:realia:Bow",
+   "name": "Bow",
+   "gloss": "a bow"
+  },
+  "ea309b79864": {
+   "acai": "acai:person:Joshua.5",
+   "name": "Joshua",
+   "gloss": "Joshua"
+  },
+  "ea3a56263e5": {
+   "acai": "acai:place:Hamath",
+   "name": "Hamath",
+   "gloss": "Hamath"
+  },
+  "eaa2b62e90b": {
+   "acai": "acai:realia:Lampstand.2",
+   "name": "Lampstand",
+   "gloss": "a lampstand"
+  },
+  "ead8e4cb0f9": {
+   "gloss": "the Philistines"
+  },
+  "eae4113e71b": {
+   "acai": "acai:person:Darius.2",
+   "name": "Darius",
+   "gloss": "Darius"
+  },
+  "eb1455b6d5f": {
+   "acai": "acai:place:Tyre",
+   "name": "Tyre",
+   "gloss": "Tyre"
+  },
+  "eb3f0440239": {
+   "gloss": "man"
+  },
+  "ebe1bc1fdbc": {
+   "acai": "acai:fauna:Stork",
+   "name": "Stork",
+   "gloss": "stork"
+  },
+  "ebeb80645e7": {
+   "acai": "acai:fauna:Lamb",
+   "name": "Sheep",
+   "gloss": "horns"
+  },
+  "ebef42615ce": {
+   "acai": "acai:place:Shephelah",
+   "name": "Shephelah",
+   "gloss": "Shephelah"
+  },
+  "ec7ca2dfa3b": {
+   "gloss": "Yahweh"
+  },
+  "ec7d45663f0": {
+   "acai": "acai:place:Nile",
+   "name": "Nile River",
+   "gloss": "the River"
+  },
+  "ec840cc76a5": {
+   "acai": "acai:fauna:Camel",
+   "name": "Camel",
+   "gloss": "camel"
+  },
+  "ec92d09391d": {
+   "acai": "acai:realia:Sword",
+   "name": "Sword",
+   "gloss": "sword"
+  },
+  "eca830b7eb3": {
+   "acai": "acai:place:Hadad-rimmon",
+   "name": "Hadad-rimmon",
+   "gloss": "of"
+  },
+  "ecaa1f7ec39": {
+   "acai": "acai:flora:Grain",
+   "name": "Grain",
+   "gloss": "grain"
+  },
+  "ecb2b0884d7": {
+   "gloss": "teraphim"
+  },
+  "ecff78e837b": {
+   "acai": "acai:realia:Rope",
+   "name": "Rope",
+   "gloss": "a cord"
+  },
+  "ed4782f5fd5": {
+   "acai": "acai:place:Ashdod",
+   "name": "Ashdod",
+   "gloss": "Ashdod"
+  },
+  "ed480e5e9d6": {
+   "acai": "acai:realia:CookingPot",
+   "name": "Cooking Pot",
+   "gloss": "pots"
+  },
+  "ed7d6fd30a6": {
+   "gloss": "lamps"
+  },
+  "ed9bbb3d086": {
+   "acai": "acai:flora:Myrtle",
+   "name": "Myrtle",
+   "gloss": "trees"
+  },
+  "edb1ec63a9e": {
+   "acai": "acai:group:Gentile",
+   "name": "Gentiles",
+   "gloss": "the nations"
+  },
+  "edc6e2692f3": {
+   "acai": "acai:place:Babylon",
+   "name": "Babylon",
+   "gloss": "Babylon"
+  },
+  "ede44ab9adf": {
+   "acai": "acai:flora:Cedar",
+   "name": "Cedar",
+   "gloss": "cedars"
+  },
+  "edf8a8bbe25": {
+   "acai": "acai:place:Ekron",
+   "name": "Ekron",
+   "gloss": "Ekron"
+  },
+  "ee1f0feb927": {
+   "acai": "acai:realia:Clothing",
+   "name": "Clothing",
+   "gloss": "a cloak"
+  },
+  "ee5eb560410": {
+   "acai": "acai:place:Gilead",
+   "name": "Gilead",
+   "gloss": "Gilead"
+  },
+  "eec80608440": {
+   "acai": "acai:fauna:Bull",
+   "name": "Cattle",
+   "gloss": "livestock"
+  },
+  "eed8bb872f7": {
+   "gloss": "staff"
+  },
+  "eed9d754aa6": {
+   "acai": "acai:person:Zerubbabel.2",
+   "name": "Zerubbabel",
+   "gloss": "Zerubbabel"
+  },
+  "ef3b9abba61": {
+   "gloss": "angel"
+  },
+  "ef41cbb1ee3": {
+   "acai": "acai:place:Assyria",
+   "name": "Assyria",
+   "gloss": "Assyria"
+  },
+  "efa506e4f1e": {
+   "acai": "acai:person:Jedaiah.6",
+   "name": "Jedaiah (Zechariah 6:10)",
+   "gloss": "Jedaiah"
+  },
+  "efbaabdc18d": {
+   "acai": "acai:place:Jordan",
+   "name": "Jordan River",
+   "gloss": "the Jordan"
+  },
+  "efc279a50b3": {
+   "acai": "acai:realia:Scroll",
+   "name": "Scroll",
+   "gloss": "a scroll"
+  },
+  "eff1a21dbf8": {
+   "acai": "acai:person:Regem-melech",
+   "name": "Regem-melech",
+   "gloss": "Regem-Melech"
+  }
+ },
+ "characters": {
+  "c0001": "ec7ca2dfa3b",
+  "c0769": "e9c3ebd9071",
+  "c0770": "ef3b9abba61",
+  "c0771": "e6281be286b",
+  "c0772": "ef3b9abba61",
+  "c0773": "eb3f0440239",
+  "c0774": "e454d59e092",
+  "c0883": "ec7ca2dfa3b"
+ },
+ "quotations": {
+  "W00400": {
+   "speaker": "angel",
+   "hearer": "angel",
+   "hearerBasis": "gloss"
+  },
+  "W00401": {
+   "speaker": "Yahweh"
+  },
+  "W00402": {
+   "speaker": "Yahweh"
+  },
+  "W00403": {
+   "speaker": "Yahweh"
+  },
+  "W00405": {
+   "speaker": "Yahweh"
+  },
+  "W00406": {
+   "speaker": "Yahweh"
+  },
+  "W00407": {
+   "speaker": "Yahweh"
+  },
+  "W00408": {
+   "speaker": "Yahweh"
+  },
+  "W00412": {
+   "speaker": "Yahweh"
+  },
+  "W00414": {
+   "speaker": "Yahweh"
+  },
+  "W00415": {
+   "speaker": "Yahweh"
+  },
+  "q05369": {
+   "speaker": "of Yahweh",
+   "hearer": "Zechariah",
+   "hearerBasis": "acai"
+  },
+  "q05370": {
+   "speaker": "Zechariah",
+   "hearer": "them",
+   "hearerBasis": "gloss"
+  },
+  "q05373.1": {
+   "speaker": "ancestors"
+  },
+  "q05374": {
+   "speaker": "Zechariah"
+  },
+  "q05375": {
+   "speaker": "angel"
+  },
+  "q05376": {
+   "speaker": "man"
+  },
+  "q05377": {
+   "speaker": "horses"
+  },
+  "q05378": {
+   "speaker": "the angel of Yahweh"
+  },
+  "q05379": {
+   "speaker": "angel"
+  },
+  "q05379.1": {
+   "speaker": "Zechariah"
+  },
+  "q05379.2": {
+   "speaker": "Yahweh"
+  },
+  "q05381": {
+   "speaker": "Yahweh"
+  },
+  "q05381.1": {
+   "speaker": "Zechariah"
+  },
+  "q05381.2": {
+   "speaker": "Yahweh"
+  },
+  "q05382": {
+   "speaker": "angel"
+  },
+  "q05383": {
+   "speaker": "angel"
+  },
+  "q05384": {
+   "speaker": "Zechariah"
+  },
+  "q05385": {
+   "speaker": "angel"
+  },
+  "q05386": {
+   "speaker": "Zechariah"
+  },
+  "q05387": {
+   "speaker": "a man",
+   "hearer": "angel",
+   "hearerBasis": "gloss"
+  },
+  "q05388": {
+   "speaker": "angel"
+  },
+  "q05388.1": {
+   "speaker": "an angel",
+   "hearer": "man",
+   "hearerBasis": "gloss"
+  },
+  "q05389": {
+   "speaker": "an angel"
+  },
+  "q05395": {
+   "speaker": "Yahweh"
+  },
+  "q05399": {
+   "speaker": "angel"
+  },
+  "q05400": {
+   "speaker": "angel",
+   "hearer": "Joshua",
+   "hearerBasis": "acai"
+  },
+  "q05401": {
+   "speaker": "Yahweh"
+  },
+  "q05404": {
+   "speaker": "of Yahweh"
+  },
+  "q05405": {
+   "speaker": "angel"
+  },
+  "q05406": {
+   "speaker": "Zechariah"
+  },
+  "q05407": {
+   "speaker": "angel"
+  },
+  "q05408": {
+   "speaker": "Zechariah"
+  },
+  "q05409": {
+   "speaker": "angel"
+  },
+  "q05409.1": {
+   "speaker": "of Yahweh"
+  },
+  "q05410": {
+   "speaker": "Yahweh"
+  },
+  "q05410.t373": {
+   "speaker": "Zerubbabel"
+  },
+  "q05411": {
+   "speaker": "angel"
+  },
+  "q05412": {
+   "speaker": "Zechariah"
+  },
+  "q05413": {
+   "speaker": "angel"
+  },
+  "q05414": {
+   "speaker": "angel"
+  },
+  "q05415": {
+   "speaker": "Zechariah"
+  },
+  "q05416": {
+   "speaker": "angel"
+  },
+  "q05417": {
+   "speaker": "angel"
+  },
+  "q05418": {
+   "speaker": "Zechariah"
+  },
+  "q05419": {
+   "speaker": "angel"
+  },
+  "q05420": {
+   "speaker": "angel"
+  },
+  "q05421": {
+   "speaker": "angel"
+  },
+  "q05422": {
+   "speaker": "angel"
+  },
+  "q05423": {
+   "speaker": "angel"
+  },
+  "q05424": {
+   "speaker": "of Yahweh"
+  },
+  "q05425": {
+   "speaker": "of Yahweh"
+  },
+  "q05426": {
+   "speaker": "of Yahweh"
+  },
+  "q05426.1": {
+   "speaker": "Zechariah",
+   "hearer": "Joshua",
+   "hearerBasis": "acai"
+  },
+  "q05426.2": {
+   "speaker": "Yahweh"
+  },
+  "q05426.m37": {
+   "speaker": "Yahweh",
+   "hearer": "Joshua",
+   "hearerBasis": "acai"
+  },
+  "q05427": {
+   "speaker": "Bethel",
+   "hearer": "priests",
+   "hearerBasis": "gloss"
+  },
+  "q05428": {
+   "speaker": "Zechariah",
+   "hearer": "all",
+   "hearerBasis": "gloss"
+  },
+  "q05429": {
+   "speaker": "of Yahweh"
+  },
+  "q05430": {
+   "speaker": "Yahweh"
+  },
+  "q05432": {
+   "speaker": "Yahweh"
+  },
+  "q05444": {
+   "speaker": "Yahweh"
+  },
+  "q05447.1": {
+   "speaker": "people"
+  },
+  "q05447.t374": {
+   "speaker": "people"
+  },
+  "q05452": {
+   "speaker": "Yahweh",
+   "hearer": "Zechariah",
+   "hearerBasis": "acai"
+  },
+  "q05453": {
+   "speaker": "Yahweh",
+   "hearer": "Zechariah",
+   "hearerBasis": "acai"
+  },
+  "q05454": {
+   "speaker": "Yahweh"
+  },
+  "q05454.1": {
+   "speaker": "the chiefs of Judah"
+  },
+  "q05454.t376": {
+   "speaker": "father",
+   "hearer": "him",
+   "hearerBasis": "gloss"
+  }
+ }
+}

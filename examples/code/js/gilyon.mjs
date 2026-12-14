@@ -153,10 +153,19 @@ const ISO3 = { en: 'eng', ar: 'arb', fr: 'fra', hi: 'hin', id: 'ind', pt: 'por',
   'zh-Hant': 'zht', 'zh-Hans': 'zhs', fa: 'fas', gu: 'guj' };
 
 /** A collection named 'aquifer:<Resource>' or 'aquifer:<Resource>@<revision>' is read from Bible
- *  Aquifer and converted in memory (adapters/js/aquifer.mjs); any other name is a manifest address.
- *  `anchors`: the manifest address of an anchor table for it, if there is one.
+ *  Aquifer and converted in memory (adapters/js/aquifer.mjs); 'bcv:<dataset>' or
+ *  'bcv:<dataset>@<revision>' is read from a bcv-commons dataset on Hugging Face (adapters/js/bcv.mjs);
+ *  any other name is a manifest address.
+ *  `anchors`: with aquifer:, the manifest address of an anchor table for it, if there is one; with
+ *  bcv:, the folder of the label tables (default: the one on gilyon.org).
  *  -> {manifestUrl, read}: what chapter() takes as its first and last argument. */
 export async function adapted(name, book, language = null, anchors = null) {
+  const b = /^bcv:([a-z]+)(?:@([\w.-]+))?$/.exec(name);
+  if (b) {
+    const bcv = await import('../../../adapters/js/bcv.mjs');
+    const collection = await bcv.load({ dataset: b[1], book, revision: b[2] || 'main', labels: anchors || bcv.LABELS });
+    return { manifestUrl: collection.manifestUrl, read: bcv.reader(collection, getJson), report: collection.report };
+  }
   const m = /^aquifer:([A-Za-z0-9]+)(?:@([\w.-]+))?$/.exec(name);
   if (!m) return { manifestUrl: name, read: getJson };
   const aquifer = await import('../../../adapters/js/aquifer.mjs');

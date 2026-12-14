@@ -1,0 +1,51 @@
+{
+ "labels": "bcv/0.1",
+ "book": "JOS",
+ "license": "CC-BY-SA-4.0",
+ "attribution": "Made by the bcv-commons team (tools/build_bcv_labels.py, bcv-commons/gilyon) from: Hebrew Bible Speaker Layer, bcv-commons, CC BY 4.0; Addressees and Entity mentions, bcv-commons, CC BY-SA 4.0; ACAI Biblical Entity Data, copyright 2025 Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI; MACULA Hebrew (Clear Bible / Biblica), CC BY 4.0.",
+ "sources": {
+  "hebrew-speaker-layer": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer/tree/15ae891cd061bc7ce7b122b81bbd0509e643aa62",
+  "addressees": "https://huggingface.co/datasets/bcv-commons/addressees/tree/66845a6e6e36e14eb7ae0f8dc7895b14df58ce26",
+  "entity-mentions": "https://huggingface.co/datasets/bcv-commons/entity-mentions/tree/b020c13c68015aadc92beefedebda764217df2a8",
+  "acai": "https://github.com/BibleAquifer/ACAI/tree/c505654"
+ },
+ "created": "2026-12-14",
+ "entities": {
+  "ec7ca2dfa3b": {
+   "acai": "acai:deity:Lord",
+   "name": "LORD",
+   "gloss": "Yahweh"
+  },
+  "ee1a799baab": {
+   "acai": "acai:person:Joshua.2",
+   "name": "Joshua (Son of Nun)",
+   "gloss": "Joshua"
+  }
+ },
+ "characters": {
+  "c0001": "ec7ca2dfa3b",
+  "c0092": "ee1a799baab"
+ },
+ "quotations": {
+  "q01238": {
+   "speaker": "Yahweh",
+   "hearer": "Joshua",
+   "hearerBasis": "gloss"
+  },
+  "q01239": {
+   "speaker": "Joshua",
+   "hearer": "the officers",
+   "hearerBasis": "gloss"
+  },
+  "q01316": {
+   "speaker": "Yahweh",
+   "hearer": "Joshua",
+   "hearerBasis": "gloss"
+  },
+  "q01316.1": {
+   "speaker": "Joshua",
+   "hearer": "the people",
+   "hearerBasis": "gloss"
+  }
+ }
+}

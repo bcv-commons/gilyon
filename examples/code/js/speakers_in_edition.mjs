@@ -20,7 +20,9 @@
 //
 // Options: --helloao, --alignment, --iso, --scheme as in show_in_edition.mjs (default: the
 // Berean Standard Bible); --language TAG for labels where the translation gives no name;
-// --speakers, --addressees, --mentions to read the collections from other addresses.
+// --speakers, --addressees, --mentions to read the collections from other addresses. --speakers bcv:speakers
+// reads the bcv-commons speaker layer itself, for any book of the Hebrew Bible (adapters/js/bcv.mjs);
+// --labels then names the folder of its label tables.
 import { tokenizeWritten } from './verse_text/tokenize_written.js';
 import * as gilyon from './gilyon.mjs';
 import { alignment, baseChapters, chapterFingerprint, chapterText, editionPlace, verseMap } from './show_in_edition.mjs';
@@ -123,7 +125,8 @@ const verses = await chapterText(opt.helloao, book, chapter);
 const { aligned, message } = await alignment(opt.iso, opt.alignment, book, chapter, await chapterFingerprint(verses));
 const vmap = await verseMap(opt.scheme);
 const chapters = baseChapters(vmap, book, chapter);
-const { annotations: speeches } = await gilyon.chapter(opt.speakers, book, chapters);
+const spoken = await gilyon.adapted(opt.speakers, book, null, opt.labels);   // a manifest, or bcv:speakers
+const { annotations: speeches } = await gilyon.chapter(spoken.manifestUrl, book, chapters, null, spoken.read);
 const { annotations: heard } = await gilyon.chapter(opt.addressees, book, chapters);
 const { annotations: named } = await gilyon.chapter(opt.mentions, book, chapters);
 const hearers = new Map(heard.map((ann) => [ann.source.quotation, ann.links]));

@@ -555,6 +555,22 @@ in the application, and an anchor table gives some of them word anchors
 - **The study notes have no word anchors.** Each opens with words quoted
   from a translation that is not open, so there is no alignment to follow.
 
+- **Two identifiers for one quotation.** The bcv-commons adapter
+  (`adapters/js/bcv.mjs`) names a quotation under
+  `https://gilyon.org/adapted/bcv/`, the converted collection of Joshua
+  under `https://gilyon.org/collections/speakers/`. The two annotations
+  differ only in the word hints and the form of the selector. A link from
+  another collection (a passage fact `about` a speech) names the second.
+  Whether an adapter should mint the identifiers of a published collection
+  of the same data is open.
+- **Labels prepared ahead.** English names and ACAI identifiers are not in
+  the bcv-commons datasets on purpose, so the adapter reads them from a
+  table made in this repository (`collections/labels_bcv/`). Adding the
+  table makes the result share-alike (CC BY-SA 4.0, from ACAI), while the
+  speaker layer alone is CC BY 4.0. The format has no way to say which
+  links came from the table and which from the dataset, except
+  `x-labelBasis` on the labels.
+
 ## 28. Not yet verified
 
 - The status of the USFM Scripture Referencing Standard: its file says 1.0,
