@@ -3,8 +3,8 @@
 No dependencies beyond the Python standard library (and the copy of verse-text beside this file).
 
 The speaker and addressee collections name a speaker or hearer by the Hebrew
-words of the text that name them, and by an entity. They give a label in
-English only. This example finds the name in the translation being read,
+words of the text that name them, and by an entity. This example finds the
+name in the translation being read,
 through its word alignment, so the speaker is called what that translation
 calls them (Yosua, Josua, Josué ...):
 
@@ -12,8 +12,8 @@ calls them (Yosua, Josua, Josué ...):
   2. for a named person or group: how the translation renders the names of the
      same entity in the chapter (entity mention collection), so that a speaker
      or hearer named only by a pronoun ('to him') is still called by name;
-  3. otherwise a label of the collection in the language asked for, or in English,
-     marked as such.
+  3. otherwise a label of the collection in the language asked for, or the
+     Hebrew word, marked as such. No English is used unless asked for.
 
 Usage:
     python3 speakers_in_edition.py <BOOK> <chapter> [options]
@@ -71,12 +71,13 @@ def token_spans(text):
 
 
 def label(link, language):
-    """The collection's own label: in the language asked for, else English. -> (text, basis) or None."""
+    """The collection's own label: in the language asked for, else in Hebrew. -> (text, basis) or None."""
     labels = link.get("label", {})
     if language and language in labels:
         return labels[language], "label"
-    if "en" in labels:
-        return labels["en"], "English " + link.get("x-labelBasis", "label")
+    for tag in ("hbo", "arc"):
+        if tag in labels:
+            return labels[tag], "Hebrew"
     return None
 
 
@@ -97,6 +98,8 @@ def name(links, rel, mentions, aligned, verses, vmap, book, language):
         found = label(ln, language)
         if found:
             return found
+    if words and words["target"]["selector"].get("check"):            # the Hebrew words themselves
+        return " ".join(words["target"]["selector"]["check"].values()), "Hebrew"
     return "?", "no name"
 
 

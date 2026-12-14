@@ -4,15 +4,16 @@
 // verse-text beside this file.
 //
 // The speaker and addressee collections name a speaker or hearer by the Hebrew words of the
-// text that name them, and by an entity. They give a label in English only. This example finds
-// the name in the translation being read, through its word alignment, so the speaker is called
+// text that name them, and by an entity. This example finds the name in the translation being
+// read, through its word alignment, so the speaker is called
 // what that translation calls them (Yosua, Josua, Josué ...):
 //
 //   1. the words that name the speaker in this speech, as the translation renders them;
 //   2. for a named person or group: how the translation renders the names of the same entity in
 //      the chapter (entity mention collection), so that a speaker or hearer named only by a
 //      pronoun ('to him') is still called by name;
-//   3. otherwise a label of the collection in the language asked for, or in English, marked as such.
+//   3. otherwise a label of the collection in the language asked for, or the Hebrew word, marked as
+//      such. No English is used unless asked for.
 //
 // Usage:
 //     node speakers_in_edition.mjs <BOOK> <chapter> [options]
@@ -21,8 +22,7 @@
 // Options: --helloao, --alignment, --iso, --scheme as in show_in_edition.mjs (default: the
 // Berean Standard Bible); --language TAG for labels where the translation gives no name;
 // --speakers, --addressees, --mentions to read the collections from other addresses. --speakers bcv:speakers
-// reads the bcv-commons speaker layer itself, for any book of the Hebrew Bible (adapters/js/bcv.mjs);
-// --labels then names the folder of its label tables.
+// reads the bcv-commons speaker layer itself, for any book of the Hebrew Bible (adapters/js/bcv.mjs).
 import { tokenizeWritten } from './verse_text/tokenize_written.js';
 import * as gilyon from './gilyon.mjs';
 import { alignment, baseChapters, chapterFingerprint, chapterText, editionPlace, verseMap } from './show_in_edition.mjs';
@@ -70,11 +70,11 @@ function rendered(wordIds, ctx) {
   return out.join(' ').replace(/^[\s,.;:“”"']+|[\s,.;:“”"']+$/g, '') || null;
 }
 
-/** The collection's own label: in the language asked for, else English. -> [text, basis] or null. */
+/** The collection's own label: in the language asked for, else in Hebrew. -> [text, basis] or null. */
 function label(link, language) {
   const labels = link.label || {};
   if (language && labels[language]) return [labels[language], 'label'];
-  if (labels.en) return [labels.en, 'English ' + (link['x-labelBasis'] || 'label')];
+  for (const tag of ['hbo', 'arc']) if (labels[tag]) return [labels[tag], 'Hebrew'];
   return null;
 }
 
@@ -101,6 +101,8 @@ function name(allLinks, rel, ctx) {
     const found = label(ln, ctx.language);
     if (found) return found;
   }
+  const check = words?.target.selector.check;               // the Hebrew words themselves
+  if (check) return [Object.values(check).join(' '), 'Hebrew'];
   return ['?', 'no name'];
 }
 
@@ -125,7 +127,7 @@ const verses = await chapterText(opt.helloao, book, chapter);
 const { aligned, message } = await alignment(opt.iso, opt.alignment, book, chapter, await chapterFingerprint(verses));
 const vmap = await verseMap(opt.scheme);
 const chapters = baseChapters(vmap, book, chapter);
-const spoken = await gilyon.adapted(opt.speakers, book, null, opt.labels);   // a manifest, or bcv:speakers
+const spoken = await gilyon.adapted(opt.speakers, book);     // a manifest, or bcv:speakers
 const { annotations: speeches } = await gilyon.chapter(spoken.manifestUrl, book, chapters, null, spoken.read);
 const { annotations: heard } = await gilyon.chapter(opt.addressees, book, chapters);
 const { annotations: named } = await gilyon.chapter(opt.mentions, book, chapters);

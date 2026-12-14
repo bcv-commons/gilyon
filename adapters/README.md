@@ -14,7 +14,7 @@ the adapter is changed here, and an application takes the new version.
 | Adapter | Reads | Gives |
 |---|---|---|
 | [`js/aquifer.mjs`](js/aquifer.mjs) | The resources of [Bible Aquifer](https://github.com/BibleAquifer) that are ordered by Bible passage (study notes, translation notes), one JSON file per language and book | One annotation per note, at its verses, with the wording of each language asked for |
-| [`js/bcv.mjs`](js/bcv.mjs) | A bcv-commons dataset on Hugging Face (so far the Hebrew Bible Speaker Layer, `quotations.tsv`), any book of the Hebrew Bible | One annotation per quotation, on its Hebrew words, with the speaker; English labels and ACAI identifiers from a label table |
+| [`js/bcv.mjs`](js/bcv.mjs) | A bcv-commons dataset on Hugging Face (so far the Hebrew Bible Speaker Layer, `quotations.tsv`), any book of the Hebrew Bible | One annotation per quotation, on its Hebrew words, with the speaker by the words that name them and by the layer's identifier |
 
 ## Use
 
@@ -89,19 +89,20 @@ const collection = await load({ dataset: 'speakers', book: 'GEN' });
 ```
 
 The adapter reads the dataset's file from Hugging Face (`revision`: `main`,
-or a commit) and gives the same annotations, links and labels as the
-converted `speakers` collection of Joshua in `collections/`, with two
-differences: a selector has no `check` or `lexemes` hints (they need the
-word table; the specification makes them optional), and a span of more
-than one word is always a `Range`. The identifiers are
+or a commit) and gives one annotation per quotation, as the converted
+`speakers` collection of Joshua in `collections/` has them, with fewer
+links. A selector has no `check` or `lexemes` hints (they need the word
+table; the specification makes them optional), and a span of more than one
+word is always a `Range`. The identifiers are
 `https://gilyon.org/adapted/bcv/hebrew-speaker-layer/a/<quotation id>`.
 
-The datasets name people by neutral codes and carry no English. The
-English names and ACAI identifiers come from a **label table**, one file per
-book, prepared by [`tools/build_bcv_labels.py`](../tools/build_bcv_labels.py)
-and kept in `collections/labels_bcv/` for now (`labels`: its folder address;
-`false` for none). With the table the converted collection is CC BY-SA 4.0,
-as the table is; without it, the dataset's own licence.
+The datasets carry no English, on purpose, and neither does the adapter. A
+speaker is named by the Hebrew words that name them (labelled with their
+Hebrew lemmas) and by the speaker layer's identifier. A reader finds the
+name in the translation it shows, through that translation's word
+alignment: see `speakers_in_edition` in `examples/code/`. The links to
+entity codes that the Joshua collection has need the Entity mentions
+dataset.
 
 Try it (from `examples/code/js`):
 

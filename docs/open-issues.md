@@ -563,13 +563,16 @@ in the application, and an anchor table gives some of them word anchors
   another collection (a passage fact `about` a speech) names the second.
   Whether an adapter should mint the identifiers of a published collection
   of the same data is open.
-- **Labels prepared ahead.** English names and ACAI identifiers are not in
-  the bcv-commons datasets on purpose, so the adapter reads them from a
-  table made in this repository (`collections/labels_bcv/`). Adding the
-  table makes the result share-alike (CC BY-SA 4.0, from ACAI), while the
-  speaker layer alone is CC BY 4.0. The format has no way to say which
-  links came from the table and which from the dataset, except
-  `x-labelBasis` on the labels.
+- **No English in the data, a name in the translation.** The bcv-commons
+  datasets carry no English on purpose, and the adapter adds none. A reader
+  names a speaker or hearer as the translation it shows does, through the
+  word alignment (`examples/code/*/speakers_in_edition`). In Joshua, read
+  in an Indonesian translation, 191 of 213 names come from the translation.
+  Of the other 22, 19 are hearers that are common nouns or pronouns ('them',
+  'the men') whose words the alignment does not render; the example then
+  shows the Hebrew word, often a bare pronoun suffix. Three are entities the
+  book never names. Searching the rest of the book for the entity's name
+  would find none of the 22.
 
 ## 28. Not yet verified
 

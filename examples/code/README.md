@@ -114,9 +114,8 @@ such.
 
 ## Speakers named in a translation
 
-The speaker and addressee collections give each speaker and hearer an
-English label. They also name the Hebrew words that name the speaker in the
-text, and an entity. `speakers_in_edition` uses those words to find the name
+The speaker and addressee collections name each speaker and hearer by the
+Hebrew words that name them in the text, and by an entity. `speakers_in_edition` uses those words to find the name
 in the translation being read, through the same alignment, so no list of
 names per language is needed:
 
@@ -137,15 +136,17 @@ A name is taken, in this order:
    called by name;
 2. the translation's words for the Hebrew words that name the speaker in
    this speech ("the officers of the people");
-3. the collection's label in the language asked for (`--language`), else in
-   English, marked as such.
+3. the collection's label in the language asked for (`--language`), else the
+   Hebrew word, marked as such. English is used only when asked for.
 
 Each line says which of these it used. In the Indonesian edition above, 191
-of the 213 speaker and hearer names in Joshua come from the translation, and
-22 fall back to English: mostly hearers named only by a pronoun that has no
-named entity, whose words the content-word alignment does not cover.
-A list of names per language, kept beside the collection, would cover those
-(open issues §26).
+of the 213 speaker and hearer names in Joshua come from the translation.
+For 19 others the Hebrew word is shown: hearers named only by a pronoun or a
+common noun, whose words the content-word alignment does not cover. Three
+have no name: entities the book never names (open issues §27).
+
+`--speakers bcv:speakers` reads the speaker layer itself from Hugging Face,
+for any book of the Hebrew Bible (`adapters/js/bcv.mjs`, JavaScript only).
 
 ## Licence
 

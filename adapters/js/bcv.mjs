@@ -5,17 +5,17 @@
 // collection for one book, in memory: a manifest and one annotation document per chapter, without
 // body documents (spec section 16). Nothing is stored or republished.
 //
-//   load({ dataset, book, revision, labels })        fetch and convert
-//   convert({ dataset, book, text, revision, labels })  convert what was fetched (no network)
+//   load({ dataset, book, revision })                fetch and convert
+//   convert({ dataset, book, text, revision })       convert what was fetched (no network)
 //   reader(collection)                               a read function for a Gilyon reader
 //
 // Datasets known so far:
 //   speakers   bcv-commons/hebrew-speaker-layer, quotations.tsv   who speaks which words   CC BY 4.0
 //
-// The English labels of speakers and the ACAI identifiers of entities are not in the dataset. They
-// come from a label table prepared ahead (`labels`: one JSON file per book, made by
-// tools/build_bcv_labels.py), by the same rules as the collections converted in this repository.
-// Without a table the annotations have the dataset's own links only.
+// The datasets carry no English, on purpose, and neither does this module: a speaker is named by
+// the Hebrew words that name them and by the speaker layer's identifier. A reader names them in the
+// language of the translation it shows, through that translation's word alignment
+// (examples/code/*/speakers_in_edition).
 //
 // Unlike tools/convert_bcv_layers.py, this module has no word table: a selector carries no `check`
 // or `lexemes` hints (spec 7.3: optional), and a span of more than one word is always a `Range`.
@@ -25,7 +25,6 @@
 export const VERSION = '0.1';
 export const HF = 'https://huggingface.co/datasets/bcv-commons';
 export const HOME = 'https://gilyon.org/adapted/bcv';      // identifiers only; nothing is served there
-export const LABELS = 'https://gilyon.org/collections/labels_bcv/';
 
 const BOOKS = ('GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM '
   + 'EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL').split(' ');
@@ -99,17 +98,11 @@ function these(book, keys) {
   return { type: 'Words', ref: reference(book, sorted[0], sorted.at(-1)), words: sorted.map((k) => 'o' + k) };
 }
 
-function english(link, en, basis) {
-  if (en) { link.label = { ...(link.label || {}), en }; link['x-labelBasis'] = basis; }
-  return link;
-}
-
 // ---------------------------------------------------------------- conversion
 
-function speakers(book, rows, labels, home, method) {
+function speakers(book, rows, home, method) {
   const prefix = String(BOOKS.indexOf(book) + 1).padStart(2, '0');
-  const entities = labels?.entities || {}, characters = labels?.characters || {}, said = labels?.quotations || {};
-  const report = { annotations: 0, named: 0, far: 0, unresolved: 0, labels: { acai: 0, gloss: 0, none: 0 } };
+  const report = { annotations: 0, named: 0, far: 0, unresolved: 0 };
   const out = [];
   for (const r of rows) {
     if (!r.first.startsWith(prefix)) continue;
@@ -123,35 +116,20 @@ function speakers(book, rows, labels, home, method) {
     const links = [];
     const name = r.speaker ? { hbo: nfc(r.speaker) } : null;
     const refs = r.speaker_ref.split(/\s+/).filter(Boolean);
-    const words = said[r.id]?.speaker || null;              // the English of the words naming the speaker here
     if (refs.length) {
       if (refs.every((k) => KEY.test(k) && k.startsWith(prefix))) {
-        links.push(english({ rel: 'speaker', target: { text: 'heb', selector: these(book, refs), anchoring: { status: 'authored' } },
-          ...(name ? { label: name } : {}) }, words, 'gloss'));
+        links.push({ rel: 'speaker', target: { text: 'heb', selector: these(book, refs), anchoring: { status: 'authored' } },
+          ...(name ? { label: name } : {}) });
         report.named += 1;
       } else {
         report.far += 1;                                     // the naming words are in another book
       }
     }
-    const code = characters[r.speaker_id];
-    const entity = code ? entities[code] || {} : {};
     if (r.speaker_id) {
       const proper = r.speaker_name ? { hbo: nfc(r.speaker_name) } : name;
-      const link = { rel: 'speaker', entity: 'bcv-speaker:' + r.speaker_id, ...(proper ? { label: proper } : {}) };
-      if (entity.name) english(link, entity.name, 'acai'); else english(link, words || entity.gloss, 'gloss');
-      links.push(link);
+      links.push({ rel: 'speaker', entity: 'bcv-speaker:' + r.speaker_id, ...(proper ? { label: proper } : {}) });
     }
-    if (code) {
-      const link = { rel: 'speaker', entity: 'bcv-entity:' + code };
-      if (entity.name) english(link, entity.name, 'acai'); else english(link, words || entity.gloss, 'gloss');
-      links.push(link);
-      if (entity.acai) links.push(english({ rel: 'speaker', entity: entity.acai }, entity.name, 'acai'));
-    }
-    if (links.length) {
-      ann.links = links;
-      report.labels[links.some((l) => l['x-labelBasis'] === 'acai') ? 'acai'
-        : links.some((l) => l.label?.en) ? 'gloss' : 'none'] += 1;
-    }
+    if (links.length) ann.links = links;
     const src = { quotation: r.id, level: Number(r.level), found: r.basis };
     if (r.parent) src.parent = r.parent;
     if (r.speaker_basis) src.speakerBasis = r.speaker_basis;
@@ -167,21 +145,16 @@ function speakers(book, rows, labels, home, method) {
 }
 
 const DESCRIPTION = {
-  speakers: (book, url, labelled) => `Who speaks which words in ${NAMES[book]}: every quotation of the Hebrew Bible `
+  speakers: (book, url) => `Who speaks which words in ${NAMES[book]}: every quotation of the Hebrew Bible `
     + `Speaker Layer, read from ${url} and converted to Gilyon where it is read; this collection is not stored or `
     + 'published by anyone. Each annotation is one quotation, on the Hebrew words from its first to its last, by the '
     + 'source\'s own MACULA identifiers. The speaker is in `links`: the words of the text that name the speaker, with '
-    + 'the Hebrew lemmas as label, and the speaker layer\'s identifier of the person or group'
-    + (labelled ? '; where the Entity mentions dataset joins that identifier to one entity, also the entity\'s code '
-      + '(`bcv-entity:`) and its ACAI identifier where known' : '')
-    + '. `source.level`, `source.parent`, `source.found`, `source.speakerBasis`, `source.quoteType` and '
-    + '`source.divine` are the source\'s own values. Anchoring is `derived`: the source starts from the quotation '
-    + 'marks of English translations, carried to the Hebrew words through a word alignment; no person has confirmed '
-    + 'the spans. Changes from the original: the source\'s other tables are not included; a link to the speaker\'s '
-    + 'words is left out where those words are in another book'
-    + (labelled ? '; English labels are added from a label table (`label.en`, marked by `x-labelBasis`: `acai` for '
-      + 'the name ACAI gives the entity, `gloss` for the MACULA glosses of the words that name the speaker, a '
-      + 'description rather than a name), and the entity code and ACAI identifier as said' : '') + '.',
+    + 'the Hebrew lemmas as label, and the speaker layer\'s identifier of the person or group, the same in every '
+    + 'quotation they speak. `source.level`, `source.parent`, `source.found`, `source.speakerBasis`, '
+    + '`source.quoteType` and `source.divine` are the source\'s own values. Anchoring is `derived`: the source starts '
+    + 'from the quotation marks of English translations, carried to the Hebrew words through a word alignment; no '
+    + 'person has confirmed the spans. Changes from the original: the source\'s other tables are not included; a '
+    + 'link to the speaker\'s words is left out where those words are in another book; no labels are added.',
 };
 
 /** Convert one book of a dataset.
@@ -189,9 +162,8 @@ const DESCRIPTION = {
  *  book      'JOS'.
  *  text      the dataset file's text, as published.
  *  revision  the revision it was read at, for the record ('main').
- *  labels    optional: the label table of this book (what build_bcv_labels.py writes).
  *  -> collection {id, manifestUrl, manifest, files: Map(path -> object), bytes: Map(path -> Uint8Array), report} */
-export async function convert({ dataset, book, text, revision = 'main', labels = null }) {
+export async function convert({ dataset, book, text, revision = 'main' }) {
   const info = DATASETS[dataset];
   if (!info) throw new Error(`unknown dataset ${dataset}: one of ${Object.keys(DATASETS).join(', ')}`);
   if (!BOOKS.includes(book)) throw new Error(`no such book of the Hebrew Bible: ${book}`);
@@ -200,16 +172,14 @@ export async function convert({ dataset, book, text, revision = 'main', labels =
   if (lacking.length) throw new BcvFormatError(`${info.file} is not in the form this adapter knows`, lacking.map((c) => `no column ${c}`));
   const problems = rows.filter((r) => !r.id || !KEY.test(r.first)).map((r) => `row ${r.id || '?'}: first ${r.first}`);
   if (problems.length) throw new BcvFormatError(`${info.file} has rows this adapter cannot read`, problems);
-  if (labels && (labels.labels !== 'bcv/0.1' || labels.book !== book)) throw new BcvFormatError(`the label table is not one for ${book}`);
 
   const home = `${HOME}/${info.repository}`, root = `${home}/${book}`, low = book.toLowerCase();
   const method = `${HF}/${info.repository}`, url = `${method}/tree/${revision}`;
-  const { out, report } = speakers(book, rows, labels, home, method);
-  const description = DESCRIPTION[dataset](book, url, Boolean(labels));
+  const { out, report } = speakers(book, rows, home, method);
+  const description = DESCRIPTION[dataset](book, url);
   const credit = { license: info.license,
-    attribution: `${info.attribution}${labels ? ` Labels: ${labels.attribution}` : ''} Converted to Gilyon where it is read, `
-      + `by the bcv-commons adapter ${VERSION}; changes are listed in the description.` };
-  if (labels && info.license !== labels.license) credit.license = labels.license;   // the labels are share-alike
+    attribution: `${info.attribution} Converted to Gilyon where it is read, by the bcv-commons adapter ${VERSION}; `
+      + 'changes are listed in the description.' };
 
   const chapters = new Map();
   for (const x of out) {
@@ -248,26 +218,14 @@ function lastChapter(ref) {
 // ---------------------------------------------------------------- fetching
 
 /** Fetch one book of a dataset from Hugging Face and convert it.
- *  revision  'main' for the latest, or a commit to pin what is read.
- *  labels    the folder address of the label tables (default LABELS), what labelTable() returns, or
- *            false for none. */
-export async function load({ dataset, book, revision = 'main', labels = LABELS, fetcher = fetch }) {
+ *  revision  'main' for the latest, or a commit to pin what is read. */
+export async function load({ dataset, book, revision = 'main', fetcher = fetch }) {
   const info = DATASETS[dataset];
   if (!info) throw new Error(`unknown dataset ${dataset}: one of ${Object.keys(DATASETS).join(', ')}`);
   const url = `${HF}/${info.repository}/resolve/${revision}/${info.file}`;
   const res = await fetcher(url);
   if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
-  const text = await res.text();
-  const table = typeof labels === 'string' ? await labelTable(labels, book, fetcher) : labels || null;
-  return convert({ dataset, book, text, revision, labels: table });
-}
-
-/** The label table of one book, from a folder of label tables. */
-export async function labelTable(folder, book, fetcher = fetch) {
-  const url = new URL(`${book}.json`, folder.endsWith('/') ? folder : folder + '/').href;
-  const res = await fetcher(url);
-  if (!res.ok) throw new Error(`${url}: HTTP ${res.status}`);
-  return res.json();
+  return convert({ dataset, book, text: await res.text(), revision });
 }
 
 /** A read function over a converted collection (see aquifer.mjs: the same contract). */

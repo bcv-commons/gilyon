@@ -14,5 +14,4 @@ repository.
 Hebrew Bible Speaker Layer (huggingface.co/datasets/bcv-commons/hebrew-speaker-layer,
 revision `15ae891c`), with two of its comment lines, unchanged apart from the
 selection; CC BY 4.0, bcv-commons, building on MACULA Quotation and Speaker
-Data (Clear Bible, CC BY 4.0). `labels-jos.json` is the part of
-`collections/labels_bcv/JOS.json` those quotations use (CC BY-SA 4.0).
+Data (Clear Bible, CC BY 4.0).
