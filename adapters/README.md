@@ -78,8 +78,8 @@ the adapter then leaves the note at its verses and names it in
 ([`tools/build_aquifer_anchors.py`](../tools/build_aquifer_anchors.py)).
 
 One table exists so far, for Aquifer's copy of the unfoldingWord Translation
-Notes on Joshua: 990 of its 1,030 notes, with the anchors of the
-[Translation Notes collection](../collections/README.md). It is in
+Notes on Joshua: 990 of its 1,030 notes, with the anchors of a
+collection of the same notes that has been removed since. It is in
 `collections/anchors_aquifer_tn/` for now and may move to another host; its
 address is an argument, not part of the adapter.
 

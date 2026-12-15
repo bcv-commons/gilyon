@@ -385,4 +385,4 @@ alignment itself is right.
 | ACAI entity mentions | `identifying` annotations with `denotes` links, on the word identifiers the source already has; a speech is a `classifying` annotation with a `speaker` link. |
 | Berean Annotated Bible | Each annotation written into the text of the translation becomes an annotation on the words rendered by the word it follows, through the publisher's interlinear tables (method `aligned-word/1`). |
 
-The first two rows are outlines. For the last four a converter is in `tools/` (`convert_tn.py`, `convert_tsk.py`, `convert_acai.py`, `convert_bab.py`), and its output on Joshua is in `collections/`. The first and third of those outputs are withdrawn from the catalogue: an adapter now reads both sources for the whole Bible.
+The first two rows are outlines. For the last four a converter is in `tools/` (`convert_tn.py`, `convert_tsk.py`, `convert_acai.py`, `convert_bab.py`), and its output on Joshua is in `collections/`. The first and third of those outputs were withdrawn and removed: an adapter now reads both sources for the whole Bible.

@@ -281,7 +281,7 @@ the files a passage needs (§16.5). Open:
 ## 23. Findings from converting a second source
 
 The notes on Joshua of the unfoldingWord Translation Notes were converted
-with `tools/convert_tn.py` (collection `collections/eng_tn/`): 1,030 notes,
+with `tools/convert_tn.py` (collection `collections/eng_tn/`, removed since): 1,030 notes,
 of which 1,005 carry a Hebrew quotation. All 1,005 were resolved to word
 identifiers: 998 by comparing letters and vowel points, 7 through a
 written/read variant. Nothing below is decided.
@@ -327,7 +327,7 @@ written/read variant. Nothing below is decided.
 
 Two more sources were converted for Joshua: the Treasury of Scripture
 Knowledge (`tools/convert_tsk.py`, collection `collections/eng_tsk/`) and the
-ACAI entity data (`tools/convert_acai.py`, collection `collections/acai/`).
+ACAI entity data (`tools/convert_acai.py`, collection `collections/acai/`, removed since).
 One rule of the specification was changed for them; the rest is not decided.
 
 - **An annotation whose content is its links needed a body.** §6.1 required
@@ -569,10 +569,11 @@ in the application, and an anchor table gives some of them word anchors
   while the other collections are on Nestle 1904. Of ACAI's 84,208 word
   identifiers, 8,796 name another word in Nestle 1904, so the two cannot be
   joined by identifier. No mapping between the editions is registered.
-- **The same notes twice.** `collections/eng_tn/` and `collections/acai/` hold
+- **The same notes twice.** `collections/eng_tn/` and `collections/acai/` held
   for Joshua what the adapters read for every book, under other identifiers.
-  Both were withdrawn from the catalogue on 2026-12-15 in favour of the
-  adapters. An application that stored an identifier of either finds nothing
+  Both were withdrawn and removed on 2026-12-15 in favour of the
+  adapters. The links of `collections/anchors_aquifer_tn/` to the notes of the
+  first lead nowhere now. An application that stored an identifier of either finds nothing
   under it in the adapted collection.
 - **A quotation in another edition's spelling.** 1,110 New Testament notes of
   unfoldingWord quote Greek that Nestle 1904 does not have in that form. They
@@ -602,7 +603,7 @@ in the application, and an anchor table gives some of them word anchors
 
 - **What the word check found.** On 2026-12-15 every word identifier in the
   collections here was found in the pinned texts. Two `check` values of
-  `collections/eng_tn/`, and the same two in its anchor table
+  `collections/eng_tn/` (removed since), and the same two in its anchor table
   (`o060160030021`, `o060240220051`), have a meteg where the pinned text has
   an accent. The anchors are right; the values are not corrected yet.
   In the Greek text 30 of the words unfoldingWord's notes are placed on differ

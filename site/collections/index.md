@@ -39,9 +39,8 @@ not ask to be listed; we listed their openly licensed data.
 Four collections of bcv-commons data on Joshua (speakers, addressees, entity
 mentions, passage facts) were withdrawn and removed on 2026-12-15: the first
 four sources above replace them. The Translation Notes and the ACAI entities on
-Joshua were withdrawn the same day; `unfoldingword:en_tn` and `acai:entities`
-replace them, for every book those sources have. Their files are still at
-their addresses, and are not kept up to date.
+Joshua were withdrawn and removed the same day; `unfoldingword:en_tn` and `acai:entities`
+replace them, for every book those sources have.
 
 The catalogue points to collections where their publishers host them, and to
 translations of them published by others. The catalogue itself holds no annotations and
