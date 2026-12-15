@@ -138,9 +138,9 @@ def chapter(manifest_url, book, chapters, language=None):
 
 
 def wording(body):
-    """The text of a body, marked when it is a machine translation (spec 9.1 rule 3)."""
-    machine = body.get("translation", {}).get("status") == "machine"
-    return ("(machine translation) " if machine else "") + body["value"]
+    """The text of a body, marked when it is a machine translation or one of unstated origin (spec 9.1 rules 3 and 6)."""
+    mark = {"machine": "(machine translation) ", "unstated": "(translation, not stated how it was made) "}
+    return mark.get(body.get("translation", {}).get("status"), "") + body["value"]
 
 
 def title(obj, language="en"):

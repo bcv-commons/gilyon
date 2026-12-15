@@ -18,6 +18,7 @@ place where those addresses are decided:
   /0.1/examples/...           examples/...
   /registries/<name>.json     registries/<name>.json
   /adapters/js/<name>.mjs     the adapters registered in registries/adapters.json
+  /adapters/acai-index.json   the index the ACAI adapter needs
   /ns                         site/ns.md
   /docs/<name>                docs/<name>.md
   /governance                 GOVERNANCE.md
@@ -131,6 +132,7 @@ def main():
         files[f"registries/{p.name}"] = f"/registries/{p.name}"
     for e in json.loads((ROOT / "registries" / "adapters.json").read_text(encoding="utf-8"))["entries"]:
         files[e["source"]] = f"/{e['source']}"             # the code the registry names
+    files["adapters/acai-index.json"] = "/adapters/acai-index.json"    # what adapters/js/acai.mjs looks up
     for p in sorted((ROOT / "examples").rglob("*.json")):
         rel = p.relative_to(ROOT).as_posix()
         if rel.startswith("examples/code/"):               # scripts, read on GitHub

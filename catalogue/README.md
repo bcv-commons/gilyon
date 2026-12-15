@@ -42,7 +42,8 @@ The published catalogue (`https://gilyon.org/collections/…`) is built from
   and is read through an adapter: `adapter`, a name registered in
   `registries/adapters.json`, and `datasets`, what the adapter is asked to
   read. For example `{ "type": "adapted", "adapter": "bcv", "datasets":
-  ["speakers", "entities"] }`. No address of code can be given.
+  ["speakers", "entities"] }`. No address of code can be given. `anchors` can
+  name anchor tables made for a dataset: `{ "<dataset>": ["<manifest>"] }`.
 - A source of `"type": "withdrawn"` keeps entries of collections that are no
   longer offered: `entries`, each with `manifest` and, where there is one,
   `replacedBy`, the `id` of the entry to use instead.
@@ -73,4 +74,5 @@ uv run --with jsonschema tools/build_catalogue.py codeowners --out .github/CODEO
 environment variable `NODE` names the program if it is not `node`. It reads
 every book, which takes some minutes, unless neither the data nor the adapter
 has changed since the last check; `--full` checks again all the same. Do that
-after a change of the schema or the validator.
+after a change of the schema or the validator. The words of the pinned base
+texts, about 25 MB to fetch, are kept in `.cache/words`.

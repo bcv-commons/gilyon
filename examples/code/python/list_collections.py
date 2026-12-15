@@ -32,6 +32,8 @@ def main():
         print(f"  adapter:     {s['adapter']['name']}:{s['adapter']['dataset']}   (JavaScript, adapters/js)")
         for x in s["sources"]:
             print(f"  source:      {x['url']}" + (f" at {x['revision'][:8]}" if x.get("revision") else ""))
+        for x in s.get("anchors", []):
+            print(f"  words from:  {x['manifest']}   ({x.get('annotations', '?')} annotations)")
         print(f"  licence:     {s['license']}")
         print(f"  books:       {len(s.get('books', []))}   annotations: {s.get('annotations', '?')}")
         checked = s.get("checked", {})

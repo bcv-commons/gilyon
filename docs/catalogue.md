@@ -60,8 +60,14 @@ to ask it for, the addresses of the data and the revisions that were checked.
 | **In an application** | Use the adapters you have chosen to include, and skip entries for others. |
 
 Listed so far, over the whole Bible: five bcv-commons datasets, two resources
-of Bible Aquifer in up to ten languages, and the cross references and 24
+of Bible Aquifer in up to ten languages, the ACAI entities, the unfoldingWord
+Translation Notes (the books released), and the cross references and 24
 commentaries of the Free Use Bible API.
+
+Where a source names only verses, its entry can name an **anchor table**, a
+collection that gives its annotations their Hebrew or Greek words (`anchors`).
+In the publisher file it stands beside the datasets: `"anchors": { "<dataset>":
+["<address of the table's manifest>"] }`.
 
 A source is read at one fixed state: a commit, or for the Free Use Bible API
 the SHA-256 it states for each of its sources. While neither that nor the
@@ -188,8 +194,9 @@ explicit about which group a claim is in.
 | Every file is valid Gilyon, and the cross-file rules hold | `valid` | Built |
 | A translation names its collection, and its bodies fit the collection's annotations | `translation` | Built |
 | How many translated bodies are stale; how many are machine-made, reviewed, human | `checked.stale`, `checked.bodies` | Built |
-| Every word identifier exists in the pinned release of the base text | `words` | Not built |
-| `check` values match the base text | `surface` | Not built |
+| Every word identifier exists in the pinned release of the base text (§5.2 rule 6) | `words` | Built, for the releases `registries/base-texts.json` gives a file for |
+| `check` values match the base text | `surface` | Built, likewise |
+| An anchor table of an adapted source is valid; how many annotations it places, and how many of its anchors are stale | `anchors[].annotations`, `anchors[].stale` | Built |
 
 What an entry says about a collection (its identifier, licence, languages,
 books) is read from the manifest. Nobody types it, so it cannot disagree

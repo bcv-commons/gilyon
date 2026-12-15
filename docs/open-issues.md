@@ -232,8 +232,10 @@ listed under the collection they translate (§16.3). The catalogue is kept as
 one file per registered publisher, and its entries are read from the
 publishers' manifests. The process is proposed in `docs/catalogue.md`. Open:
 
-- The checks have run against local test servers only. The check that word
-  identifiers exist in the pinned release is not implemented.
+- The checks have run against local test servers only. Word
+  identifiers are looked up only for releases whose file is in
+  `registries/base-texts.json` (`artefacts`); for another release the check is
+  not made, and the entry does not claim it.
 - The cross-origin check covers the manifest, not every file.
 - A collection published as anchors only (§16.2 rule 5) declares no
   language, so it appears in no language slice and its source language is
@@ -524,10 +526,10 @@ in the application, and an anchor table gives some of them word anchors
 
 - **A translation whose making is not stated.** Aquifer gives a review
   level per note and does not say whether a translation was made by a
-  person or by software. `translation.status` has no value for that, and
-  `sourceDigest` can only be given inside `translation`. The adapter gives
-  such a body `translationOf` and no `translation`, so its digest is lost
-  and a Consumer cannot tell that the translation is unreviewed.
+  person or by software. Since 2026-12-15 `translation.status` has the value
+  `unstated` for that (§9.1), and the adapter uses it, without a
+  `sourceDigest`: which state of the English was translated is not known
+  either, so such a translation is never found stale. Not reviewed.
 - **The join of an anchor table is a convention.** The table is a collection
   with anchors only, and the adapter makes annotations with the same
   identifiers. The digest of the wording an anchor was made on is in an
@@ -543,8 +545,8 @@ in the application, and an anchor table gives some of them word anchors
   that address.
 - **An adapted source in the catalogue.** Since 2026-12-15 the catalogue lists
   such sources apart from collections, by the name of a registered adapter
-  (§16.4). Open: an entry cannot name an anchor table that goes with the
-  source; the numbers are for all books together; and the adapters registered
+  (§16.4). An entry can name the anchor tables that go with its source
+  (`anchors`). Open: the numbers are for all books together; and the adapters registered
   are in JavaScript, so a reader in another language has to write its own.
 - **Verse numbering.** Aquifer's references are taken to be in the English
   numbering, for both resources tried. The source does not say.
@@ -557,6 +559,23 @@ in the application, and an anchor table gives some of them word anchors
   in part French (168) and Chinese (25).
 - **The study notes have no word anchors.** Each opens with words quoted
   from a translation that is not open, so there is no alignment to follow.
+
+- **An index for a source that has none.** ACAI keeps one file per entity and
+  no list by book. `adapters/acai-index.json` (identifiers and chapter
+  numbers) is made here so that a reader can find the files it needs. It is
+  the one piece of generated data an adapter depends on; a list kept by ACAI
+  itself would make it unnecessary. Not yet proposed to ACAI.
+- **Two Greek editions.** ACAI's New Testament words are those of SBLGNT,
+  while the other collections are on Nestle 1904. Of ACAI's 84,208 word
+  identifiers, 8,796 name another word in Nestle 1904, so the two cannot be
+  joined by identifier. No mapping between the editions is registered.
+- **The same notes twice.** The unfoldingWord Translation Notes on Joshua are
+  in `collections/eng_tn/` and are read by the adapter for every released
+  book, and ACAI's Joshua is in `collections/acai/`. The identifiers differ.
+  Whether the copies are withdrawn is open.
+- **A quotation in another edition's spelling.** 1,110 New Testament notes of
+  unfoldingWord quote Greek that Nestle 1904 does not have in that form. They
+  stay at their verses.
 
 - **Two identifiers for one quotation.** The bcv-commons adapter
   (`adapters/js/bcv.mjs`) names a quotation under
@@ -579,6 +598,15 @@ in the application, and an anchor table gives some of them word anchors
   a noun for the women spoken to. A reader that names such a hearer by the
   lemma shows the verb ('gempar' in Indonesian). Not yet reported to the
   dataset's maintainers.
+
+- **What the word check found.** On 2026-12-15 every word identifier in the
+  collections here was found in the pinned texts. Two `check` values of
+  `collections/eng_tn/`, and the same two in its anchor table
+  (`o060160030021`, `o060240220051`), have a meteg where the pinned text has
+  an accent. The anchors are right; the values are not corrected yet.
+  In the Greek text 30 of the words unfoldingWord's notes are placed on differ
+  from the word form read elsewhere, in those looked at by a dash or a letter beside one (`n49005009001`); which
+  file is at fault has not been looked into.
 
 ## 28. Not yet verified
 

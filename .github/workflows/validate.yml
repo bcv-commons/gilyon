@@ -30,6 +30,21 @@ jobs:
             fi
           done
 
+      - uses: actions/cache@v4
+        with:
+          path: .cache/words
+          key: words-${{ hashFiles('registries/base-texts.json') }}
+
+      - name: Word identifiers are those of the pinned base texts
+        run: |
+          python tools/validate.py --words examples/*.gilyon.json examples/collection-parts/manifest.json collections/*/manifest.json
+          for f in examples/invalid-words/*.gilyon.json; do
+            if python tools/validate.py --words "$f" > /dev/null; then
+              echo "::error file=$f::validates, but must fail"
+              exit 1
+            fi
+          done
+
       - name: The example catalogue is what its publisher files and state give
         run: python tools/build_catalogue.py build --dir examples/catalogue --check examples/catalogue/published
 

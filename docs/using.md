@@ -67,6 +67,14 @@ node fetch_chapter.mjs RUT 1 helloao:commentary:tyndale
 node show_in_edition.mjs RUT 1 --collection helloao:cross-references
 ```
 
+Two more read the Translation Notes of unfoldingWord, placed on the Hebrew or
+Greek words they quote, and the people, places and things of the ACAI data:
+
+```
+node show_in_edition.mjs RUT 1 --collection unfoldingword:en_tn --language en
+node fetch_chapter.mjs RUT 1 acai:entities
+```
+
 ## The steps an application takes
 
 1. **Find collections.** Fetch `https://gilyon.org/collections/index.json`,

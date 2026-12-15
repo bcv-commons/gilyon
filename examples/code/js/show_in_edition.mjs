@@ -21,7 +21,8 @@
 // Options (defaults: the Berean Standard Bible):
 //     --collection URL   manifest of the Gilyon collection, or aquifer:<Resource> to read that
 //                        resource from Bible Aquifer and convert it in memory (adapters/js);
-//                        also bcv:<dataset>, helloao:cross-references, helloao:commentary:<id>
+//                        also bcv:<dataset>, helloao:cross-references, helloao:commentary:<id>,
+//                        acai:entities, unfoldingword:en_tn
 //     --anchors URL      with aquifer:<Resource>: the manifest of its word anchors
 //     --language TAG     language of the wording to show, where the collection has it
 //     --helloao ID       the translation's id at bible.helloao.org          (BSB)
@@ -134,6 +135,18 @@ export function baseChapters(vmap, book, chapter) {
     if (spine.startsWith(book + ' ') && edition.startsWith(`${book} ${chapter}:`)) out.add(Number(spine.split(' ')[1].split(':')[0]));
   }
   return [...out].sort((a, b) => a - b);
+}
+
+/** The chapters, in another numbering, whose verses the chapter shown has: where a collection counts verses as
+ *  English Bibles do, a translation with Hebrew numbering needs its Malachi 4 for Malachi 3. `from` is that
+ *  numbering's verseMap. */
+export function chaptersIn(from, vmap, book, chapter) {
+  const out = new Set();
+  for (const [spine, other] of Object.entries(from)) {
+    if (!spine.startsWith(book + ' ') || !other.startsWith(book + ' ')) continue;
+    if (editionPlace(vmap, book, ...spine.split(' ')[1].split(':').map(Number))[0] === chapter) out.add(Number(other.split(' ')[1].split(':')[0]));
+  }
+  return [...out];
 }
 
 // ---------------------------------------------------------------- 3. placing an annotation
@@ -261,15 +274,15 @@ const book = positional[0], chapter = Number(positional[1]);
 const verses = await chapterText(opt.helloao, book, chapter);
 const { aligned, message } = await alignment(opt.iso, opt.alignment, book, chapter, await chapterFingerprint(verses));
 const vmap = await verseMap(opt.scheme);
-const wanted = baseChapters(vmap, book, chapter);
-const { manifestUrl, read } = await gilyon.adapted(opt.collection, book, opt.language, opt.anchors, wanted);
-const { manifest, annotations } = await gilyon.chapter(manifestUrl, book, wanted, opt.language, read);
+const numberings = new Map([[opt.scheme, vmap]]);            // the numberings the collection's references use
+const mapOf = async (name) => { if (!numberings.has(name)) numberings.set(name, await verseMap(name)); return numberings.get(name); };
+const wanted = new Set(baseChapters(vmap, book, chapter));
+const also = async (name) => chaptersIn(await mapOf(name), vmap, book, chapter).forEach((c) => wanted.add(c));
+if (/^(helloao|unfoldingword):/.test(opt.collection)) await also('eng');   // read by chapter, in the English numbering
+const { manifestUrl, read } = await gilyon.adapted(opt.collection, book, opt.language, opt.anchors, [...wanted]);
+for (const t of Object.values((await read(manifestUrl)).texts ?? {})) await also(t.versification ?? 'org');
+const { manifest, annotations } = await gilyon.chapter(manifestUrl, book, [...wanted], opt.language, read);
 const numberingOf = (target) => manifest.texts?.[target.text]?.versification ?? 'org';
-const numberings = new Map();                               // the numberings the collection's references use
-for (const t of Object.values(manifest.texts ?? {})) {
-  const name = t.versification ?? 'org';
-  if (!numberings.has(name)) numberings.set(name, name === opt.scheme ? vmap : await verseMap(name));
-}
 
 console.log(`${book} ${chapter} in ${opt.helloao}, with: ${gilyon.title(manifest)}`);
 console.log(`Annotations: ${manifest.license}, ${manifest.attribution ?? ''}`);

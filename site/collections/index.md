@@ -30,11 +30,13 @@ not limited to Joshua:
 | Passage facts, CC BY only (`bcv:facts-cc-by`) | The 39,842 of them whose sources are not share-alike | CC BY 4.0, bcv-commons |
 | Aquifer Open Study Notes (`aquifer:AquiferOpenStudyNotes`) | 16,923 study notes in English, and all or part of them in nine other languages | CC BY-SA 4.0, Mission Mutual; an adaptation of the Tyndale Open Study Notes |
 | unfoldingWord Translation Notes (`aquifer:UWTranslationNotes`) | 94,186 notes for translators on 62 books in English, and part of them in nine other languages | CC BY-SA 4.0, unfoldingWord; as published by [Bible Aquifer](https://github.com/BibleAquifer) |
+| unfoldingWord Translation Notes (`unfoldingword:en_tn`) | The same notes in English from unfoldingWord itself, at its latest release, placed on the Hebrew or Greek words they quote: 91,507 of the 92,845 notes that quote words. Found by software and not reviewed | CC BY-SA 4.0. The original work by unfoldingWord is available from [unfoldingword.org/utn](https://www.unfoldingword.org/utn) |
+| ACAI entities (`acai:entities`) | 124,979 places in the Bible where a person, place, group, deity, animal, plant or object is named, referred to, the subject of a verb, or speaking. New Testament: on the words of SBLGNT | CC BY-SA 4.0, [ACAI Biblical Entity Data](https://github.com/BibleAquifer/ACAI), Mission Mutual |
 | Cross references (`helloao:cross-references`) | The cross references of 29,321 verses, each with its score by votes | CC BY 4.0, [OpenBible.info](https://www.openbible.info/labs/cross-references/); served by the [Free Use Bible API](https://bible.helloao.org) |
 | 24 commentaries (`helloao:commentary:…`) | 215,033 notes: 21 commentaries in English, two in German, one in Dutch; some on the whole Bible, some on a few books | Public domain; the Tyndale notes CC BY-SA 4.0, Tyndale House Publishers. Served by the Free Use Bible API |
 
-Bible Aquifer and AO Lab, which runs the Free Use Bible API, did not ask to be
-listed; we listed their openly licensed data.
+Bible Aquifer, unfoldingWord and AO Lab, which runs the Free Use Bible API, did
+not ask to be listed; we listed their openly licensed data.
 
 Four collections of bcv-commons data on Joshua (speakers, addressees, entity
 mentions, passage facts) were withdrawn and removed on 2026-12-15: the first

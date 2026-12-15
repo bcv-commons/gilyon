@@ -130,9 +130,10 @@ export async function chapter(manifestUrl, book, chapters, language = null, read
   return { manifest, annotations };
 }
 
-/** The text of a body, marked when it is a machine translation (spec 9.1 rule 3). */
+/** The text of a body, marked when it is a machine translation or one of unstated origin (spec 9.1 rules 3 and 6). */
 export function wording(body) {
-  return (body.translation?.status === 'machine' ? '(machine translation) ' : '') + body.value;
+  const mark = { machine: '(machine translation) ', unstated: '(translation, not stated how it was made) ' };
+  return (mark[body.translation?.status] ?? '') + body.value;
 }
 
 export function title(obj, language = 'en') {
@@ -161,8 +162,10 @@ const ISO3 = { en: 'eng', ar: 'arb', fr: 'fra', hi: 'hin', id: 'ind', pt: 'por',
  *  any other name is a manifest address.
  *  'helloao:cross-references' and 'helloao:commentary:<id>' are read from the Free Use Bible API
  *  (adapters/js/helloao.mjs; always its current state).
+ *  'unfoldingword:en_tn' (the Translation Notes, adapters/js/unfoldingword.mjs) and 'acai:entities' (ACAI,
+ *  adapters/js/acai.mjs) are read from their publishers, with '@<revision>' at a fixed state.
  *  `anchors`: with aquifer:, the manifest address of an anchor table for it, if there is one.
- *  `chapters`: with helloao:, the chapters to fetch, a file each (default: the whole book).
+ *  `chapters`: with helloao:, unfoldingword: and acai:, the chapters to fetch (default: the whole book).
  *  -> {manifestUrl, read}: what chapter() takes as its first and last argument. */
 export async function adapted(name, book, language = null, anchors = null, chapters = null) {
   const h = /^helloao:(.+)$/.exec(name);
@@ -170,6 +173,18 @@ export async function adapted(name, book, language = null, anchors = null, chapt
     const helloao = await import('../../../adapters/js/helloao.mjs');
     const collection = await helloao.load({ source: h[1], book, chapters });
     return { manifestUrl: collection.manifestUrl, read: helloao.reader(collection, getJson), report: collection.report };
+  }
+  const u = /^unfoldingword:([a-z_]+)(?:@([\w.-]+))?$/.exec(name);
+  if (u) {
+    const unfoldingword = await import('../../../adapters/js/unfoldingword.mjs');
+    const collection = await unfoldingword.load({ dataset: u[1], book, chapters, ...(u[2] ? { revision: u[2] } : {}) });
+    return { manifestUrl: collection.manifestUrl, read: unfoldingword.reader(collection, getJson), report: collection.report };
+  }
+  const a = /^acai:([a-z]+)(?:@([\w.-]+))?$/.exec(name);
+  if (a) {
+    const acai = await import('../../../adapters/js/acai.mjs');
+    const collection = await acai.load({ dataset: a[1], book, chapters, revision: a[2] || 'main' });
+    return { manifestUrl: collection.manifestUrl, read: acai.reader(collection, getJson), report: collection.report };
   }
   const b = /^bcv:([a-z][a-z-]*)(?:@([\w.-]+))?$/.exec(name);
   if (b) {

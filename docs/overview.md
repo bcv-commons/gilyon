@@ -186,6 +186,7 @@ Every translated body says how it came about:
 | `machine` | Made by software, not confirmed by a person. |
 | `reviewed` | Made by software, then confirmed or corrected by a person who knows both languages. |
 | `human` | Made by a person. |
+| `unstated` | Passed on from a publisher that does not say how it was made. |
 
 It also carries a digest of the wording it was translated from. When the
 source note is edited, the digest no longer matches and the translation is

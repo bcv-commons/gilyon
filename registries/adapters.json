@@ -16,10 +16,10 @@
     {
       "name": "aquifer",
       "title": "Bible Aquifer resources ordered by Bible passage",
-      "version": "0.1",
+      "version": "0.2",
       "source": "adapters/js/aquifer.mjs",
       "module": "https://gilyon.org/adapters/js/aquifer.mjs",
-      "sha256": "4707765b6113a3fc731ad49c4dd8ef75e97313ba3849695d4ad4c5a3999a2395",
+      "sha256": "1018717eb3d3704b00cecaafc992683d9ab6537bdcfde509e0eed3639dfa2ead",
       "argument": "resource",
       "documentation": "https://github.com/bcv-commons/gilyon/tree/main/adapters",
       "notes": "Values: the names in the RESOURCES table of the module, for example AquiferOpenStudyNotes."
@@ -34,6 +34,28 @@
       "argument": "source",
       "documentation": "https://github.com/bcv-commons/gilyon/tree/main/adapters",
       "notes": "Values: cross-references, and commentary: with an id of the COMMENTARIES table of the module, for example commentary:tyndale."
+    },
+    {
+      "name": "acai",
+      "title": "ACAI Biblical Entity Data",
+      "version": "0.1",
+      "source": "adapters/js/acai.mjs",
+      "module": "https://gilyon.org/adapters/js/acai.mjs",
+      "sha256": "ecf01e61ad10481428fe1d3695c128619b747aa193e38f32a33e5cd04648c7d7",
+      "argument": "dataset",
+      "documentation": "https://github.com/bcv-commons/gilyon/tree/main/adapters",
+      "notes": "People, places, groups and other entities on the Hebrew and Greek words, read from github.com/BibleAquifer/ACAI. Value: entities. Needs adapters/acai-index.json (gilyon.org/adapters/acai-index.json). The New Testament is on the SBLGNT edition."
+    },
+    {
+      "name": "unfoldingword",
+      "title": "unfoldingWord Translation Notes",
+      "version": "0.1",
+      "source": "adapters/js/unfoldingword.mjs",
+      "module": "https://gilyon.org/adapters/js/unfoldingword.mjs",
+      "sha256": "4f4c5ec6d1149d42b8ecf00e461454f365f74a6de607d4a20a5e4f80f9e52df6",
+      "argument": "dataset",
+      "documentation": "https://github.com/bcv-commons/gilyon/tree/main/adapters",
+      "notes": "The notes on the Hebrew and Greek words they quote, read from git.door43.org/unfoldingWord, by default at its latest release. Value: en_tn."
     }
   ]
 }

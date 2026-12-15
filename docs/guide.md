@@ -163,13 +163,17 @@ text.
 uv run --with jsonschema tools/validate.py my-notes.gilyon.json
 ```
 
+With `--words` it also looks up every word identifier in the pinned base text
+(about 25 MB, fetched once). A word that is not there is an error; a `check`
+that differs is a warning.
+
 A body document (`*.gilyon-bodies.json`) can be checked the same way, and a
 `manifest.json` checks a whole collection.
 
 The validator applies the JSON Schema and the rules a schema cannot express,
 such as identifier order in `Words` and the agreement between selector and
-text role. It exits with status 0 when every file is valid. It does not look
-identifiers up in a base text.
+text role. It exits with status 0 when every file is valid. Without
+`--words` it does not look identifiers up in a base text.
 
 ### 11. Split a large collection
 

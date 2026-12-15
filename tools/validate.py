@@ -2,8 +2,13 @@
 """Validate Gilyon 0.1 documents: JSON Schema plus the cross-member rules the
 schema cannot express.
 
-Usage:  uv run --with jsonschema tools/validate.py examples/*.gilyon.json
+Usage:  uv run --with jsonschema tools/validate.py [--words[=DIR]] examples/*.gilyon.json
 Exit status 0 if every file is valid.
+
+With --words every word identifier is looked up in the pinned release of its
+base text (spec §5.2 rule 6), and `check` values are compared with the text
+(§7.3; a difference is a warning). The words are fetched on first use and kept
+in DIR, by default .cache/words (tools/base_text.py).
 
 The kind of file is read from its content:
 
@@ -20,6 +25,7 @@ when `ofManifest` leads to a local file. A translated body whose
 `sourceDigest` no longer matches its source is reported as a warning. Files
 at remote addresses are not fetched; they are reported as not checked.
 """
+import functools
 import hashlib
 import json
 import re
@@ -29,6 +35,8 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator
 from referencing import Registry, Resource
+
+import base_text
 
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = json.loads((ROOT / "schema" / "gilyon-0.1.schema.json").read_text(encoding="utf-8"))
@@ -43,6 +51,8 @@ BODIES_SCHEMA = json.loads(
 REGISTRY = Registry().with_resource(SCHEMA["$id"], Resource.from_contents(SCHEMA))
 BASE_ONLY = {"Words", "Range", "Point"}
 WARNINGS = []
+WORDS = None   # set to a function (edition, release) -> {word id: surface form} to check words; see check_words
+MISMATCHES = "differs from the base text"   # in every warning about a `check` value
 
 
 def needs_body(ann):
@@ -211,6 +221,66 @@ def check_structure(ann, doc, where, errors):
             errors.append(f"{where}: focus names unknown unit {uid!r}")
 
 
+def word_selectors(doc):
+    """Every (text name, selector, where) of a document whose selector names words."""
+    def pieces(text, sel, where):
+        if sel.get("type") == "Composite":
+            for item in sel.get("items", []):
+                yield from pieces(text, item, where)
+        elif selector_words(sel):
+            yield text, sel, where
+
+    def target(tgt, where):
+        for member in ("selector", "fallback"):
+            if isinstance(tgt.get(member), dict):
+                yield from pieces(tgt.get("text"), tgt[member], where)
+
+    for i, ann in enumerate(doc["annotations"]):
+        where = f"annotations[{i}]"
+        targets = ann["target"] if isinstance(ann["target"], list) else [ann["target"]]
+        for tgt in targets:
+            yield from target(tgt, where)
+        for link in ann.get("links", []):
+            if "target" in link:
+                yield from target(link["target"], where + ".links")
+        for u in ann.get("structure", {}).get("units", []):      # a unit is on the text of the annotation's target
+            for sel in [u["selector"], *u.get("key", [])]:
+                yield from pieces(targets[0].get("text"), sel, where + ".structure")
+
+
+def check_words(doc, errors):
+    """Spec §5.2 rule 6: a word identifier is one of the pinned release. §7.3: `check` is what the text has."""
+    tables, unknown, differ = {}, {}, {}
+    for name, text in doc["texts"].items():
+        if text["role"] != "base":
+            continue
+        art = base_text.artefact(text["edition"], text["release"])
+        try:
+            tables[name] = WORDS(text["edition"], text["release"])
+        except base_text.NoTable as exc:
+            WARNINGS.append(f"words of text {name!r} not checked: {exc}")
+            continue
+        if "revision" in text and text["revision"] not in art.get("revisions", []):
+            WARNINGS.append(f"words of text {name!r} checked against release {text['release']}, "
+                            f"not against revision {text['revision'][:12]}")
+        if "sha256" in text and text["sha256"] != art["sha256"]:
+            errors.append(f"texts.{name}: sha256 is not that of the pinned artefact")
+    for name, sel, where in word_selectors(doc):
+        table = tables.get(name)
+        if table is None:
+            continue
+        for w in {*selector_words(sel), *sel.get("lexemes", {}), *sel.get("check", {})}:
+            if w not in table:
+                unknown.setdefault(w, where)
+        for w, form in sel.get("check", {}).items():
+            if w in table and base_text.bare(form) != base_text.bare(table[w]):
+                differ.setdefault(w, (where, form, table[w]))
+    for w, where in sorted(unknown.items()):
+        errors.append(f"{where}: {w} is not a word of the pinned base text")
+    for w, (where, form, has) in sorted(differ.items()):
+        WARNINGS.append(f"{where}: check of {w}, {form!r}, {MISMATCHES}, {has!r}")
+
+
 def validate(path):
     errors = []
     try:
@@ -252,6 +322,8 @@ def validate(path):
             for x in units + rels:
                 if "body" in x:
                     check_bodies(x["body"], where + ".structure", errors)
+    if WORDS is not None and not errors:
+        check_words(doc, errors)
     return errors
 
 
@@ -743,6 +815,11 @@ def validate_catalogue(path):
         seen.add(a["id"])
         if a["adapter"]["name"] not in ADAPTERS:
             errors.append(f"adapted[{i}]: {a['adapter']['name']!r} is not a registered adapter")
+        for j, t in enumerate(a.get("anchors", [])):
+            if "books" in a and set(t.get("books", [])) - set(a["books"]):
+                errors.append(f"adapted[{i}].anchors[{j}]: books the source does not have")
+            if t.get("annotations", 0) > a.get("annotations", float("inf")):
+                errors.append(f"adapted[{i}].anchors[{j}]: more annotations than the source has")
     for i, c in enumerate(cat.get("collections", [])):
         listed(c, f"collections[{i}]")
         for j, t in enumerate(c.get("translations", [])):
@@ -785,8 +862,18 @@ def kind(path):
     return validate
 
 
-def main(paths):
+def use_words(cache=None, offline=False):
+    """Check word identifiers from now on, with the tables kept in `cache`."""
+    global WORDS
+    WORDS = functools.partial(base_text.words, cache=cache or base_text.CACHE, offline=offline)
+
+
+def main(args):
     bad = 0
+    paths = [a for a in args if not a.startswith("--words")]
+    for a in args:
+        if a == "--words" or a.startswith("--words="):
+            use_words(a.partition("=")[2] or None)
     for p in paths:
         WARNINGS.clear()
         errs = kind(p)(p)

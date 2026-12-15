@@ -27,6 +27,7 @@ for (const s of sources) {
   console.log(title(s));
   console.log(`  adapter:     ${s.adapter.name}:${s.adapter.dataset}   (JavaScript, adapters/js)`);
   for (const x of s.sources) console.log(`  source:      ${x.url}` + (x.revision ? ` at ${x.revision.slice(0, 8)}` : ''));
+  for (const x of s.anchors || []) console.log(`  words from:  ${x.manifest}   (${x.annotations ?? '?'} annotations)`);
   console.log(`  licence:     ${s.license}`);
   console.log(`  books:       ${(s.books || []).length}   annotations: ${s.annotations ?? '?'}`);
   const checked = s.checked || {};

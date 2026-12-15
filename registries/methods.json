@@ -17,11 +17,11 @@
     {
       "id": "quote-occurrence/1",
       "title": "Resolution of an original-language quote plus occurrence number to word identifiers",
-      "definition": "Match the quoted words, in order, against the verse of the base text after NFC normalisation and removal of cantillation; select the n-th match.",
+      "definition": "Match the quoted words, in order, against the verse of the base text after NFC normalisation and removal of cantillation (Hebrew) or of case, punctuation and the accents of pitch (Greek); select the n-th match. Where there is none, repeat it with the weaker comparisons named in `tiers`.",
       "yields": ["Words", "Range", "Composite"],
-      "implementation": "tools/convert_tn.py",
-      "tiers": { "high": [], "medium": ["KETIV"] },
-      "notes": "Converts unfoldingWord Translation Notes anchors. Vowel points are compared, cantillation is not. KETIV: a quoted word written without vowels (the written form, where the base text has the form that is read) was matched by its place among the other quoted words."
+      "implementation": "adapters/js/unfoldingword.mjs (any book); tools/convert_tn.py (Joshua)",
+      "tiers": { "high": [], "medium": ["KETIV", "DIACRITICS", "SPELLING"] },
+      "notes": "Converts unfoldingWord Translation Notes anchors. Vowel points are compared, cantillation is not. KETIV: a quoted word written without vowels (the written form, where the base text has the form that is read) was matched by its place among the other quoted words. DIACRITICS: the Greek letters agree, the breathings or other marks do not. SPELLING: the Greek words agree but for known differences of spelling between editions (short forms, doubled letters, ει for ι, movable ν, ν before another consonant)."
     },
     {
       "id": "aligned-quote/1",

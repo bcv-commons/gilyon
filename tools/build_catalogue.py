@@ -21,7 +21,9 @@ Commands:
         the variable NODE names another program than `node`) and check each
         collection it gives. Where neither the adapter nor the data has
         changed since the last check, that check stands; --full repeats it
-        (do this after a change of the schema or the validator).
+        (do this after a change of the schema or the validator). Word
+        identifiers are looked up in the pinned base texts, whose words are
+        kept in --words (default .cache/words; tools/base_text.py).
 
   build --out DIR        Write the published catalogue into DIR:
                            index.json              languages and publishers, with counts
@@ -106,7 +108,11 @@ PUBLISHER_SCHEMA = {
                  "properties": {"type": {"const": "adapted"},
                                 "adapter": {"enum": sorted(V.ADAPTERS)},
                                 "datasets": {"type": "array", "minItems": 1, "uniqueItems": True,
-                                             "items": {"type": "string", "pattern": r"^[A-Za-z0-9][A-Za-z0-9:_.-]*$"}}}},
+                                             "items": {"type": "string", "pattern": r"^[A-Za-z0-9][A-Za-z0-9:_.-]*$"}},
+                                # dataset -> manifests of anchor tables made for it (spec §16.4)
+                                "anchors": {"type": "object", "minProperties": 1, "additionalProperties": {
+                                    "type": "array", "minItems": 1, "uniqueItems": True,
+                                    "items": {"type": "string", "minLength": 1}}}}},
                 # accommodated, not implemented: repositories of an owner that carry a topic
                 {"type": "object", "required": ["type", "owner"], "additionalProperties": False,
                  "properties": {"type": {"const": "github"},
@@ -233,7 +239,7 @@ class Mirror:
 # ---------------------------------------------------------------- discovery
 
 def body_counts(man, base):
-    counts = {"source": 0, "machine": 0, "reviewed": 0, "human": 0}
+    counts = {"source": 0, "machine": 0, "reviewed": 0, "human": 0, "unstated": 0}
     source = man.get("sourceLanguage")
     for entry, fbase in V.all_files(man, base):
         for tag, b in entry.get("bodies", {}).items():
@@ -308,6 +314,8 @@ def describe(ref, hosting, d, date, previous, mirror):
     checks = ["reachable"]
     if not errors:
         checks += ["checksums", "valid"] + (["translation"] if "of" in man else [])
+        if V.WORDS is not None and has_words(man):
+            checks += word_checks(warnings)
     cors = mirror.cors(ref) if (mirror and remote) else None
     if cors:
         checks.append("cors")
@@ -337,25 +345,69 @@ def describe(ref, hosting, d, date, previous, mirror):
     return entry
 
 
-def check_manifest(path):
-    """In a process of its own: the errors of one converted collection."""
+def check_manifest(path, words=None):
+    """In a process of its own: the errors of one converted collection, and the names of the word checks it passed.
+    `words`: the folder of the word tables, or None to leave the words unchecked."""
     V.WARNINGS.clear()
-    return V.validate_manifest(Path(path))
+    if words:
+        V.use_words(words, offline=True)
+    errors = V.validate_manifest(Path(path))
+    return errors, word_checks(V.WARNINGS) if words else []
 
 
-def describe_adapted(adapter, datasets, date, previous, cache, offline, full):
-    """The datasets of one `adapted` source -> entries of the state file."""
+def word_checks(warnings):
+    """Which of the checks `words` and `surface` (docs/catalogue.md) were made and passed."""
+    if any(w.partition("words of text ")[1] for w in warnings):
+        return []
+    return ["words"] + ([] if any(V.MISMATCHES in w for w in warnings) else ["surface"])
+
+
+def has_words(man):
+    return any(t.get("role") == "base" for t in man.get("texts", {}).values())
+
+
+def anchor_tables(anchors, mirror):
+    """dataset -> [what an entry says of an anchor table]: read and checked like any collection."""
+    out = {}
+    for dataset, manifests in anchors.items():
+        for ref in manifests:
+            f = mirror.locate(Path("."), ref)
+            if f is None or not f.is_file():
+                raise SystemExit(f"anchor table {ref}: {mirror.failed.get(ref, 'not found')}")
+            V.WARNINGS.clear()
+            errors = V.validate_manifest(f)
+            if errors:
+                raise SystemExit(f"anchor table {ref}: {errors[0]}")
+            data = f.read_bytes()
+            man = json.loads(data)
+            out.setdefault(dataset, []).append(
+                {"manifest": ref, **{k: man[k] for k in ("id", "license", "attribution") if k in man},
+                 "manifestSha256": hashlib.sha256(data).hexdigest()})
+    return out
+
+
+def describe_adapted(adapter, datasets, date, previous, cache, offline, full, tables, words):
+    """The datasets of one `adapted` source -> entries of the state file. `tables`: what anchor_tables() gives."""
     entries = []
+    unknown = sorted(set(tables) - set(datasets))
+    if unknown:
+        raise SystemExit(f"adapter {adapter}: anchor tables for {unknown}, which are not among its datasets")
     with tempfile.TemporaryDirectory() as tmp:
         cmd = [os.environ.get("NODE", "node"), str(ROOT / "adapters" / "js" / "run_all.mjs"), adapter,
                ",".join(datasets), tmp, "--cache", str(Path(cache) / "adapted")] + (["--offline"] if offline else [])
         if not full:                                         # what was found in order, and at which revisions
             known = {}
             for e in previous.values():
-                if e.get("adapter", {}).get("name") == adapter and e["checked"]["result"] == "ok" and "sources" in e:
+                sums = lambda rows: [(t["manifest"], t.get("manifestSha256")) for t in rows]   # noqa: E731
+                if (e.get("adapter", {}).get("name") == adapter and e["checked"]["result"] == "ok" and "sources" in e
+                        and sums(e.get("anchors", [])) == sums(tables.get(e["adapter"]["dataset"], []))):
                     known[e["adapter"]["dataset"]] = {"version": e["adapter"].get("version"), "sources": e["sources"]}
             (Path(tmp) / "known.json").write_text(json.dumps(known), encoding="utf-8")
             cmd += ["--known", str(Path(tmp) / "known.json")]
+        if tables:
+            (Path(tmp) / "anchors.json").write_text(
+                json.dumps({k: [t["manifest"] for t in v] for k, v in tables.items()}), encoding="utf-8")
+            cmd += ["--anchors", str(Path(tmp) / "anchors.json")]
         try:
             r = subprocess.run(cmd, stderr=subprocess.PIPE, text=True)
         except OSError as exc:
@@ -381,19 +433,24 @@ def describe_adapted(adapter, datasets, date, previous, cache, offline, full):
                 entries.append(flagged(entry, old, date, reason))
                 continue
             entry["sources"] = got["sources"]
+            if dataset in tables:
+                entry["anchors"] = [{**t, "books": g["books"], "annotations": g["anchored"], "stale": g["stale"]}
+                                    for t in tables[dataset] for g in [got["anchors"][t["manifest"]]]]
             if got["folders"]:
                 entry["languages"], entry["folders"] = sorted(got["folders"]), got["folders"]
             for k in ("title", "license", "attribution", "sourceLanguage", "books", "annotations", "level"):
                 if got.get(k) not in (None, []):
                     entry[k] = got[k]
             with concurrent.futures.ProcessPoolExecutor() as pool:
-                found = pool.map(check_manifest, [str(Path(tmp) / got["folder"] / b / "manifest.json") for b in got["books"]])
-                errors = [f"{book}: {e}" for book, errs in zip(got["books"], found) for e in errs]
+                found = list(pool.map(check_manifest, [str(Path(tmp) / got["folder"] / b / "manifest.json") for b in got["books"]],
+                                      [words if got["level"] else None] * len(got["books"])))
+                errors = [f"{book}: {e}" for book, (errs, _) in zip(got["books"], found) for e in errs]
+            passed = [c for c in ("words", "surface") if all(c in p for _, p in found)]
             print(f"   {adapter}:{dataset}: {got['annotations']} annotations, {len(errors)} error(s)", flush=True)
             if "license" not in got:
                 errors.append("the licence is not the same for every book")
             checked = {"date": date, "result": "failed" if errors else "ok",
-                       "checks": ["reachable"] + ([] if errors else ["valid"]) + (["cors"] if got["cors"] else [])}
+                       "checks": ["reachable"] + ([] if errors else ["valid"] + passed) + (["cors"] if got["cors"] else [])}
             entry["checked"] = checked
             reason = errors[0][:300] if errors else None if got["cors"] else "a source does not allow cross-origin requests"
             if reason:
@@ -413,7 +470,21 @@ def flagged(entry, old, date, reason):
     return entry
 
 
-def discover(d, date, only=None, offline=False, cache=None, full=False):
+def word_tables(folder, offline):
+    """Make the words of the default and other registered base texts ready; -> the folder, or None if one is missing."""
+    import base_text
+    folder = Path(folder or base_text.CACHE).resolve()
+    try:
+        for name, edition in base_text.EDITIONS.items():
+            for art in edition.get("artefacts", []):
+                base_text.words(name, art["release"], folder, offline)
+    except base_text.NoTable as exc:
+        print(f"word identifiers are not checked: {exc}", file=sys.stderr)
+        return None
+    return str(folder)
+
+
+def discover(d, date, only=None, offline=False, cache=None, full=False, words=None):
     d = Path(d)
     config, publishers, states, errors = load(d)
     if errors:
@@ -422,6 +493,9 @@ def discover(d, date, only=None, offline=False, cache=None, full=False):
     cache = Path(cache or (ROOT / ".cache" / "catalogue")).resolve()
     mirror = Mirror(cache, offline=offline)
     V.FETCH = mirror.locate
+    words = word_tables(words, offline)
+    if words:
+        V.use_words(words, offline=True)
     (d / "state").mkdir(exist_ok=True)
     for name, pub in publishers.items():
         if only and name != only:
@@ -431,7 +505,8 @@ def discover(d, date, only=None, offline=False, cache=None, full=False):
         entries, adapted, notes = [], [], []
         for src in pub["sources"]:
             if src["type"] == "adapted":
-                adapted += describe_adapted(src["adapter"], src["datasets"], date, known, cache, offline, full)
+                adapted += describe_adapted(src["adapter"], src["datasets"], date, known, cache, offline, full,
+                                            anchor_tables(src.get("anchors", {}), mirror), words)
                 continue
             if src["type"] == "withdrawn":
                 for w in src["entries"]:
@@ -466,7 +541,7 @@ def discover(d, date, only=None, offline=False, cache=None, full=False):
         for e in adapted:
             if e["status"] != "listed":
                 print(f"   flagged {e['id']}: {e['flag']['reason'][:140]}")
-    V.FETCH = None
+    V.FETCH = V.WORDS = None
     return 0
 
 
@@ -724,6 +799,7 @@ def main():
     ap.add_argument("--offline", action="store_true")
     ap.add_argument("--full", action="store_true")
     ap.add_argument("--cache")
+    ap.add_argument("--words")
     ap.add_argument("--author")
     ap.add_argument("--base")
     ap.add_argument("paths", nargs="*")
@@ -731,7 +807,7 @@ def main():
     d = (ROOT / a.dir) if not Path(a.dir).is_absolute() else Path(a.dir)
 
     if a.command == "discover":
-        return discover(d, a.date, a.only, a.offline, a.cache, a.full)
+        return discover(d, a.date, a.only, a.offline, a.cache, a.full, a.words)
     if a.command == "owner-check":
         if not (a.author and a.base):
             ap.error("owner-check needs --author and --base")

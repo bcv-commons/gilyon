@@ -1,0 +1,48 @@
+{
+  "gilyon": "0.1",
+  "conformsTo": 0,
+  "id": "https://example.org/passed-on/jos001",
+  "meta": {
+    "title": {
+      "en": "A note whose translation another party made"
+    },
+    "language": "en",
+    "license": "CC-BY-4.0"
+  },
+  "texts": {
+    "org": {
+      "role": "reference",
+      "versification": "org"
+    }
+  },
+  "annotations": [
+    {
+      "id": "https://example.org/passed-on/jos001/a1",
+      "motivation": "commenting",
+      "category": [
+        "gilyon:note/study"
+      ],
+      "body": [
+        {
+          "language": "en",
+          "value": "Joshua is commissioned as the successor of Moses."
+        },
+        {
+          "language": "da",
+          "translationOf": "en",
+          "value": "Josva indsættes som Moses' efterfølger.",
+          "translation": {
+            "status": "unknown"
+          }
+        }
+      ],
+      "target": {
+        "text": "org",
+        "selector": {
+          "type": "Passage",
+          "ref": "JOS 1:1-9"
+        }
+      }
+    }
+  ]
+}

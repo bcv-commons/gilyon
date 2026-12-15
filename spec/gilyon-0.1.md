@@ -307,6 +307,11 @@ edition: the targets of Level 0 documents, and Scripture references in
    MUST be the latest published release that the revision contains. A
    revision that is not itself a release is permitted. Producers SHOULD pin a
    release where one exists.
+6. Every word identifier a document uses on a base text MUST be an identifier
+   of the pinned release. A Consumer that finds one the release does not have
+   MUST NOT put another word in its place; it uses the target's `fallback`
+   (§7.1) or the selector's `ref`, or reports that it cannot place the
+   annotation.
 
 Version 0.1 registers these default base texts:
 
@@ -618,7 +623,7 @@ A body that translates another body states so with `translationOf`. Its
 
 | Member | Req. | Type | Meaning |
 |---|---|---|---|
-| `status` | MUST | string | `"machine"`, `"reviewed"` or `"human"`. |
+| `status` | MUST | string | `"machine"`, `"reviewed"`, `"human"` or `"unstated"`. |
 | `sourceDigest` | SHOULD | string | Lowercase hex SHA-256 of the UTF-8 encoding of the `value` of the body that was translated. |
 | `method` | MAY | string | The software that made the translation, with its version. |
 | `reviewer` | MAY | agent | Who confirmed it, for `"reviewed"`. |
@@ -630,6 +635,8 @@ Status values:
 - **`reviewed`** — made by software, then confirmed or corrected by a person
   competent in both languages.
 - **`human`** — made by a person.
+- **`unstated`** — published by another party that does not say how it was
+  made.
 
 Rules:
 
@@ -650,7 +657,13 @@ Rules:
    unchanged.
 5. The requirement of §15.3 applies: a `machine` body has a `creator` of
    `type` `"Software"`, on the body or on the document that holds it.
-6. Translating a body makes a derivative of it. A body under a licence that
+6. `unstated` is for a Producer that passes on a translation it did not make,
+   such as an adapter (§16.4), when the publisher does not say whether a
+   person or software made it. A Producer MUST NOT use it for a translation of
+   its own. `sourceDigest` is given only where it is known which wording was
+   translated. A Consumer MUST NOT present an `unstated` translation as
+   reviewed or as made by a person.
+7. Translating a body makes a derivative of it. A body under a licence that
    forbids derivatives MUST NOT be translated without permission (§15.1).
 
 ## 10. Classification
@@ -985,7 +998,7 @@ Each value of `languages`:
 | `dir` | MUST | string | The folder, relative to the manifest, that holds the body documents of this language. |
 | `title` | MAY | string or language map | Title of the collection in this language. |
 | `license`, `attribution` | MAY | string | Where they differ from the collection's. |
-| `translation` | MAY | object | Summary for a translated language: `status` (`"machine"`, `"reviewed"`, `"human"` or `"mixed"`) and `method`. The body documents govern. |
+| `translation` | MAY | object | Summary for a translated language: `status` (`"machine"`, `"reviewed"`, `"human"`, `"unstated"` or `"mixed"`) and `method`. The body documents govern. |
 
 The name of a language folder (`dir`) MUST be the ISO 639-3 code of the
 language in lower case, followed, where the tag has them, by `-` and the
@@ -1179,7 +1192,7 @@ Rules:
    translation manifest MUST NOT provide bodies in the source language of the
    collection.
 2. The licence of the source bodies MUST permit the translation (§9.1 rule
-   6, §15.1). The translation keeps the attribution of the collection and
+   7, §15.1). The translation keeps the attribution of the collection and
    adds its own.
 3. A translation holds nothing but bodies. It MUST NOT restate, add or
    change annotations, targets or anchors. A party that disagrees with an
@@ -1284,7 +1297,7 @@ them.
 | `checks` | MAY | array of strings | Names of the checks that were made. |
 | `revision` | MAY | string | The revision of `repository` that was checked. |
 | `stale` | MAY | integer | Number of translated bodies found stale (§9.1). |
-| `bodies` | MAY | object | Number of bodies by state: `source`, `machine`, `reviewed`, `human`. |
+| `bodies` | MAY | object | Number of bodies by state: `source`, `machine`, `reviewed`, `human`, `unstated`. |
 | `note` | MAY | string | |
 
 #### An entry of `adapted`
@@ -1303,6 +1316,7 @@ its books.
 | `sources` | MUST | array | What the adapter reads: one or more objects with `url` (MUST), the address where the source is published, and `revision` (SHOULD), what was checked: a commit, or, for a source without revisions, a digest its publisher states, as `sha256:` and 64 hexadecimal digits. |
 | `license` | MUST | string | Licence of the collections the adapter gives. |
 | `books` | SHOULD | array of strings | USFM codes of the books for which the adapter gives annotations. |
+| `anchors` | MAY | array | **Anchor tables** for this source: collections published as anchors only (§16.2 rule 5) whose annotations have the identifiers the adapter makes. One object each, with `manifest` (MUST), the location of the table's manifest; `id` and `license` (SHOULD), as in that manifest; and MAY `attribution`, `books`, `annotations` (how many annotations of the source got their target from the table at the check), `stale` (how many the table has an anchor for that was made on another wording) and `manifestSha256`. |
 
 It MAY have `title`, `attribution`, `licenseUrl`, `publisher`,
 `sourceLanguage`, `languages`, `level`, `annotations`, `status`, `flag`,
@@ -1320,6 +1334,12 @@ Rules for adapted sources:
    same for every book.
 3. A Consumer that reads another revision than the one in `sources`, or uses
    another version of the adapter, has something the operator did not check.
+4. An anchor table gives an annotation a target on words where the source
+   only names verses. It is optional: without it the collection is complete,
+   at its verses. A Consumer that uses one MUST show the table's attribution
+   with that of the source, and MUST NOT use an anchor that the table states
+   was made on another wording than the annotation has now. A table names no
+   book, and places no more annotations, than the source has.
 
 #### Rules for every entry
 

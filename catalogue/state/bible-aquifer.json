@@ -7,7 +7,7 @@
       "id": "https://gilyon.org/adapted/aquifer/AquiferOpenStudyNotes",
       "adapter": {
         "name": "aquifer",
-        "version": "0.1",
+        "version": "0.2",
         "dataset": "AquiferOpenStudyNotes"
       },
       "sources": [
@@ -42,7 +42,7 @@
       },
       "title": "Aquifer Open Study Notes",
       "license": "CC-BY-SA-4.0",
-      "attribution": "Aquifer Open Study Notes © 2026 Mission Mutual (missionmutual.org), CC BY-SA 4.0. An adaptation of Tyndale Open Study Notes © 2023 Tyndale House Publishers, CC BY-SA 4.0. Converted to Gilyon where it is read, by the bcv-commons Aquifer adapter 0.1; changes are listed in the description.",
+      "attribution": "Aquifer Open Study Notes © 2026 Mission Mutual (missionmutual.org), CC BY-SA 4.0. An adaptation of Tyndale Open Study Notes © 2023 Tyndale House Publishers, CC BY-SA 4.0. Converted to Gilyon where it is read, by the bcv-commons Aquifer adapter 0.2; changes are listed in the description.",
       "sourceLanguage": "en",
       "books": [
         "GEN",
@@ -130,13 +130,27 @@
       "id": "https://gilyon.org/adapted/aquifer/UWTranslationNotes",
       "adapter": {
         "name": "aquifer",
-        "version": "0.1",
+        "version": "0.2",
         "dataset": "UWTranslationNotes"
       },
       "sources": [
         {
           "url": "https://github.com/BibleAquifer/UWTranslationNotes",
           "revision": "7fbfd2bd9b59f863970748906a59d79df07cbab4"
+        }
+      ],
+      "anchors": [
+        {
+          "manifest": "https://gilyon.org/collections/anchors_aquifer_tn/manifest.json",
+          "id": "https://gilyon.org/collections/anchors_aquifer_tn",
+          "license": "CC-BY-SA-4.0",
+          "attribution": "The original work by unfoldingWord is available from unfoldingword.org/utn. Converted to Gilyon by the bcv-commons team; changes are listed in the description. Matched to Bible Aquifer's notes by the bcv-commons team.",
+          "manifestSha256": "8de9a472dfe5b12eeac4d1c8b0d973042c4aec44f698583df0be9305d702fbbb",
+          "books": [
+            "JOS"
+          ],
+          "annotations": 990,
+          "stale": 0
         }
       ],
       "languages": [
@@ -165,7 +179,7 @@
       },
       "title": "unfoldingWord Translation Notes (Aquifer)",
       "license": "CC-BY-SA-4.0",
-      "attribution": "unfoldingWord® Translation Notes © 2022 unfoldingWord (unfoldingword.org/utn), CC BY-SA 4.0, as published and adapted into other languages by Bible Aquifer. Converted to Gilyon where it is read, by the bcv-commons Aquifer adapter 0.1; changes are listed in the description.",
+      "attribution": "unfoldingWord® Translation Notes © 2022 unfoldingWord (unfoldingword.org/utn), CC BY-SA 4.0, as published and adapted into other languages by Bible Aquifer. Converted to Gilyon where it is read, by the bcv-commons Aquifer adapter 0.2; changes are listed in the description.",
       "sourceLanguage": "en",
       "books": [
         "GEN",
@@ -239,6 +253,106 @@
         "checks": [
           "reachable",
           "valid",
+          "cors"
+        ]
+      },
+      "status": "listed",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "https://gilyon.org/adapted/acai/entities",
+      "adapter": {
+        "name": "acai",
+        "version": "0.1",
+        "dataset": "entities"
+      },
+      "sources": [
+        {
+          "url": "https://github.com/BibleAquifer/ACAI",
+          "revision": "d63ac077f8dcfaebc53ec26c483b85928341ea6c"
+        }
+      ],
+      "title": "ACAI: people, places and other entities",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "ACAI Biblical Entity Data, copyright 2025 Mission Mutual, CC BY-SA 4.0, github.com/BibleAquifer/ACAI. Converted to Gilyon where it is read, by the bcv-commons ACAI adapter 0.1; changes are listed in the description.",
+      "books": [
+        "GEN",
+        "EXO",
+        "LEV",
+        "NUM",
+        "DEU",
+        "JOS",
+        "JDG",
+        "RUT",
+        "1SA",
+        "2SA",
+        "1KI",
+        "2KI",
+        "1CH",
+        "2CH",
+        "EZR",
+        "NEH",
+        "EST",
+        "JOB",
+        "PSA",
+        "PRO",
+        "ECC",
+        "SNG",
+        "ISA",
+        "JER",
+        "LAM",
+        "EZK",
+        "DAN",
+        "HOS",
+        "JOL",
+        "AMO",
+        "OBA",
+        "JON",
+        "MIC",
+        "NAM",
+        "HAB",
+        "ZEP",
+        "HAG",
+        "ZEC",
+        "MAL",
+        "MAT",
+        "MRK",
+        "LUK",
+        "JHN",
+        "ACT",
+        "ROM",
+        "1CO",
+        "2CO",
+        "GAL",
+        "EPH",
+        "PHP",
+        "COL",
+        "1TH",
+        "2TH",
+        "1TI",
+        "2TI",
+        "TIT",
+        "PHM",
+        "HEB",
+        "JAS",
+        "1PE",
+        "2PE",
+        "1JN",
+        "2JN",
+        "3JN",
+        "JUD",
+        "REV"
+      ],
+      "annotations": 124979,
+      "level": 1,
+      "checked": {
+        "date": "2026-12-15",
+        "result": "ok",
+        "checks": [
+          "reachable",
+          "valid",
+          "words",
+          "surface",
           "cors"
         ]
       },

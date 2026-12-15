@@ -3,7 +3,7 @@
 // tools/build_catalogue.py discover calls this and then validates what it wrote. An application does not
 // need it.
 //
-//   node adapters/js/run_all.mjs <adapter> <dataset,dataset> <folder> [--cache <folder>] [--known <file>] [--offline]
+//   node adapters/js/run_all.mjs <adapter> <dataset,dataset> <folder> [--cache <folder>] [--known <file>] [--anchors <file>] [--offline]
 //
 // Writes <folder>/<dataset>/<BOOK>/ (a collection, as the adapter gives it) and <folder>/report.json: per
 // dataset the sources read with their revisions, the books that have annotations, counts, and what failed.
@@ -13,6 +13,10 @@
 // With --cache a file is kept by its address and that revision, so a second run fetches only what is new;
 // --offline uses nothing but the cache. With --known (dataset -> {version, sources}, as last checked) a
 // dataset is not read again when the adapter's version and all its sources' revisions are the same.
+//
+// With --anchors (dataset -> [address of an anchor table's manifest]) the books of each table are converted a
+// second time with it, and the report says how many notes it placed on words (`anchored`) and how many it
+// has an anchor for that was made on another wording (`stale`), by dataset and table.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { dirname, join } from 'node:path';
@@ -25,11 +29,12 @@ const folderOf = (dataset) => dataset.replace(/[^A-Za-z0-9_-]/g, '_');
 const args = process.argv.slice(2);
 const flag = (name) => { const i = args.indexOf(`--${name}`); return i >= 0 && Boolean(args.splice(i, 1)); };
 const option = (name) => { const i = args.indexOf(`--${name}`); return i < 0 ? null : args.splice(i, 2)[1]; };
-const offline = flag('offline'), cache = option('cache'), knownFile = option('known');
+const offline = flag('offline'), cache = option('cache'), knownFile = option('known'), anchorsFile = option('anchors');
+const tables = anchorsFile ? JSON.parse(await readFile(anchorsFile, 'utf8')) : {};   // dataset -> [manifest address]
 const known = knownFile ? JSON.parse(await readFile(knownFile, 'utf8')) : {};   // dataset -> {version, sources}
 const [name, wanted, out] = args;
 if (!out || (offline && !cache)) {
-  console.error('usage: run_all.mjs <adapter> <dataset,dataset> <folder> [--cache <folder>] [--known <file>] [--offline]');
+  console.error('usage: run_all.mjs <adapter> <dataset,dataset> <folder> [--cache <folder>] [--known <file>] [--anchors <file>] [--offline]');
   process.exit(2);
 }
 const root = new URL('../../', import.meta.url);
@@ -37,15 +42,15 @@ const entry = JSON.parse(await readFile(new URL('registries/adapters.json', root
 if (!entry) { console.error(`${name} is not a registered adapter`); process.exit(2); }
 const adapter = await import(new URL(entry.source, root).href);
 
-/** One request, tried three times: a first request to a host sometimes fails. */
+/** One request with its body, tried five times: a request sometimes fails, and a slow one can break off in the body. */
 async function request(url) {
   for (let i = 0; ; i++) {
     try {
-      const res = await fetch(url, { headers: { Origin: 'https://gilyon.org' }, signal: AbortSignal.timeout(60000) });
-      if (res.status < 500 && res.status !== 429) return res;
-      if (i === 2) return res;
+      const res = await fetch(url, { headers: { Origin: 'https://gilyon.org' }, signal: AbortSignal.timeout(120000) });
+      const whole = new Response(res.status === 204 ? null : await res.arrayBuffer(), { status: res.status, headers: res.headers });
+      if ((res.status < 500 && res.status !== 429) || i === 4) return whole;
     } catch (e) {
-      if (i === 2) throw new Error(`${url}: ${e.cause?.message ?? e.message}`);
+      if (i === 4) throw new Error(`${url}: ${e.cause?.message ?? e.message}`);
     }
     await new Promise((r) => setTimeout(r, 1000 * 2 ** i));
   }
@@ -54,8 +59,10 @@ async function request(url) {
 const keep = (key) => join(cache, createHash('sha256').update(key).digest('hex'));
 const revisions = new Map();                                 // address of a source -> Promise of its revision
 
-/** What a source is at now: the commit of a Hugging Face or GitHub repository, the digest HelloAO states. */
+/** What a source is at now: the commit of a Hugging Face or GitHub repository, the latest release of a Door43 one, the digest HelloAO states;
+ *  for a source the adapter reads at one fixed revision (`PINNED`), that one. */
 function revisionOf(source) {
+  if (adapter.PINNED?.[source]) return Promise.resolve(adapter.PINNED[source]);
   const look = async () => {
     const json = async (url) => {
       const res = await request(url);
@@ -66,6 +73,8 @@ function revisionOf(source) {
     if (hf) return (await json(`https://huggingface.co/api/datasets/${hf[1]}/revision/main`)).sha;
     const github = /^https:\/\/github\.com\/(.+)$/.exec(source);
     if (github) return (await json(`https://api.github.com/repos/${github[1]}/commits/main`)).sha;
+    const door43 = /^https:\/\/git\.door43\.org\/(.+)$/.exec(source);
+    if (door43) return (await json(`https://git.door43.org/api/v1/repos/${door43[1]}/releases/latest`)).tag_name;
     const api = /^(https:\/\/bible\.helloao\.org\/api)\/([cd])\/([^/]+)\/books\.json$/.exec(source);
     if (api) {
       const list = api[2] === 'c' ? (await json(`${api[1]}/available_commentaries.json`)).commentaries : (await json(`${api[1]}/available_datasets.json`)).datasets;
@@ -90,6 +99,8 @@ function sourceOf(url) {
   if (hf) return hf[1];
   const raw = /^https:\/\/raw\.githubusercontent\.com\/([^/]+\/[^/]+)\//.exec(url);
   if (raw) return `https://github.com/${raw[1]}`;
+  const door43 = /^(https:\/\/git\.door43\.org\/[^/]+\/[^/]+)\//.exec(url);
+  if (door43) return door43[1];
   const api = /^(https:\/\/bible\.helloao\.org\/api\/[cd]\/[^/]+)\//.exec(url);
   return api ? `${api[1]}/books.json` : new URL(url).origin;
 }
@@ -128,9 +139,32 @@ const fetcherFor = (seen, bad) => async (url) => {
   return new Response(body, { status });
 };
 
+/** A text kept in the cache by a key of its own, or made. */
+async function kept(key, make) {
+  const at = cache && keep(key);
+  if (at) { try { return await readFile(at, 'utf8'); } catch { /* not kept yet */ } }
+  if (offline) throw new Error(`${key}: not in the cache`);
+  const text = await make();
+  if (at) { await mkdir(cache, { recursive: true }); await writeFile(at, text); }
+  return text;
+}
+
 /** What load() is given for each book. Bible Aquifer: the languages that have the book; a book its own
  *  language lacks is left out. */
 async function plan(dataset) {
+  if (name === 'acai') {                                     // the index of this repository, not the one on the site
+    const index = JSON.parse(await readFile(new URL('adapters/acai-index.json', root), 'utf8'));
+    return new Map(BOOKS.map((b) => [b, { index }]));
+  }
+  if (name === 'unfoldingword') {                           // the books of the latest release
+    const repository = `https://git.door43.org/unfoldingWord/${dataset}`, revision = await revisionOf(repository);
+    const files = JSON.parse(await kept(`files of ${repository} at ${revision}`, async () => {
+      const res = await request(`https://git.door43.org/api/v1/repos/unfoldingWord/${dataset}/contents?ref=${revision}`);
+      if (!res.ok) throw new Error(`${repository}: no list of files (HTTP ${res.status})`);
+      return JSON.stringify((await res.json()).map((x) => x.name));
+    }));
+    return new Map(BOOKS.filter((b) => files.includes(`tn_${b}.tsv`)).map((b) => [b, { revision }]));
+  }
   if (name !== 'aquifer') return new Map(BOOKS.map((b) => [b, {}]));
   const repository = `BibleAquifer/${dataset}`, revision = await revisionOf(`https://github.com/${repository}`);
   const at = cache && keep(`files of ${repository} at ${revision}`);
@@ -157,6 +191,22 @@ const titleOf = (dataset) => (name === 'helloao'
   ? (dataset === 'cross-references' ? adapter.CROSS_REFERENCES : adapter.COMMENTARIES[dataset.replace('commentary:', '')])
   : (adapter.DATASETS ?? adapter.RESOURCES)[dataset])?.title;
 
+/** What an anchor table gives a dataset: {books, anchored, stale}. */
+async function anchoredBy(dataset, manifest, options) {
+  const table = await request(manifest);
+  if (!table.ok) throw new Error(`${manifest}: HTTP ${table.status}`);
+  const books = [...new Set((await table.json()).files.flatMap((f) => f.books))], out = { books: [], anchored: 0, stale: 0 };
+  for (const book of books) {
+    if (!options.has(book)) continue;
+    const read = fetcherFor(new Map(), []);                  // the table is not a source of the dataset
+    const fetcher = (url) => (url.startsWith(new URL('.', manifest).href) ? request(url) : read(url));
+    const { report } = await adapter.load({ [entry.argument]: dataset, book, ...options.get(book), anchors: manifest, fetcher });
+    if (report.anchored) out.books.push(book);
+    out.anchored += report.anchored; out.stale += report.stale.length;
+  }
+  return out;
+}
+
 /** Whether a dataset is as it was when last checked: same adapter, same revision of every source. */
 async function unchanged(dataset) {
   const old = known[dataset];
@@ -167,7 +217,7 @@ async function unchanged(dataset) {
 
 const report = { adapter: name, version: adapter.VERSION, datasets: {} };
 for (const dataset of wanted.split(',')) {
-  const seen = new Map(), found = new Map(), failed = {};
+  const seen = new Map(), found = new Map(), failed = {}, anchors = {};
   try {
     if (await unchanged(dataset)) { report.datasets[dataset] = { unchanged: true }; continue; }
     const options = await plan(dataset), todo = [...options.keys()];
@@ -190,6 +240,9 @@ for (const dataset of wanted.split(',')) {
         }
       }
     }));
+    if (!Object.keys(failed).length) {
+      for (const manifest of tables[dataset] || []) anchors[manifest] = await anchoredBy(dataset, manifest, options);
+    }
   } catch (e) {
     failed['every book'] = e.message;
   }
@@ -203,7 +256,7 @@ for (const dataset of wanted.split(',')) {
     books, annotations: all.reduce((n, x) => n + x.annotations, 0), level: all.length ? Math.max(...all.map((x) => x.level)) : 0,
     cors: [...seen.values()].every((s) => s.cors),
     sources: [...seen].sort(([a], [b]) => (a < b ? -1 : 1)).map(([url, s]) => ({ url, ...(s.revision ? { revision: s.revision } : {}) })),
-    failed,
+    failed, ...(Object.keys(anchors).length ? { anchors } : {}),
   };
 }
 await mkdir(out, { recursive: true });

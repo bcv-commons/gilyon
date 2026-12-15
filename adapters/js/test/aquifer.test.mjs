@@ -39,7 +39,7 @@ test('notes become verse-level annotations with wording by language', async () =
   assert.deepEqual(note.links[0], { rel: 'crossReference', target: { text: 'ref', selector: { type: 'Passage', ref: 'EXO 6:8' } } });
   const fr = c.files.get('fra/jos001.gilyon-bodies.json');
   assert.equal(fr.translationOf, 'en');
-  assert.equal(fr.translation, undefined);                  // the source does not say how it was translated
+  assert.deepEqual(fr.translation, { status: 'unstated' });   // the source does not say how it was translated
   assert.equal(fr.meta['x-reviewLevel'], 'None');
   assert.equal(c.files.get('eng/jos001.gilyon-bodies.json').translationOf, undefined);
   for (const f of c.manifest.files) assert.equal(f.sha256, await sha256(c.bytes.get(f.path)));

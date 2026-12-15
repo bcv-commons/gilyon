@@ -16,6 +16,8 @@ the adapter is changed here, and an application takes the new version.
 | [`js/aquifer.mjs`](js/aquifer.mjs) | The resources of [Bible Aquifer](https://github.com/BibleAquifer) that are ordered by Bible passage (study notes, translation notes), one JSON file per language and book | One annotation per note, at its verses, with the wording of each language asked for |
 | [`js/bcv.mjs`](js/bcv.mjs) | The bcv-commons datasets Hebrew Bible Speaker Layer, Greek New Testament Clause Layout (its speeches), Addressees, Entity mentions and Passage facts on Hugging Face: any book of the Bible | Speeches with their speakers, the hearers of speeches, the entity each word refers to, and facts about passages (voice, force, sections, forms, notes), on the Hebrew and Greek words |
 | [`js/helloao.mjs`](js/helloao.mjs) | The [Free Use Bible API](https://bible.helloao.org) of AO Lab: OpenBible.info's cross references, 24 commentaries, the STEPBible brief lexicons | Cross references and notes at their verses, and dictionary notes on lexemes |
+| [`js/acai.mjs`](js/acai.mjs) | The [ACAI Biblical Entity Data](https://github.com/BibleAquifer/ACAI): one JSON record per person, place, group or other entity | The entity each Hebrew or Greek word refers to, and the speeches ACAI gives to a speaker |
+| [`js/unfoldingword.mjs`](js/unfoldingword.mjs) | The [Translation Notes](https://git.door43.org/unfoldingWord/en_tn) of unfoldingWord, one table per book | One annotation per note, on the Hebrew or Greek words it quotes, with its wording |
 
 ## Use
 
@@ -157,6 +159,62 @@ node fetch_chapter.mjs GEN 3 bcv:addressees
 node fetch_chapter.mjs JHN 11 bcv:facts-cc-by
 ```
 
+## ACAI entities
+
+```js
+import { load } from './adapters/js/acai.mjs';
+
+const entities = await load({ book: 'JOS', chapters: [2], languages: ['eng', 'fra'] });
+```
+
+One annotation per instance, on the word identifiers ACAI itself states
+(status `authored`), with a `denotes` link to the entity (`speaker` for a
+speech) and its name in the languages asked for. Key terms are left out:
+their source is used by permission. The New Testament is on the SBLGNT
+edition, which numbers some words otherwise than Nestle 1904; a reader that
+joins both has to notice the `edition` of the text.
+
+ACAI has one file per entity and no list of the entities of a book. The
+adapter therefore looks them up in an index,
+[`acai-index.json`](acai-index.json) (80 kB compressed), served at
+`https://gilyon.org/adapters/acai-index.json`: ACAI's identifiers with the
+chapters they occur in, nothing else. `tools/build_acai_index.py` makes it
+again when ACAI changes; `report.indexRevision` says which state it is of. An
+entity that ACAI has added since is missing until then. Give `chapters`: a
+chapter takes some tens of records, a long book many hundreds.
+
+## unfoldingWord Translation Notes
+
+```js
+import { load } from './adapters/js/unfoldingword.mjs';
+
+const notes = await load({ book: 'RUT', chapters: [1] });
+notes.report;                         // how many notes were placed, and how surely
+```
+
+A note quotes the Hebrew or Greek words it explains and says which occurrence
+in the verse it means. The adapter looks the quotation up in the words of the
+pinned base text (method `quote-occurrence/1`), read for the chapters needed:
+Hebrew from MACULA Hebrew, Greek from the bcv-commons clause dataset. No
+table is prepared ahead.
+
+| `tier` | `detail` | The quotation |
+|---|---|---|
+| `high` | | agrees with the base text; in Greek apart from case and the accents of pitch |
+| `medium` | `KETIV` | has a Hebrew word without vowels, the written form, where the base text has the form that is read |
+| `medium` | `DIACRITICS` | has the same Greek letters with other breathings or marks |
+| `medium` | `SPELLING` | has a Greek word in another edition's spelling (Ἰωάννης, Ἰωάνης) |
+
+A note whose quotation is not found stays at its verse (`unresolved`). In
+release 93, 91,507 of the 92,845 notes that quote words were placed, 1,056 of
+them with `medium`; of the 1,338 others, 1,110 are in the New Testament, where
+unfoldingWord's Greek text differs from Nestle 1904. No person has reviewed
+the result.
+
+`revision` is the latest release by default. Books that unfoldingWord has not
+released yet (1 Chronicles, Isaiah, Jeremiah and Ezekiel in release 93) raise
+an error; `revision: 'master'` reads its working state.
+
 ## Free Use Bible API (HelloAO)
 
 ```js
@@ -211,10 +269,11 @@ node show_in_edition.mjs RUT 1 --collection helloao:cross-references
 `registries/adapters.json` registers the adapters: name, version, address and
 SHA-256 of the code, and the argument of `load()` that says what to read. The
 [catalogue](../docs/catalogue.md) lists a source read through one of them by
-that name (specification §16.4). Listed are the five
-bcv-commons datasets, both Bible Aquifer resources, and the cross references
-and commentaries of the Free Use Bible API; the lexicon is not a collection
-and is not listed.
+that name (specification §16.4), and names the anchor table that goes with
+it, where there is one. Listed are the five bcv-commons datasets, both Bible
+Aquifer resources, the ACAI entities, the unfoldingWord Translation Notes, and
+the cross references and commentaries of the Free Use Bible API; the lexicon
+is not a collection and is not listed.
 
 The modules are also served at `https://gilyon.org/adapters/js/<name>.mjs`, always
 in their current version. An application should keep a copy of its own.
@@ -227,8 +286,8 @@ adapter over every book, as the catalogue does.
 
 - **Refuse what it does not know.** Input in another shape than the adapter
   was written for raises an error (`AquiferFormatError`,
-  `BcvFormatError`, `HelloaoFormatError`). It is not converted
-  in part.
+  `BcvFormatError`, `HelloaoFormatError`, `AcaiFormatError`,
+  `UnfoldingwordFormatError`). It is not converted in part.
 - **Make identifiers from the publisher's own.** An annotation is named by
   the publisher's identifier of the note (`reference_id` in Aquifer, the
   same in every language), never by its position.
@@ -246,7 +305,8 @@ adapter over every book, as the catalogue does.
 What the Aquifer adapter does not know: how the translations of a resource
 were made. Aquifer gives a review level per note (`Professional` for the
 English study notes, `None` for the other languages). The adapter passes it
-on as `x-reviewLevel` and gives a translated body no `translation` status.
+on as `x-reviewLevel` and marks the translations `unstated` (specification
+§9.1), so that a reader does not take them for reviewed.
 
 ## Tests
 

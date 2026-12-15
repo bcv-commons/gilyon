@@ -156,6 +156,19 @@ def base_chapters(vmap, book, chapter):
     return sorted(out)
 
 
+def chapters_in(from_map, vmap, book, chapter):
+    """The chapters, in another numbering, whose verses the chapter shown has: where a collection
+    counts verses as English Bibles do, a translation with Hebrew numbering needs its Malachi 4
+    for Malachi 3. `from_map` is that numbering's verse_map."""
+    out = set()
+    for spine, other in from_map.items():
+        if spine.startswith(book + " ") and other.startswith(book + " "):
+            c, v = (int(n) for n in spine.split(" ")[1].split(":"))
+            if edition_place(vmap, book, c, v)[0] == chapter:
+                out.add(int(other.split(" ")[1].split(":")[0]))
+    return out
+
+
 # ---------------------------------------------------------------- 3. placing an annotation
 
 def place(selector, aligned):
@@ -276,13 +289,15 @@ def main():
     verses = chapter_text(a.helloao, a.book, a.chapter)
     aligned, message = alignment(a.iso, a.alignment, a.book, a.chapter, chapter_fingerprint(verses))
     vmap = verse_map(a.scheme)
-    manifest, annotations = gilyon.chapter(a.collection, a.book, base_chapters(vmap, a.book, a.chapter), a.language)
-    texts = manifest.get("texts", {})
-    numberings = {}                                        # the numberings the collection's references use
+    texts = gilyon.get_json(a.collection).get("texts", {})
+    numberings = {a.scheme: vmap}                          # the numberings the collection's references use
+    wanted = set(base_chapters(vmap, a.book, a.chapter))
     for t in texts.values():
         name = t.get("versification", "org")
         if name not in numberings:
-            numberings[name] = vmap if name == a.scheme else verse_map(name)
+            numberings[name] = verse_map(name)
+        wanted |= chapters_in(numberings[name], vmap, a.book, a.chapter)
+    manifest, annotations = gilyon.chapter(a.collection, a.book, sorted(wanted), a.language)
 
     print(f"{a.book} {a.chapter} in {a.helloao}, with: {gilyon.title(manifest)}")
     print(f"Annotations: {manifest['license']}, {manifest.get('attribution', '')}")
