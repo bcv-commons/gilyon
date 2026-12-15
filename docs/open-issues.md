@@ -435,11 +435,11 @@ it. Nothing below is decided.
 ## 26. Findings from converting datasets stated on the Hebrew words
 
 Four bcv-commons datasets were converted for Joshua with
-`tools/convert_bcv_layers.py`: who speaks which words (`collections/speakers/`),
-who a speech is said to (`collections/addressees/`), who or what a word
-refers to (`collections/entity_mentions/`) and facts about passages
-(`collections/passage_facts/`). All four give MACULA word identifiers
-themselves. Nothing below is decided.
+a converter: who speaks which words, who a speech is said to, who or what a
+word refers to, and facts about passages. All four give MACULA word
+identifiers themselves. These collections were withdrawn and removed on
+2026-12-15, when the adapter (§27) could read the datasets for the whole Bible;
+the findings stand. Nothing below is decided.
 
 - **A quotation inside a quotation has no relation in the format.** The
   inner quotation names the outer one in `source.parent`, which no Consumer
@@ -474,8 +474,8 @@ themselves. Nothing below is decided.
   naming words are odd ('land', 'our', 'are the names his daughters').
 - **Names in other languages.** An application can find a speaker's or
   hearer's name in the translation it shows, through the words that name
-  them and the alignment (`examples/code/*/speakers_in_edition`): 191 of
-  213 names in Joshua in an Indonesian edition. The rest, and applications
+  them and the alignment (`examples/code/js/speakers_in_edition.mjs`): 189 of
+  211 names in Joshua in an Indonesian edition. The rest, and applications
   without an alignment, would need labels per language. The format has
   language maps for labels but no way to publish them apart from the
   annotations, as it does for bodies (§16.2), nor a translation status for
@@ -560,23 +560,20 @@ in the application, and an anchor table gives some of them word anchors
 
 - **Two identifiers for one quotation.** The bcv-commons adapter
   (`adapters/js/bcv.mjs`) names a quotation under
-  `https://gilyon.org/adapted/bcv/`, the converted collection of Joshua
-  under `https://gilyon.org/collections/speakers/`. The two annotations
-  differ only in the word hints and the form of the selector. A link from
-  another collection (a passage fact `about` a speech) names the second.
+  `https://gilyon.org/adapted/bcv/`; the converted collection of Joshua,
+  removed since, named it under `https://gilyon.org/collections/speakers/`.
+  An application that stored the second finds nothing under it now.
   Whether an adapter should mint the identifiers of a published collection
   of the same data is open.
 - **No English in the data, a name in the translation.** The bcv-commons
   datasets carry no English on purpose, and the adapter adds none. A reader
   names a speaker or hearer as the translation it shows does, through the
-  word alignment (`examples/code/*/speakers_in_edition`). In Joshua, read
-  in an Indonesian translation, 191 of 213 names come from the translation.
-  Of the other 22, 19 are hearers that are common nouns or pronouns ('them',
-  'the men') whose words the alignment does not render; the example then
+  word alignment (`examples/code/js/speakers_in_edition.mjs`). In Joshua, read
+  in an Indonesian translation, 189 of 211 names come from the translation.
+  For 18 of the other 22, mostly hearers that are common nouns or pronouns
+  ('them', 'the men') whose words the alignment does not render, the example
   shows the commonest rendering of the Hebrew noun in the Bibles of that
-  language (bcv-commons/lexeme-alignments, in lower case). Three are
-  entities the book never names. Searching the rest of the book for the
-  entity's name would find none of the 22.
+  language (bcv-commons/lexeme-alignments, in lower case). Four get no name.
 - **A hearer that is a verb.** The Addressees dataset gives the hearer of
   Ruth 1:20 as `lemma:1949`, the verb of "the whole town was stirred", not
   a noun for the women spoken to. A reader that names such a hearer by the

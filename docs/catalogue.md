@@ -82,7 +82,7 @@ The maintainer moves the address from `manifests` to a source of type
 `withdrawn`, and may name the entry that takes its place (`replacedBy`). The
 entry stays in the catalogue, marked, and is not checked any more. The four
 collections of bcv-commons data on Joshua were withdrawn in this way on
-2026-12-15, in favour of the adapted sources. Their files are still served.
+2026-12-15, in favour of the adapted sources, and their files were removed.
 
 ## What an application fetches
 

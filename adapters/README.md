@@ -107,25 +107,20 @@ differs between the testaments). Each file is fetched once and kept in
 memory (`entities.jsonl`, and the files of the last books read);
 `clearCache()` lets them go. A book without speeches has no file in the
 datasets (Philemon, 2 and 3 John …): the adapter gives an empty collection
-and names the file in `report.empty`. For Joshua the adapter gives the same
-annotations and links as `tools/convert_bcv_layers.py` on the same
-revisions, with three differences: a selector has no `check` hint (it needs
-the word table; the specification makes it optional), a span of more than
-one word is always a `Range`, and nothing in English or from ACAI is added.
+and names the file in `report.empty`. A selector has
+no `check` hint (it needs the word table; the specification makes it
+optional), and a span of more than one word is always a `Range`.
 The identifiers are `https://gilyon.org/adapted/bcv/<repository>/a/<id>`. The
 speakers dataset also links the words that give the speaker's proper name
-(`speaker_name_ref`), marked `x-properName`, which the converter in `tools/`
-does not.
+(`speaker_name_ref`), marked `x-properName`.
 
 Passage facts: the `quote` facts are left out (the speakers dataset gives
 the speeches); a fact about a speech links to it there (`about`), a fact
 about an introducing verb to its `frame` fact, a psalm's cited passage is a
 `related` link (into the other testament too). The source's identifiers of
 Hebrew facts are running numbers, so the adapter makes its own from the kind,
-the code, the first word and the sources. For Joshua it gives the same facts
-on the same words as `collections/passage_facts/` (v0.3.7) apart from the
-upstream fixes since, but without the links of `note` facts to the
-Translation Notes collection (`source.noteId` names the note).
+the code, the first word and the sources. A `note` fact names the Translation
+Note it is about in `source.noteId`.
 
 The datasets carry no English, on purpose, and neither does the adapter. A
 person is named by the Hebrew words that name them, by the datasets'
@@ -156,8 +151,8 @@ entities twice; show one of the two.
 Try it (from `examples/code/js`):
 
 ```
-node speakers_in_edition.mjs RUT 1 --helloao ind_ayt --alignment ind_ayt --iso ind --bcv
-node speakers_in_edition.mjs JHN 4 --helloao ind_ayt --alignment ind_ayt --iso ind --bcv
+node speakers_in_edition.mjs RUT 1 --helloao ind_ayt --alignment ind_ayt --iso ind
+node speakers_in_edition.mjs JHN 4 --helloao ind_ayt --alignment ind_ayt --iso ind
 node fetch_chapter.mjs GEN 3 bcv:addressees
 node fetch_chapter.mjs JHN 11 bcv:facts-cc-by
 ```

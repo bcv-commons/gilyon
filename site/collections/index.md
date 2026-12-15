@@ -37,8 +37,8 @@ Bible Aquifer and AO Lab, which runs the Free Use Bible API, did not ask to be
 listed; we listed their openly licensed data.
 
 Four collections of bcv-commons data on Joshua (speakers, addressees, entity
-mentions, passage facts) are withdrawn: the first four sources above replace
-them. Their files are still served.
+mentions, passage facts) were withdrawn and removed on 2026-12-15: the first
+four sources above replace them.
 
 The catalogue points to collections where their publishers host them, and to
 translations of them published by others. The catalogue itself holds no annotations and

@@ -3,14 +3,15 @@
 // No dependencies: built-in fetch() and Web Crypto (Node 20+ or a browser), and the copy of
 // verse-text beside this file.
 //
-// The speaker and addressee collections name a speaker or hearer by the Hebrew (or Greek) words of the
+// The bcv-commons datasets of speakers and addressees, read where they are published through
+// adapters/js/bcv.mjs, name a speaker or hearer by the Hebrew (or Greek) words of the
 // text that name them, and by an entity. This example finds the name in the translation being
 // read, through its word alignment, so the speaker is called
 // what that translation calls them (Yosua, Josua, Josué ...):
 //
 //   1. the words that name the speaker in this speech, as the translation renders them;
 //   2. for a named person or group: how the translation renders the names of the same entity in
-//      the chapter (entity mention collection), so that a speaker or hearer named only by a
+//      the chapter (Entity mentions dataset), so that a speaker or hearer named only by a
 //      pronoun ('to him') is still called by name;
 //   3. otherwise a label of the collection in the language asked for;
 //   4. otherwise the commonest rendering of the Hebrew or Greek lexeme in the Bibles of the translation's
@@ -25,14 +26,12 @@
 //
 // Options: --helloao, --alignment, --iso, --scheme as in show_in_edition.mjs (default: the
 // Berean Standard Bible); --language TAG for labels where the translation gives no name;
-// --speakers, --addressees, --mentions to read the collections from other addresses. bcv:speakers,
-// bcv:addressees and bcv:entities read the bcv-commons datasets themselves, for any book of the Hebrew
-// Bible or the New Testament (adapters/js/bcv.mjs); --bcv sets all three.
+// --speakers, --addressees, --mentions to read a collection of the same form from a manifest address, or a
+// dataset at a fixed revision (bcv:speakers@<commit>). Any book of the Hebrew Bible or the New Testament.
 import { tokenizeWritten } from './verse_text/tokenize_written.js';
 import * as gilyon from './gilyon.mjs';
 import { alignment, baseChapters, chapterFingerprint, chapterText, editionPlace, verseMap } from './show_in_edition.mjs';
 
-const COLLECTIONS = 'https://gilyon.org/collections/';
 const GLOSSES = 'https://huggingface.co/datasets/bcv-commons/lexeme-alignments/resolve/main/iso={}/top.json';
 
 /** Lexeme ('hbo:0376') -> the commonest rendering in the Bibles of this language; empty if there are none. */
@@ -148,16 +147,14 @@ const NEW_TESTAMENT = new Set('MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1
 // ---------------------------------------------------------------- command line
 
 const opt = { helloao: 'BSB', alignment: 'eng_BSB', iso: 'eng', scheme: 'eng', language: null,
-  speakers: COLLECTIONS + 'speakers/manifest.json', addressees: COLLECTIONS + 'addressees/manifest.json',
-  mentions: COLLECTIONS + 'entity_mentions/manifest.json' };
+  speakers: 'bcv:speakers', addressees: 'bcv:addressees', mentions: 'bcv:entities' };
 const positional = [];
 const argv = process.argv.slice(2);
 for (let i = 0; i < argv.length; i++) {
-  if (argv[i] === '--bcv') opt.bcv = true;
+  if (argv[i] === '--bcv') continue;                        // the default now; older instructions give it
   else if (argv[i].startsWith('--')) opt[argv[i].slice(2)] = argv[++i];
   else positional.push(argv[i]);
 }
-if ('bcv' in opt) Object.assign(opt, { speakers: 'bcv:speakers', addressees: 'bcv:addressees', mentions: 'bcv:entities' });
 if (positional.length < 2) {
   console.error('usage: speakers_in_edition.mjs <BOOK> <chapter> [--helloao ID] [--alignment NAME] [--iso CODE] [--scheme NAME] [--language TAG]');
   process.exit(1);
@@ -168,7 +165,7 @@ const verses = await chapterText(opt.helloao, book, chapter);
 const { aligned, message } = await alignment(opt.iso, opt.alignment, book, chapter, await chapterFingerprint(verses));
 const vmap = await verseMap(opt.scheme);
 const chapters = baseChapters(vmap, book, chapter);
-const read = async (name) => {                                // a manifest, or bcv:speakers, bcv:addressees, bcv:entities
+const read = async (name) => {                                // bcv:<dataset>, or a manifest address
   const c = await gilyon.adapted(name, book);
   return (await gilyon.chapter(c.manifestUrl, book, chapters, null, c.read)).annotations;
 };

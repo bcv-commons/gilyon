@@ -16,20 +16,14 @@ licence of this repository (`LICENSE`) does not apply to them.
 | `eng_bab/` | The annotations on Joshua of the Berean Annotated Bible, taken out of its Bible text: 1,827, mostly the meanings of names and Hebrew words. 1,803 are anchored to the Hebrew words through the publisher's own interlinear tables, 15 through a machine alignment, 9 to the verse. Made by `tools/convert_bab.py`; not reviewed. | CC BY 4.0. The source is dedicated to the public domain; the anchors rest on MACULA Hebrew and bcv-commons alignment data, CC BY 4.0 |
 | `anchors_aquifer_tn/` | Not a collection of notes: an anchor table for the Aquifer adapter (`adapters/README.md`). The Hebrew words of 990 of the 1,030 Translation Notes on Joshua as Bible Aquifer publishes them, taken from `eng_tn/` and matched by verse, wording and Hebrew quotation. Anchors only; the adapter joins them to Aquifer's wording, in any language Aquifer has. Made by `tools/build_aquifer_anchors.py`. Not listed in the catalogue. | CC BY-SA 4.0, as `eng_tn/` |
 
-These four are **withdrawn** from the catalogue since 2026-12-15: the same data,
-for the whole Bible and up to date, is read from where it is published through
-the adapter (`adapters/README.md`). The files stay for applications that still
-read them, and are not updated:
+Four collections of bcv-commons data on Joshua (`speakers/`, `addressees/`,
+`entity_mentions/`, `passage_facts/`) were withdrawn and removed on
+2026-12-15. The same data, for the whole Bible, is read from where it is
+published, through the adapter (`adapters/README.md`). These four names are not
+used again.
 
-| Folder | Content | Licence |
-|---|---|---|
-| `speakers/` | Who speaks which words in Joshua: the 122 quotations of the bcv-commons Hebrew Bible Speaker Layer, 26 of them inside another quotation, on the word identifiers of the source, with the speaker by the words that name them, by the layer's character id, and by entity code and ACAI identifier where known; every speaker link has an English label (ACAI's name, or the glosses of the naming words, marked `x-labelBasis`). Made by `tools/convert_bcv_layers.py speakers`. No wording. | CC BY 4.0, Hebrew Bible Speaker Layer, bcv-commons; it builds on MACULA Quotation and Speaker Data, Clear Bible |
-| `addressees/` | Who 91 of those speeches are said to, from the bcv-commons Addressees dataset: the hearer and the speaker as entities, the word that names the hearer, number and relation; every hearer and speaker link has an English label (ACAI's name, or the glosses of the naming words, marked `x-labelBasis`). Made by `tools/convert_bcv_layers.py addressees`. No wording. | CC BY-SA 4.0, Addressees, bcv-commons |
-| `entity_mentions/` | Who or what 3,631 words of Joshua refer to, from the bcv-commons Entity Mentions dataset: the names and nouns ACAI links, and pronouns, suffixes and implied subjects found through MACULA's references. Made by `tools/convert_bcv_layers.py entities`. No wording. | CC BY-SA 4.0, Entity Mentions, bcv-commons |
-| `passage_facts/` | 955 facts about the passages of Joshua from the bcv-commons Passage Facts dataset: narrator, introducing verbs, commands and questions, paragraph marks, repeated lines, places of Translation Notes on speech and poetry. Each fact is a code of the source. Made by `tools/convert_bcv_layers.py facts`. No wording. | CC BY-SA 4.0 as a whole; facts that are CC BY 4.0 in the source say so |
-
-`entity_mentions/` contains ACAI's own word links (route `acai`) besides
-the ones it adds: a reader that shows `acai/` and `entity_mentions/` together
-lists those entities twice, and should show one of the two.
+The adapter's `entities` contain ACAI's own word links (route `acai`): a reader
+that shows `acai/` and those together lists the same entities twice, and
+should show one of the two.
 
 The folder names `c`, `lang` and `publisher` are taken by the catalogue.
