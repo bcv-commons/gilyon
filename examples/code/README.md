@@ -58,11 +58,11 @@ python3 show_in_edition.py GEN 1 --language en \
     --collection https://gilyon.org/0.1/examples/collection-parts/manifest.json
 ```
 
-A whole book of notes with their wording, converted from the unfoldingWord
-Translation Notes (1,030 notes on Joshua):
+Through an adapter (JavaScript only), the unfoldingWord Translation Notes on
+any released book:
 
 ```
-python3 show_in_edition.py JOS 1 --collection https://gilyon.org/collections/eng_tn/manifest.json
+node show_in_edition.mjs JOS 1 --collection unfoldingword:en_tn --language en
   1 Now⁽¹⁾ after the death of His servant Moses, the LORD spoke to Joshua son of Nun⁽²⁾, …
 ⁽²⁾ eka2: The word **Nun** is the name of a man, Joshua’s father.
 ```
@@ -71,7 +71,7 @@ Cross references and entities have no wording of their own; the script
 prints what they link to:
 
 ```
-python3 show_in_edition.py JOS 2 --collection https://gilyon.org/collections/acai/manifest.json
+node show_in_edition.mjs JOS 2 --collection acai:entities
   1 Then Joshua⁽¹⁾ son of Nun⁽²⁾ secretly sent two spies from Shittim⁽³⁾, …
 ⁽¹⁾ identifying: denotes: Joshua (Son of Nun) (acai:person:Joshua.2)
 ```

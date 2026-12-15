@@ -8,16 +8,14 @@ To write Gilyon documents, read the [guide](guide.md) instead.
 
 ## What there is
 
-Five collections, all on the book of Joshua, and sources for the whole Bible
+Three collections, all on the book of Joshua, and sources for the whole Bible
 that are read through an adapter (below), listed with their content and
 licence on the [collections page](../site/collections/index.md):
 
 | Collection | Manifest | Wording | Anchors |
 |---|---|---|---|
 | Swedish study notes | `https://gilyon.org/collections/swe_svk/manifest.json` | Swedish; Danish, German, Indonesian and English machine-translated | 293, derived by software |
-| Translation Notes | `https://gilyon.org/collections/eng_tn/manifest.json` | English | 1,030, derived by software |
 | Treasury of Scripture Knowledge | `https://gilyon.org/collections/eng_tsk/manifest.json` | English, and cross references | 1,468, derived by software |
-| ACAI entities | `https://gilyon.org/collections/acai/manifest.json` | none: each names an entity | 3,292, by the source itself |
 | Berean Annotated Bible | `https://gilyon.org/collections/eng_bab/manifest.json` | English | 1,827, derived by software |
 
 Every file is plain JSON over HTTPS and can be fetched from a browser on any
@@ -30,8 +28,8 @@ are three small scripts, each in Python and in JavaScript:
 
 ```
 python3 list_collections.py                 # what the catalogue lists
-python3 fetch_chapter.py JOS 2 https://gilyon.org/collections/eng_tn/manifest.json en
-python3 show_in_edition.py JOS 2 --collection https://gilyon.org/collections/eng_tn/manifest.json
+python3 fetch_chapter.py JOS 2 https://gilyon.org/collections/eng_bab/manifest.json en
+python3 show_in_edition.py JOS 2 --collection https://gilyon.org/collections/eng_bab/manifest.json
 ```
 
 The last one prints a chapter of an English Bible with the notes placed at

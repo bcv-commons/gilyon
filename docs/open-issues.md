@@ -569,10 +569,11 @@ in the application, and an anchor table gives some of them word anchors
   while the other collections are on Nestle 1904. Of ACAI's 84,208 word
   identifiers, 8,796 name another word in Nestle 1904, so the two cannot be
   joined by identifier. No mapping between the editions is registered.
-- **The same notes twice.** The unfoldingWord Translation Notes on Joshua are
-  in `collections/eng_tn/` and are read by the adapter for every released
-  book, and ACAI's Joshua is in `collections/acai/`. The identifiers differ.
-  Whether the copies are withdrawn is open.
+- **The same notes twice.** `collections/eng_tn/` and `collections/acai/` hold
+  for Joshua what the adapters read for every book, under other identifiers.
+  Both were withdrawn from the catalogue on 2026-12-15 in favour of the
+  adapters. An application that stored an identifier of either finds nothing
+  under it in the adapted collection.
 - **A quotation in another edition's spelling.** 1,110 New Testament notes of
   unfoldingWord quote Greek that Nestle 1904 does not have in that form. They
   stay at their verses.

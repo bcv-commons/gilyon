@@ -9,9 +9,7 @@
     { "type": "manifests",
       "manifests": [
         "https://gilyon.org/collections/swe_svk/manifest.json",
-        "https://gilyon.org/collections/eng_tn/manifest.json",
         "https://gilyon.org/collections/eng_tsk/manifest.json",
-        "https://gilyon.org/collections/acai/manifest.json",
         "https://gilyon.org/collections/eng_bab/manifest.json"
       ] },
     { "type": "adapted",
@@ -26,7 +24,11 @@
         { "manifest": "https://gilyon.org/collections/entity_mentions/manifest.json",
           "replacedBy": "https://gilyon.org/adapted/bcv/entities" },
         { "manifest": "https://gilyon.org/collections/passage_facts/manifest.json",
-          "replacedBy": "https://gilyon.org/adapted/bcv/facts" }
+          "replacedBy": "https://gilyon.org/adapted/bcv/facts" },
+        { "manifest": "https://gilyon.org/collections/eng_tn/manifest.json",
+          "replacedBy": "https://gilyon.org/adapted/unfoldingword/en_tn" },
+        { "manifest": "https://gilyon.org/collections/acai/manifest.json",
+          "replacedBy": "https://gilyon.org/adapted/acai/entities" }
       ] }
   ]
 }
