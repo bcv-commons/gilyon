@@ -14,7 +14,7 @@ the adapter is changed here, and an application takes the new version.
 | Adapter | Reads | Gives |
 |---|---|---|
 | [`js/aquifer.mjs`](js/aquifer.mjs) | The resources of [Bible Aquifer](https://github.com/BibleAquifer) that are ordered by Bible passage (study notes, translation notes), one JSON file per language and book | One annotation per note, at its verses, with the wording of each language asked for |
-| [`js/bcv.mjs`](js/bcv.mjs) | The bcv-commons datasets Hebrew Bible Speaker Layer, Greek New Testament Clause Layout (its speeches), Addressees and Entity mentions on Hugging Face: any book of the Bible | Speeches with their speakers, the hearers of speeches, and the entity each word refers to, on the Hebrew and Greek words |
+| [`js/bcv.mjs`](js/bcv.mjs) | The bcv-commons datasets Hebrew Bible Speaker Layer, Greek New Testament Clause Layout (its speeches), Addressees, Entity mentions and Passage facts on Hugging Face: any book of the Bible | Speeches with their speakers, the hearers of speeches, the entity each word refers to, and facts about passages (voice, force, sections, forms, notes), on the Hebrew and Greek words |
 
 ## Use
 
@@ -95,8 +95,10 @@ const mentions = await load({ dataset: 'entities', book: 'GEN' });
 | `speakers` | the book's speeches: `hebrew-speaker-layer/quotations/<BOOK>.jsonl`, for the New Testament `greek-nt-clause-layout/data/quotations/<BOOK>.jsonl`; `addressees/data/quotations/<BOOK>.jsonl` for the speaker's entity code and `entity-mentions/data/mentions/<BOOK>.jsonl` for the kind of the naming words, both optional | One annotation per quotation, on its Hebrew or Greek words, with the speaker by the words that name them (with their lexemes), the words that give their proper name elsewhere in the book (`x-properName`), the layer's identifier and the entity code |
 | `addressees` | `addressees/data/quotations/<BOOK>.jsonl`; the book's speeches for the last word of each; `entity-mentions/data/entities.jsonl` (0.9 MB) for lemmas and names, optional | One annotation per speech that has a hearer, with the hearer and the speaker |
 | `entities` | `entity-mentions/data/mentions/<BOOK>.jsonl` (0.4 MB for Joshua); `data/entities.jsonl` | One annotation per word and the entity it refers to |
+| `facts` | `passage-facts/data/<BOOK>.jsonl` (CC BY-SA 4.0); `sources.tsv` for the attribution | One annotation per fact, its kind and code as category (`pf:<kind>/<code>`) |
+| `facts-cc-by` | `passage-facts/data-cc-by/<BOOK>.jsonl`: only the facts of sources that are not share-alike (CC BY 4.0); `sources.tsv` | The same, for a reader that must not be share-alike; a fact has the same identifier in both |
 
-All three cover the 39 books of the Hebrew Bible and the 27 of the New
+All cover the 39 books of the Hebrew Bible and the 27 of the New
 Testament (Greek text: Nestle 1904). `revisions` (`{ 'entity-mentions':
 '<commit>' }`) pins what is read; the default is `main`; `repositoryOf(dataset,
 book)` names the repository whose revision pins a dataset (for speakers it
@@ -113,6 +115,16 @@ The identifiers are `https://gilyon.org/adapted/bcv/<repository>/a/<id>`. The
 speakers dataset also links the words that give the speaker's proper name
 (`speaker_name_ref`), marked `x-properName`, which the converter in `tools/`
 does not.
+
+Passage facts: the `quote` facts are left out (the speakers dataset gives
+the speeches); a fact about a speech links to it there (`about`), a fact
+about an introducing verb to its `frame` fact, a psalm's cited passage is a
+`related` link (into the other testament too). The source's identifiers of
+Hebrew facts are running numbers, so the adapter makes its own from the kind,
+the code, the first word and the sources. For Joshua it gives the same facts
+on the same words as `collections/passage_facts/` (v0.3.7) apart from the
+upstream fixes since, but without the links of `note` facts to the
+Translation Notes collection (`source.noteId` names the note).
 
 The datasets carry no English, on purpose, and neither does the adapter. A
 person is named by the Hebrew words that name them, by the datasets'
@@ -146,6 +158,7 @@ Try it (from `examples/code/js`):
 node speakers_in_edition.mjs RUT 1 --helloao ind_ayt --alignment ind_ayt --iso ind --bcv
 node speakers_in_edition.mjs JHN 4 --helloao ind_ayt --alignment ind_ayt --iso ind --bcv
 node fetch_chapter.mjs GEN 3 bcv:addressees
+node fetch_chapter.mjs JHN 11 bcv:facts-cc-by
 ```
 
 ## What an adapter must do

@@ -154,13 +154,13 @@ const ISO3 = { en: 'eng', ar: 'arb', fr: 'fra', hi: 'hin', id: 'ind', pt: 'por',
 
 /** A collection named 'aquifer:<Resource>' or 'aquifer:<Resource>@<revision>' is read from Bible
  *  Aquifer and converted in memory (adapters/js/aquifer.mjs); 'bcv:<dataset>' or
- *  'bcv:<dataset>@<revision>' (speakers, addressees, entities) is read from bcv-commons datasets on
+ *  'bcv:<dataset>@<revision>' (speakers, addressees, entities, facts, facts-cc-by) is read from bcv-commons datasets on
  *  Hugging Face (adapters/js/bcv.mjs; the revision is that of the dataset's own repository);
  *  any other name is a manifest address.
  *  `anchors`: with aquifer:, the manifest address of an anchor table for it, if there is one.
  *  -> {manifestUrl, read}: what chapter() takes as its first and last argument. */
 export async function adapted(name, book, language = null, anchors = null) {
-  const b = /^bcv:([a-z]+)(?:@([\w.-]+))?$/.exec(name);
+  const b = /^bcv:([a-z][a-z-]*)(?:@([\w.-]+))?$/.exec(name);
   if (b) {
     const bcv = await import('../../../adapters/js/bcv.mjs');
     const collection = await bcv.load({ dataset: b[1], book,

@@ -123,6 +123,35 @@ test('files are fetched once', async () => {
   clearCache();
 });
 
+test('passage facts: one annotation per fact, with stable identifiers and links to the speech', async () => {
+  const files = { facts: await fixture('facts-jos.jsonl'), factsCcBy: await fixture('facts-cc-by-jos.jsonl'),
+    sources: await fixture('facts-sources.tsv') };
+  const c = await convert({ dataset: 'facts', book: 'JOS', files });
+  assert.equal(c.report.annotations, 6);                       // the quote is left out
+  const P = `${HF}/passage-facts/a`;
+  const frame = find(c, `${P}/frame.o060010010152.layer+macula`);
+  assert.equal(frame.source.lemma, 'אָמַר');
+  assert.deepEqual(frame.links, [{ rel: 'about', url: `${HF}/hebrew-speaker-layer/a/q01238` }]);
+  const domain = annotations(c).find((x) => x.category[0] === 'pf:domain/sd.001');
+  assert.deepEqual(domain.links.map((l) => l.url), [`${HF}/hebrew-speaker-layer/a/q01238`, frame.id]);
+  const section = annotations(c).find((x) => x.category[0] === 'pf:section/sc.pe');
+  assert.deepEqual(section.target.selector, { type: 'Point', ref: 'JOS 1:9', after: 'o060010090151' });
+  const note = annotations(c).find((x) => x.category[0].startsWith('pf:note/'));
+  assert.deepEqual(note.category, ['pf:note/tn.figs-123person', 'uw:figs-123person']);
+  assert.equal(note.target.anchoring.status, 'derived');       // a note's words were found from its quote
+  const refrain = annotations(c).find((x) => x.structure);
+  assert.equal(refrain.category[0], 'gilyon:structure/refrain');
+  assert.equal(refrain.structure.units.length, 2);
+  assert.equal(c.files.get('jos010.gilyon.json').conformsTo, 2);
+  assert.equal(frame.license, 'CC-BY-4.0');                     // a CC BY fact in the CC BY-SA collection
+  assert.match(c.manifest.attribution, /Sources of the facts used here: .*Clear Bible/);
+  const by = await convert({ dataset: 'facts-cc-by', book: 'JOS', files });
+  assert.equal(by.manifest.license, 'CC-BY-4.0');
+  assert.equal(by.id, `${HF}/passage-facts/cc-by/JOS`);
+  assert.equal(by.report.annotations, 4);                      // without the share-alike domain and note
+  assert.ok(find(by, frame.id));                               // the same fact keeps its identifier
+});
+
 test('a book without speeches gives an empty collection', async () => {
   const fetcher = async (url) => (url.includes('/PHM.jsonl') && !url.includes('mentions') ? new Response('', { status: 404 })
     : new Response(url.endsWith('entities.jsonl') ? await fixture('entities-jos.jsonl') : ''));

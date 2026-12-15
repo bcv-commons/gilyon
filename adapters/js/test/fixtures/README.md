@@ -23,3 +23,9 @@ and `mentions-jhn.jsonl` the rows of Joshua 1:1 and John 1:1, and
 `entities-jos.jsonl` the entities all these files name, from Entity mentions
 v0.5 (revision `f4974c5e`); these are CC BY-SA 4.0, bcv-commons. All
 unchanged apart from the selection.
+
+`facts-jos.jsonl` is seven facts of Joshua (1:1-9, 1:9 and 10:15-43) from
+Passage Facts v0.3.9 (revision `bbc6f5a8`, `data/JOS.jsonl`), CC BY-SA 4.0,
+bcv-commons; `facts-cc-by-jos.jsonl` those of them that are in
+`data-cc-by/JOS.jsonl` (CC BY 4.0); `facts-sources.tsv` the rows of
+`sources.tsv` they name. Unchanged apart from the selection.
