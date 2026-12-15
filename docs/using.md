@@ -59,6 +59,17 @@ Aquifer has them in (Arabic, Hindi and Portuguese in full, French and
 Chinese in part). The study notes on Joshua are in English, French, Arabic,
 Indonesian, Portuguese, Spanish and Chinese.
 
+Other adapters read the bcv-commons datasets (speakers, hearers, people and
+places, facts about passages) and the
+[Free Use Bible API](https://bible.helloao.org) (cross references,
+commentaries, a brief Hebrew and Greek lexicon):
+
+```
+node fetch_chapter.mjs JHN 11 bcv:facts-cc-by
+node fetch_chapter.mjs RUT 1 helloao:commentary:tyndale
+node show_in_edition.mjs RUT 1 --collection helloao:cross-references
+```
+
 ## The steps an application takes
 
 1. **Find collections.** Fetch `https://gilyon.org/collections/index.json`,

@@ -480,6 +480,13 @@ annotations about a word in general (a dictionary-style note, a key-term note).
   `{ "inventory": "<registered name or IRI>", "id": "..." }`.
 - A target with a `Lexeme` selector has no `text`; `text` MAY be omitted.
 
+*(Informative.)* The base text's inventory is not Strong's everywhere. The
+MACULA Hebrew inventory uses some numbers with a letter for prefixes, suffixes
+and a few names: `hbo:0871a` is the preposition *in*, while Strong's 871 is the
+place name Atharim. Removing the letter and looking the number up in a Strong's
+lexicon gives the wrong word for these. An implementation that joins lexemes to
+such a lexicon should compare the lemmas of both.
+
 Other vocabularies of lexical or encyclopaedic identity (dStrong, SDBH,
 Louw-Nida, TIPNR, ACAI) are referenced through `links` (§11), not through
 `Lexeme`.

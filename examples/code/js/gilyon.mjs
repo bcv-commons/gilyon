@@ -157,9 +157,18 @@ const ISO3 = { en: 'eng', ar: 'arb', fr: 'fra', hi: 'hin', id: 'ind', pt: 'por',
  *  'bcv:<dataset>@<revision>' (speakers, addressees, entities, facts, facts-cc-by) is read from bcv-commons datasets on
  *  Hugging Face (adapters/js/bcv.mjs; the revision is that of the dataset's own repository);
  *  any other name is a manifest address.
+ *  'helloao:cross-references' and 'helloao:commentary:<id>' are read from the Free Use Bible API
+ *  (adapters/js/helloao.mjs; always its current state).
  *  `anchors`: with aquifer:, the manifest address of an anchor table for it, if there is one.
+ *  `chapters`: with helloao:, the chapters to fetch, a file each (default: the whole book).
  *  -> {manifestUrl, read}: what chapter() takes as its first and last argument. */
-export async function adapted(name, book, language = null, anchors = null) {
+export async function adapted(name, book, language = null, anchors = null, chapters = null) {
+  const h = /^helloao:(.+)$/.exec(name);
+  if (h) {
+    const helloao = await import('../../../adapters/js/helloao.mjs');
+    const collection = await helloao.load({ source: h[1], book, chapters });
+    return { manifestUrl: collection.manifestUrl, read: helloao.reader(collection, getJson), report: collection.report };
+  }
   const b = /^bcv:([a-z][a-z-]*)(?:@([\w.-]+))?$/.exec(name);
   if (b) {
     const bcv = await import('../../../adapters/js/bcv.mjs');

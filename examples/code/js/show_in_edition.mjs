@@ -20,7 +20,8 @@
 //
 // Options (defaults: the Berean Standard Bible):
 //     --collection URL   manifest of the Gilyon collection, or aquifer:<Resource> to read that
-//                        resource from Bible Aquifer and convert it in memory (adapters/js)
+//                        resource from Bible Aquifer and convert it in memory (adapters/js);
+//                        also bcv:<dataset>, helloao:cross-references, helloao:commentary:<id>
 //     --anchors URL      with aquifer:<Resource>: the manifest of its word anchors
 //     --language TAG     language of the wording to show, where the collection has it
 //     --helloao ID       the translation's id at bible.helloao.org          (BSB)
@@ -112,6 +113,18 @@ export function editionPlace(vmap, book, chapter, verse) {
   if (ref === undefined) return [chapter, verse];
   const [c, v] = ref.split(' ')[1].split(':');
   return v === 'title' ? [Number(c), null] : [Number(c), Number(v)];
+}
+
+/** [chapter, verse] of a target -> its place in the translation. A verse reference is in the numbering
+ *  its text declares (spec §5.3), words are in the base text's ('org'); `from` is that numbering's verseMap. */
+export function shownPlace(vmap, scheme, numbering, from, book, where) {
+  if (numbering === scheme) return where;
+  if (numbering !== 'org') {                                // first back to the base text's numbering
+    const ref = `${book} ${where.join(':')}`;
+    const base = Object.keys(from).find((k) => from[k] === ref);
+    if (base) where = base.split(' ')[1].split(':').map(Number);
+  }
+  return editionPlace(vmap, book, ...where);
 }
 
 /** The chapters of the base text a chapter of the translation draws on (spec §16.5 rule 8). */
@@ -248,8 +261,15 @@ const book = positional[0], chapter = Number(positional[1]);
 const verses = await chapterText(opt.helloao, book, chapter);
 const { aligned, message } = await alignment(opt.iso, opt.alignment, book, chapter, await chapterFingerprint(verses));
 const vmap = await verseMap(opt.scheme);
-const { manifestUrl, read } = await gilyon.adapted(opt.collection, book, opt.language, opt.anchors);
-const { manifest, annotations } = await gilyon.chapter(manifestUrl, book, baseChapters(vmap, book, chapter), opt.language, read);
+const wanted = baseChapters(vmap, book, chapter);
+const { manifestUrl, read } = await gilyon.adapted(opt.collection, book, opt.language, opt.anchors, wanted);
+const { manifest, annotations } = await gilyon.chapter(manifestUrl, book, wanted, opt.language, read);
+const numberingOf = (target) => manifest.texts?.[target.text]?.versification ?? 'org';
+const numberings = new Map();                               // the numberings the collection's references use
+for (const t of Object.values(manifest.texts ?? {})) {
+  const name = t.versification ?? 'org';
+  if (!numberings.has(name)) numberings.set(name, name === opt.scheme ? vmap : await verseMap(name));
+}
 
 console.log(`${book} ${chapter} in ${opt.helloao}, with: ${gilyon.title(manifest)}`);
 console.log(`Annotations: ${manifest.license}, ${manifest.attribution ?? ''}`);
@@ -264,7 +284,8 @@ for (const ann of annotations) {
       || '(no wording published)';
     const status = target.anchoring?.status ?? '';
     if (where === null) { elsewhere.push(`${how}: ${wording}`); continue; }
-    const [c, v] = editionPlace(vmap, book, ...where);
+    const numbering = numberingOf(target);
+    const [c, v] = shownPlace(vmap, opt.scheme, numbering, numberings.get(numbering) ?? {}, book, where);
     if (c !== chapter || (v !== null && !verses.has(v))) continue;   // not in the chapter shown (spec §16.5 rule 10)
     const label = ann.source?.noteId || ann.motivation;
     notes.push(`${mark(notes.length + 1)} ${label}: ${wording}\n      placed ${how}; anchor ${status}`);

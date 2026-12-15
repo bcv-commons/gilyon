@@ -14,6 +14,9 @@
 // converts it in memory (adapters/js); the anchor table is then the manifest of its word anchors:
 //     node fetch_chapter.mjs JOS 1 aquifer:AquiferOpenStudyNotes fr
 //     node fetch_chapter.mjs JOS 1 aquifer:UWTranslationNotes fr https://gilyon.org/collections/anchors_aquifer_tn/manifest.json
+// 'bcv:<dataset>' reads a bcv-commons dataset, 'helloao:commentary:<id>' a commentary of the Free Use Bible API:
+//     node fetch_chapter.mjs JHN 11 bcv:facts-cc-by
+//     node fetch_chapter.mjs RUT 1 helloao:commentary:tyndale
 import { adapted, chapter, targets, title, wording } from './gilyon.mjs';
 
 const DEFAULT = 'https://gilyon.org/collections/swe_svk/manifest.json';
@@ -34,7 +37,7 @@ if (!book || !chapterArg) {
   console.error('usage: fetch_chapter.mjs <BOOK> <chapter> [manifest address] [language] [anchor table]');
   process.exit(1);
 }
-const { manifestUrl, read } = await adapted(collection, book, language, anchors);
+const { manifestUrl, read } = await adapted(collection, book, language, anchors, [Number(chapterArg)]);
 const { manifest, annotations } = await chapter(manifestUrl, book, [Number(chapterArg)], language, read);
 console.log(`${title(manifest)}\n${manifest.license}, ${manifest.attribution ?? ''}\n`);
 for (const a of annotations) {

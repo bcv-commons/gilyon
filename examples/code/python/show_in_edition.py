@@ -133,6 +133,20 @@ def edition_place(vmap, book, chapter, verse):
     return (int(c), None) if v == "title" else (int(c), int(v))
 
 
+def shown_place(vmap, scheme, numbering, from_map, book, where):
+    """(chapter, verse) of a target -> its place in the translation. A verse reference is in the
+    numbering its text declares (spec §5.3), words are in the base text's ('org'); `from_map` is
+    that numbering's verse_map."""
+    if numbering == scheme:
+        return where
+    if numbering != "org":                                 # first back to the base text's numbering
+        ref = f"{book} {where[0]}:{where[1]}"
+        base = next((k for k, v in from_map.items() if v == ref), None)
+        if base:
+            where = tuple(int(n) for n in base.split(" ")[1].split(":"))
+    return edition_place(vmap, book, *where)
+
+
 def base_chapters(vmap, book, chapter):
     """The chapters of the base text a chapter of the translation draws on (spec §16.5 rule 8)."""
     out = {chapter}
@@ -263,6 +277,12 @@ def main():
     aligned, message = alignment(a.iso, a.alignment, a.book, a.chapter, chapter_fingerprint(verses))
     vmap = verse_map(a.scheme)
     manifest, annotations = gilyon.chapter(a.collection, a.book, base_chapters(vmap, a.book, a.chapter), a.language)
+    texts = manifest.get("texts", {})
+    numberings = {}                                        # the numberings the collection's references use
+    for t in texts.values():
+        name = t.get("versification", "org")
+        if name not in numberings:
+            numberings[name] = vmap if name == a.scheme else verse_map(name)
 
     print(f"{a.book} {a.chapter} in {a.helloao}, with: {gilyon.title(manifest)}")
     print(f"Annotations: {manifest['license']}, {manifest.get('attribution', '')}")
@@ -279,7 +299,8 @@ def main():
             if where is None:
                 elsewhere.append(f"{how}: {wording}")
                 continue
-            c, v = edition_place(vmap, a.book, *where)
+            numbering = texts.get(target.get("text"), {}).get("versification", "org")
+            c, v = shown_place(vmap, a.scheme, numbering, numberings.get(numbering, {}), a.book, where)
             if c != a.chapter or (v is not None and v not in verses):
                 continue                                   # not in the chapter shown (spec §16.5 rule 10)
             label = ann.get("source", {}).get("noteId") or ann["motivation"]

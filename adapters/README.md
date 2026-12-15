@@ -15,6 +15,7 @@ the adapter is changed here, and an application takes the new version.
 |---|---|---|
 | [`js/aquifer.mjs`](js/aquifer.mjs) | The resources of [Bible Aquifer](https://github.com/BibleAquifer) that are ordered by Bible passage (study notes, translation notes), one JSON file per language and book | One annotation per note, at its verses, with the wording of each language asked for |
 | [`js/bcv.mjs`](js/bcv.mjs) | The bcv-commons datasets Hebrew Bible Speaker Layer, Greek New Testament Clause Layout (its speeches), Addressees, Entity mentions and Passage facts on Hugging Face: any book of the Bible | Speeches with their speakers, the hearers of speeches, the entity each word refers to, and facts about passages (voice, force, sections, forms, notes), on the Hebrew and Greek words |
+| [`js/helloao.mjs`](js/helloao.mjs) | The [Free Use Bible API](https://bible.helloao.org) of AO Lab: OpenBible.info's cross references, 24 commentaries, the STEPBible brief lexicons | Cross references and notes at their verses, and dictionary notes on lexemes |
 
 ## Use
 
@@ -161,10 +162,59 @@ node fetch_chapter.mjs GEN 3 bcv:addressees
 node fetch_chapter.mjs JHN 11 bcv:facts-cc-by
 ```
 
+## Free Use Bible API (HelloAO)
+
+```js
+import { load, lexicon } from './adapters/js/helloao.mjs';
+
+const refs = await load({ source: 'cross-references', book: 'JOS', chapters: [1], top: 10 });
+const notes = await load({ source: 'commentary:tyndale', book: 'JOS', chapters: [1] });
+const words = await lexicon({ lexemes: ['hbo:3068', 'grc:3056'] });
+words.annotations;                    // one per lexeme, on a Lexeme selector (specification §7.6)
+```
+
+| Source | Gives |
+|---|---|
+| `cross-references` | One annotation per verse, its references as `crossReference` links, the best first. `x-score` is OpenBible.info's balance of votes. References under `minScore` (default 1) are left out; `top` limits how many a verse gets. CC BY 4.0 |
+| `commentary:<id>` | One annotation per note, with its wording in the commentary's language. `COMMENTARIES` lists the 24: 23 are stated to be in the public domain, the Tyndale Open Study Notes (`tyndale`) are CC BY-SA 4.0 |
+| `lexicon()` | One dictionary note per lexeme, with the lemma and gloss of each sense. Not a collection: the notes are on words, not on places. CC BY 4.0 |
+
+The API has one file per chapter. Give `chapters` the ones you show; without
+it the whole book is fetched. A chapter the source has nothing on is named in
+`report.missing`. A note that starts in an earlier chapter and runs into the
+one shown is only found if that earlier chapter is fetched too. The API has
+no fixed revisions, so a reader always gets its current state.
+
+Verse references are in the English numbering, and the collections say so
+(`versification: "eng"`). A reader that shows Hebrew numbering has to convert
+them.
+
+What is left out, and why:
+
+- the commentaries `family` and `geneva`: no licence is stated for them;
+- chapter introductions, except in four commentaries: in several of the
+  others the introduction to a book's first chapter is text from the end of
+  another book;
+- the definitions of Hebrew words: STEPBible asks that Online Bible's
+  permission be gained before they are used. `hebrewDefinitions: true` gives
+  them to an application that has it;
+- lexemes whose number is not Strong's. MACULA numbers Hebrew prefixes,
+  suffixes and a few names in a way of its own (`hbo:0871a` is the
+  preposition "in", Strong's 871 the place Atharim). They are named in
+  `report.noEntry`.
+
+Try it (from `examples/code/js`):
+
+```
+node fetch_chapter.mjs RUT 1 helloao:commentary:tyndale
+node show_in_edition.mjs RUT 1 --collection helloao:cross-references
+```
+
 ## What an adapter must do
 
 - **Refuse what it does not know.** Input in another shape than the adapter
-  was written for raises an error (`AquiferFormatError`). It is not converted
+  was written for raises an error (`AquiferFormatError`,
+  `BcvFormatError`, `HelloaoFormatError`). It is not converted
   in part.
 - **Make identifiers from the publisher's own.** An annotation is named by
   the publisher's identifier of the note (`reference_id` in Aquifer, the
