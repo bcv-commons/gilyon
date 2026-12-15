@@ -55,8 +55,10 @@ export function overlaps(ref, book, chapters) {
 
 // ---------------------------------------------------------------- the catalogue (spec §16.4)
 
-/** The collections of a catalogue: all of them, or those readable in one language. */
-export async function catalogue(indexUrl = CATALOGUE, language = null) {
+/** The collections of a catalogue: all of them, or those readable in one language. With `member`
+ *  'adapted', the sources in other formats that an adapter reads: they have no manifest address;
+ *  adapted() below takes `${adapter.name}:${adapter.dataset}` for the adapters it has. */
+export async function catalogue(indexUrl = CATALOGUE, language = null, member = 'collections') {
   const index = await getJson(indexUrl);
   let slices;
   if (language) {
@@ -68,10 +70,10 @@ export async function catalogue(indexUrl = CATALOGUE, language = null) {
   const seen = new Set(), out = [];
   for (const path of slices) {
     const url = join(indexUrl, path);
-    for (const c of (await getJson(url)).collections) {
+    for (const c of (await getJson(url))[member] || []) {
       if (seen.has(c.id)) continue;
       seen.add(c.id);
-      out.push({ ...c, manifest: join(url, c.manifest) });   // absolute address
+      out.push(c.manifest ? { ...c, manifest: join(url, c.manifest) } : c);   // absolute address
     }
   }
   return out;

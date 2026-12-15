@@ -12,11 +12,21 @@
         "https://gilyon.org/collections/eng_tn/manifest.json",
         "https://gilyon.org/collections/eng_tsk/manifest.json",
         "https://gilyon.org/collections/acai/manifest.json",
-        "https://gilyon.org/collections/eng_bab/manifest.json",
-        "https://gilyon.org/collections/speakers/manifest.json",
-        "https://gilyon.org/collections/addressees/manifest.json",
-        "https://gilyon.org/collections/entity_mentions/manifest.json",
-        "https://gilyon.org/collections/passage_facts/manifest.json"
+        "https://gilyon.org/collections/eng_bab/manifest.json"
+      ] },
+    { "type": "adapted",
+      "adapter": "bcv",
+      "datasets": ["speakers", "addressees", "entities", "facts", "facts-cc-by"] },
+    { "type": "withdrawn",
+      "entries": [
+        { "manifest": "https://gilyon.org/collections/speakers/manifest.json",
+          "replacedBy": "https://gilyon.org/adapted/bcv/speakers" },
+        { "manifest": "https://gilyon.org/collections/addressees/manifest.json",
+          "replacedBy": "https://gilyon.org/adapted/bcv/addressees" },
+        { "manifest": "https://gilyon.org/collections/entity_mentions/manifest.json",
+          "replacedBy": "https://gilyon.org/adapted/bcv/entities" },
+        { "manifest": "https://gilyon.org/collections/passage_facts/manifest.json",
+          "replacedBy": "https://gilyon.org/adapted/bcv/facts" }
       ] }
   ]
 }

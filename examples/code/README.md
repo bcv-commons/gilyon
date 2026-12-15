@@ -153,6 +153,8 @@ words the content-word alignment does not cover. These renderings are in
 lower case (`gemeinde` in German). Three have no name: entities the book
 never names (open issues §27).
 
+The three Joshua collections this example reads by default are withdrawn from
+the catalogue and no longer updated; they are still served.
 `--bcv` reads the three bcv-commons datasets themselves from Hugging Face
 instead of the Joshua collections, for any book of the Hebrew Bible or the
 New Testament (`adapters/js/bcv.mjs`, JavaScript only; `--speakers

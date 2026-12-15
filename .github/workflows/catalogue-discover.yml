@@ -25,7 +25,8 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
-      - name: Read and check the publishers' manifests
+      # adapted sources are read by adapters/js (Node 20+, which the runner has)
+      - name: Read and check the publishers' manifests and adapted sources
         run: python tools/build_catalogue.py discover
       - name: Propose the new state
         env:

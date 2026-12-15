@@ -1,6 +1,6 @@
 # Roadmap: what is built, and what the design leaves room for
 
-The features planned around the format, with their state on 2026-12-12.
+The features planned around the format, with their state on 2026-12-15.
 "Accommodated" means the format or the catalogue already has the members a
 feature needs, so that adding it later changes no published file.
 
@@ -19,6 +19,7 @@ feature needs, so that adding it later changes no published file.
 | Validation in CI | `.github/workflows/validate.yml` |
 | Site with every file at its permanent address | `tools/build_site.py` |
 | Notes in another publisher's format, converted in the application | `adapters/js/aquifer.mjs` (Bible Aquifer), with tests; `adapters/README.md` |
+| Sources read through an adapter, listed in the catalogue | spec §16.4 (`adapted`); `registries/adapters.json`; source type `adapted`; `adapters/js/run_all.mjs` checks every book. Listed: five bcv-commons datasets, two Bible Aquifer resources, and the cross references and commentaries of the Free Use Bible API |
 | Word anchors for such notes, prepared ahead and joined by identifier | An anchor table: a collection with anchors only, each anchor with the digest of the wording it was made on. `tools/build_aquifer_anchors.py`; one table, `collections/anchors_aquifer_tn/` |
 
 The validation workflow runs on every push. The discovery
@@ -41,7 +42,7 @@ yet: no pull request to the catalogue has been made.
 | Hosting for publishers without a server | Storage, accounts and takedown handling | `hosting`: `republished` on a source |
 | Notes of a translation project exported as a collection | An exporter that turns notes anchored in a translation into original-language anchors through that project's alignment | `anchoring.status` `derived` with `method`; nothing of the translation is written |
 | An editor for translating and reviewing notes | An application over the body documents of one language | Body documents are small, one per chapter and language; a review changes one body and its `translation` record |
-| Adapted collections and anchor tables in the catalogue | A kind of entry that names the publisher's address, the adapter and its version, and the anchor table; checks that run the adapter | Nothing yet: an adapted collection has no manifest address to list |
+| Anchor tables in the catalogue | A member of an `adapted` entry that names the anchor table of the source | Entries of `adapted` |
 | Anchor tables for notes that quote a translation | An alignment of that translation, or a method that needs none | The table's form, and the adapter's join and stale check |
 | JSON-LD for body documents, manifests and catalogues | Context terms | The context covers annotation documents only |
 

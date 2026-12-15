@@ -5,17 +5,23 @@ People register publishers; everything else is derived (docs/catalogue.md).
 
   catalogue/config.json              id, title, admins (GitHub accounts)
   catalogue/publishers/<name>.json   one publisher: who answers for it, and
-                                     where its manifests are            [edited by people]
+                                     where its manifests are, or which
+                                     adapters read its data             [edited by people]
   catalogue/state/<name>.json        what was found at those addresses, and
                                      the result of the checks           [written by `discover`]
 
 Commands:
 
-  discover [--date D] [--only NAME] [--offline]
+  discover [--date D] [--only NAME] [--offline] [--full]
         Read every manifest a publisher names, check the collection or
         translation behind it (tools/validate.py), and write
         catalogue/state/<name>.json. Remote files are fetched into a cache
-        unless --offline is given.
+        unless --offline is given. For data read through an adapter, run the
+        adapter over every book (adapters/js/run_all.mjs, Node 20 or later;
+        the variable NODE names another program than `node`) and check each
+        collection it gives. Where neither the adapter nor the data has
+        changed since the last check, that check stands; --full repeats it
+        (do this after a change of the schema or the validator).
 
   build --out DIR        Write the published catalogue into DIR:
                            index.json              languages and publishers, with counts
@@ -38,6 +44,7 @@ Commands:
 Needs jsonschema (uv run --with jsonschema tools/build_catalogue.py ...).
 """
 import argparse
+import concurrent.futures
 import datetime
 import hashlib
 import json
@@ -45,6 +52,7 @@ import os
 import re
 import subprocess
 import sys
+import tempfile
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -69,6 +77,7 @@ PUBLISHER_SCHEMA = {
         "added": {"type": "string"},
         "status": {"enum": ["listed", "flagged", "withdrawn"]},
         "note": {"type": "string"},
+        "listedBy": {"enum": ["publisher", "operator"]},
         "maintainers": {
             "type": "array", "minItems": 1,
             "items": {"type": "object", "required": ["github"], "additionalProperties": False,
@@ -85,6 +94,19 @@ PUBLISHER_SCHEMA = {
                                 "hosting": {"enum": ["publisher", "republished"]},
                                 "manifests": {"type": "array", "items": {"type": "string", "minLength": 1},
                                               "uniqueItems": True}}},
+                # no longer offered: not read any more, the entry stays (spec §16.4 rule 3)
+                {"type": "object", "required": ["type", "entries"], "additionalProperties": False,
+                 "properties": {"type": {"const": "withdrawn"},
+                                "entries": {"type": "array", "minItems": 1, "items": {
+                                    "type": "object", "required": ["manifest"], "additionalProperties": False,
+                                    "properties": {"manifest": {"type": "string", "minLength": 1},
+                                                   "replacedBy": {"type": "string", "pattern": r"^[A-Za-z][A-Za-z0-9+.-]*:\S+$"}}}}}},
+                # data in another format, read through a registered adapter (spec §16.4)
+                {"type": "object", "required": ["type", "adapter", "datasets"], "additionalProperties": False,
+                 "properties": {"type": {"const": "adapted"},
+                                "adapter": {"enum": sorted(V.ADAPTERS)},
+                                "datasets": {"type": "array", "minItems": 1, "uniqueItems": True,
+                                             "items": {"type": "string", "pattern": r"^[A-Za-z0-9][A-Za-z0-9:_.-]*$"}}}},
                 # accommodated, not implemented: repositories of an owner that carry a topic
                 {"type": "object", "required": ["type", "owner"], "additionalProperties": False,
                  "properties": {"type": {"const": "github"},
@@ -134,7 +156,7 @@ def load(d):
     seen = {}
     for name, pub in publishers.items():
         for src in pub["sources"]:
-            for m in src.get("manifests", []):
+            for m in src.get("manifests", []) + [w["manifest"] for w in src.get("entries", [])] + [f"{src.get('adapter')}:{x}" for x in src.get("datasets", [])]:
                 if m in seen:
                     errors.append(f"publishers/{name}.json: {m} is also named by {seen[m]}")
                 seen[m] = name
@@ -315,6 +337,75 @@ def describe(ref, hosting, d, date, previous, mirror):
     return entry
 
 
+def check_manifest(path):
+    """In a process of its own: the errors of one converted collection."""
+    V.WARNINGS.clear()
+    return V.validate_manifest(Path(path))
+
+
+def describe_adapted(adapter, datasets, date, previous, cache, offline, full):
+    """The datasets of one `adapted` source -> entries of the state file."""
+    entries = []
+    with tempfile.TemporaryDirectory() as tmp:
+        cmd = [os.environ.get("NODE", "node"), str(ROOT / "adapters" / "js" / "run_all.mjs"), adapter,
+               ",".join(datasets), tmp, "--cache", str(Path(cache) / "adapted")] + (["--offline"] if offline else [])
+        if not full:                                         # what was found in order, and at which revisions
+            known = {}
+            for e in previous.values():
+                if e.get("adapter", {}).get("name") == adapter and e["checked"]["result"] == "ok" and "sources" in e:
+                    known[e["adapter"]["dataset"]] = {"version": e["adapter"].get("version"), "sources": e["sources"]}
+            (Path(tmp) / "known.json").write_text(json.dumps(known), encoding="utf-8")
+            cmd += ["--known", str(Path(tmp) / "known.json")]
+        try:
+            r = subprocess.run(cmd, stderr=subprocess.PIPE, text=True)
+        except OSError as exc:
+            raise SystemExit(f"adapters need Node 20 or later: {exc}")
+        if r.returncode:
+            raise SystemExit(f"adapter {adapter}: {r.stderr.strip()[-600:]}")
+        report = json.loads((Path(tmp) / "report.json").read_text(encoding="utf-8"))
+        for dataset in datasets:
+            got = report["datasets"][dataset]
+            iri = f"https://gilyon.org/adapted/{adapter}/{dataset}"
+            old = previous.get(iri, {})
+            if got.get("unchanged"):
+                entries.append(dict(old, checked=dict(old["checked"], date=date)))
+                continue
+            entry = {"id": iri, "adapter": {"name": adapter, "version": report["version"], "dataset": dataset}}
+            if got["failed"] or not got["books"]:             # what was last read stays, flagged
+                book, why = next(iter(got["failed"].items()), ("every book", "no annotations"))
+                reason = f"{book}: {why}"[:300]
+                if old:
+                    entry = dict(old)
+                    entry.pop("flag", None)
+                entry["checked"] = {"date": date, "result": "failed", "note": reason}
+                entries.append(flagged(entry, old, date, reason))
+                continue
+            entry["sources"] = got["sources"]
+            if got["folders"]:
+                entry["languages"], entry["folders"] = sorted(got["folders"]), got["folders"]
+            for k in ("title", "license", "attribution", "sourceLanguage", "books", "annotations", "level"):
+                if got.get(k) not in (None, []):
+                    entry[k] = got[k]
+            with concurrent.futures.ProcessPoolExecutor() as pool:
+                found = pool.map(check_manifest, [str(Path(tmp) / got["folder"] / b / "manifest.json") for b in got["books"]])
+                errors = [f"{book}: {e}" for book, errs in zip(got["books"], found) for e in errs]
+            print(f"   {adapter}:{dataset}: {got['annotations']} annotations, {len(errors)} error(s)", flush=True)
+            if "license" not in got:
+                errors.append("the licence is not the same for every book")
+            checked = {"date": date, "result": "failed" if errors else "ok",
+                       "checks": ["reachable"] + ([] if errors else ["valid"]) + (["cors"] if got["cors"] else [])}
+            entry["checked"] = checked
+            reason = errors[0][:300] if errors else None if got["cors"] else "a source does not allow cross-origin requests"
+            if reason:
+                checked["note"] = reason
+                entries.append(flagged(entry, old, date, reason))
+                continue
+            entry["status"] = "listed"
+            entry["added"] = old.get("added", date)
+            entries.append(entry)
+    return entries
+
+
 def flagged(entry, old, date, reason):
     entry["status"] = "flagged"
     entry["flag"] = {"since": old.get("flag", {}).get("since", date), "reason": reason}
@@ -322,35 +413,59 @@ def flagged(entry, old, date, reason):
     return entry
 
 
-def discover(d, date, only=None, offline=False, cache=None):
+def discover(d, date, only=None, offline=False, cache=None, full=False):
     d = Path(d)
     config, publishers, states, errors = load(d)
     if errors:
         print("\n".join(errors), file=sys.stderr)
         return 1
-    mirror = Mirror(cache or (ROOT / ".cache" / "catalogue"), offline=offline)
+    cache = Path(cache or (ROOT / ".cache" / "catalogue")).resolve()
+    mirror = Mirror(cache, offline=offline)
     V.FETCH = mirror.locate
     (d / "state").mkdir(exist_ok=True)
     for name, pub in publishers.items():
         if only and name != only:
             continue
         previous = {e["manifest"]: e for e in states.get(name, {}).get("entries", [])}
-        entries, notes = [], []
+        known = {e["id"]: e for e in states.get(name, {}).get("adapted", [])}
+        entries, adapted, notes = [], [], []
         for src in pub["sources"]:
+            if src["type"] == "adapted":
+                adapted += describe_adapted(src["adapter"], src["datasets"], date, known, cache, offline, full)
+                continue
+            if src["type"] == "withdrawn":
+                for w in src["entries"]:
+                    if w["manifest"] not in previous:
+                        notes.append(f"{w['manifest']} was never listed; nothing to withdraw")
+                        continue
+                    entry = dict(previous[w["manifest"]], status="withdrawn")
+                    entry.pop("flag", None)
+                    if "replacedBy" in w:
+                        entry["replacedBy"] = w["replacedBy"]
+                    entries.append(entry)
+                continue
             if src["type"] != "manifests":
                 notes.append(f"source of type {src['type']!r} is not implemented yet; nothing was read from it")
                 continue
             for ref in src["manifests"]:
                 entries.append(describe(ref, src.get("hosting", "publisher"), d, date, previous, mirror))
         state = {"publisher": name, "discovered": date, "entries": entries}
+        if adapted:
+            state["adapted"] = adapted
         if notes:
             state["notes"] = notes
         (d / "state" / f"{name}.json").write_bytes(dump(state))
-        ok = sum(e["status"] == "listed" for e in entries)
-        print(f"{name}: {len(entries)} manifest(s), {ok} listed, {len(entries) - ok} flagged")
+        n = {s: sum(e["status"] == s for e in entries) for s in ("listed", "flagged", "withdrawn")}
+        print(f"{name}: {len(entries)} manifest(s), {n['listed']} listed, {n['flagged']} flagged, {n['withdrawn']} withdrawn")
         for e in entries:
-            if e["status"] != "listed":
+            if e["status"] == "flagged":
                 print(f"   flagged {e['manifest']}: {e['flag']['reason'][:140]}")
+        if adapted:
+            ok = sum(e["status"] == "listed" for e in adapted)
+            print(f"{name}: {len(adapted)} adapted source(s), {ok} listed, {len(adapted) - ok} flagged")
+        for e in adapted:
+            if e["status"] != "listed":
+                print(f"   flagged {e['id']}: {e['flag']['reason'][:140]}")
     V.FETCH = None
     return 0
 
@@ -368,11 +483,23 @@ def build(d, out_dir):
     if errors:
         raise SystemExit("\n".join(errors))
     warnings = []
-    colls, trans, folders = {}, [], {}
+    colls, adapted, trans, folders = {}, {}, [], {}
     for name, pub in publishers.items():
         who = {"name": pub["name"], "type": "Organization"}
         if "id" in pub:
             who["id"] = pub["id"]
+        for e in states.get(name, {}).get("adapted", []):
+            if "license" not in e or "sources" not in e:
+                warnings.append(f"{name}: {e['id']} has never been read; not listed")
+                continue
+            e = dict(e, publisher=who, _pub=name)
+            if pub.get("status", "listed") == "withdrawn":
+                e["status"] = "withdrawn"
+            for tag, folder in e.pop("folders", {}).items():
+                if folders.setdefault(tag, folder) != folder:
+                    warnings.append(f"{name}: {e['id']} keeps {tag!r} in folder {folder!r}; "
+                                    f"the catalogue uses {folders[tag]!r}")
+            adapted[e["id"]] = e
         for e in states.get(name, {}).get("entries", []):
             if "id" not in e:
                 warnings.append(f"{name}: {e['manifest']} has never been read; not listed")
@@ -398,7 +525,7 @@ def build(d, out_dir):
         t["by"] = "publisher" if t["_pub"] == colls[t["of"]]["_pub"] else "third-party"
         by_coll.setdefault(t["of"], []).append(t)
     keys = {}
-    for cid in colls:
+    for cid in [*colls, *adapted]:
         k = key_of(cid)
         if k in keys:
             raise SystemExit(f"two collection ids share the key {k}: {keys[k]} and {cid}")
@@ -412,20 +539,23 @@ def build(d, out_dir):
 
     def public(e, here, with_translations=None):
         out = {k: v for k, v in e.items() if not k.startswith("_") and k != "of"}
-        out["manifest"] = manifest_from(e["manifest"], here)
+        if "manifest" in e:
+            out["manifest"] = manifest_from(e["manifest"], here)
         if with_translations:
             out["translations"] = [public(t, here) for t in sorted(with_translations, key=lambda t: t["id"])]
         return out
 
-    dates = [e["checked"]["date"][:10] for e in list(colls.values()) + trans if "checked" in e]
+    dates = [e["checked"]["date"][:10] for e in [*colls.values(), *adapted.values(), *trans] if "checked" in e]
     head = {"gilyon": "0.1"}
     modified = max(dates) if dates else None
 
-    def catalogue(cid, slice_by, value, items):
+    def catalogue(cid, slice_by, value, items, sources=()):
         cat = dict(head, id=cid, slice={"by": slice_by, "value": value})
         if modified:
             cat["modified"] = modified
         cat["collections"] = items
+        if sources:
+            cat["adapted"] = [public(e, None) for e in sources]
         return dump(cat)
 
     base_id = config["id"].rsplit("/", 1)[0]
@@ -433,10 +563,11 @@ def build(d, out_dir):
     # one collection with all its translations
     for k, cid in sorted(keys.items()):
         out[f"c/{k}.json"] = catalogue(f"{base_id}/c/{k}.json", "collection", cid,
-                                       [public(colls[cid], out_dir / "c", by_coll.get(cid))])
+                                       [public(colls[cid], out_dir / "c", by_coll.get(cid))] if cid in colls else [],
+                                       [adapted[cid]] if cid in adapted else [])
     # languages
     lang_index = {}
-    tags = sorted({t for e in list(colls.values()) + trans for t in e.get("languages", [])})
+    tags = sorted({t for e in [*colls.values(), *adapted.values(), *trans] for t in e.get("languages", [])})
     for tag in tags:
         folder = folders.get(tag, tag.lower())
         items = []
@@ -446,8 +577,10 @@ def build(d, out_dir):
             if tag in colls[cid].get("languages", []) or ts:
                 items.append(public(colls[cid], out_dir / "lang", ts))
                 n_trans += len(ts)
-        out[f"lang/{folder}.json"] = catalogue(f"{base_id}/lang/{folder}.json", "language", tag, items)
-        lang_index[tag] = {"path": f"lang/{folder}.json", "collections": len(items), "translations": n_trans}
+        sources = [e for _, e in sorted(adapted.items()) if tag in e.get("languages", [])]
+        out[f"lang/{folder}.json"] = catalogue(f"{base_id}/lang/{folder}.json", "language", tag, items, sources)
+        lang_index[tag] = {"path": f"lang/{folder}.json", "collections": len(items),
+                           **({"adapted": len(sources)} if sources else {}), "translations": n_trans}
     # publishers
     pub_index = []
     for name, pub in sorted(publishers.items()):
@@ -458,11 +591,13 @@ def build(d, out_dir):
             if own or ts:
                 items.append(public(colls[cid], out_dir / "publisher", ts))
             n_trans += sum(t["_pub"] == name for t in by_coll.get(cid, []))
-        out[f"publisher/{name}.json"] = catalogue(f"{base_id}/publisher/{name}.json", "publisher", pub["name"], items)
+        sources = [e for _, e in sorted(adapted.items()) if e["_pub"] == name]
+        out[f"publisher/{name}.json"] = catalogue(f"{base_id}/publisher/{name}.json", "publisher", pub["name"],
+                                                  items, sources)
         row = {"name": pub["name"], "path": f"publisher/{name}.json",
-               "collections": len(items), "translations": n_trans,
+               "collections": len(items), **({"adapted": len(sources)} if sources else {}), "translations": n_trans,
                "maintainers": pub["maintainers"], "status": pub.get("status", "listed")}
-        for k in ("id", "added"):
+        for k in ("id", "added", "listedBy"):
             if k in pub:
                 row[k] = pub[k]
         pub_index.append(row)
@@ -471,7 +606,8 @@ def build(d, out_dir):
         index["title"] = config["title"]
     if modified:
         index["modified"] = modified
-    index["counts"] = {"collections": len(colls), "translations": sum(len(v) for v in by_coll.values()),
+    index["counts"] = {"collections": len(colls), **({"adapted": len(adapted)} if adapted else {}),
+                       "translations": sum(len(v) for v in by_coll.values()),
                        "publishers": len(publishers), "languages": len(tags)}
     index["collectionPath"] = "c/{key}.json"
     index["languages"] = lang_index
@@ -586,6 +722,7 @@ def main():
     ap.add_argument("--date", default=datetime.date.today().isoformat())
     ap.add_argument("--only")
     ap.add_argument("--offline", action="store_true")
+    ap.add_argument("--full", action="store_true")
     ap.add_argument("--cache")
     ap.add_argument("--author")
     ap.add_argument("--base")
@@ -594,7 +731,7 @@ def main():
     d = (ROOT / a.dir) if not Path(a.dir).is_absolute() else Path(a.dir)
 
     if a.command == "discover":
-        return discover(d, a.date, a.only, a.offline, a.cache)
+        return discover(d, a.date, a.only, a.offline, a.cache, a.full)
     if a.command == "owner-check":
         if not (a.author and a.base):
             ap.error("owner-check needs --author and --base")

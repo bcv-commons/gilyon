@@ -1,6 +1,6 @@
 {
   "publisher": "bcv-commons",
-  "discovered": "2026-12-12",
+  "discovered": "2026-12-15",
   "entries": [
     {
       "manifest": "https://gilyon.org/collections/swe_svk/manifest.json",
@@ -33,7 +33,7 @@
       "level": 1,
       "hosting": "publisher",
       "checked": {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "result": "ok",
         "manifestSha256": "622d663e209b594f75c78f32377f122f2f92af6661753e2eadd65209d6d6e248",
         "checks": [
@@ -72,7 +72,7 @@
       "level": 1,
       "hosting": "publisher",
       "checked": {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "result": "ok",
         "manifestSha256": "60ccde56bf8184a919e4e11bfce4ca257d5c26b3f2d25f9fb4392d5218a5cfa4",
         "checks": [
@@ -110,7 +110,7 @@
       "level": 1,
       "hosting": "publisher",
       "checked": {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "result": "ok",
         "manifestSha256": "b9515b56afa04cd10b5039923f0c713dfa6715c311e462fb9dd718882fd26fd8",
         "checks": [
@@ -143,7 +143,7 @@
       "level": 1,
       "hosting": "publisher",
       "checked": {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "result": "ok",
         "manifestSha256": "1ef68dff29c05edcf23f91d327badefc6df3176df20850d7ad711acdd41c33d3",
         "checks": [
@@ -178,7 +178,7 @@
       "level": 1,
       "hosting": "publisher",
       "checked": {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "result": "ok",
         "manifestSha256": "3b291a34470f2f6f447cf28be234d3dffc1169230de64e475a292c29d69b03fa",
         "checks": [
@@ -211,7 +211,7 @@
       "level": 1,
       "hosting": "publisher",
       "checked": {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "result": "ok",
         "manifestSha256": "532858a18a05b8d8cf2c169f8d98801f493e4598dd5cdd0c2ebe788ffcc65bfa",
         "checks": [
@@ -221,8 +221,9 @@
           "cors"
         ]
       },
-      "status": "listed",
-      "added": "2026-12-12"
+      "status": "withdrawn",
+      "added": "2026-12-12",
+      "replacedBy": "https://gilyon.org/adapted/bcv/speakers"
     },
     {
       "manifest": "https://gilyon.org/collections/addressees/manifest.json",
@@ -241,7 +242,7 @@
       "level": 1,
       "hosting": "publisher",
       "checked": {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "result": "ok",
         "manifestSha256": "f33494569c66d6c9c413a276411ee2c8831eeb80f9d442e02ffaf13b89a1e517",
         "checks": [
@@ -251,8 +252,9 @@
           "cors"
         ]
       },
-      "status": "listed",
-      "added": "2026-12-12"
+      "status": "withdrawn",
+      "added": "2026-12-12",
+      "replacedBy": "https://gilyon.org/adapted/bcv/addressees"
     },
     {
       "manifest": "https://gilyon.org/collections/entity_mentions/manifest.json",
@@ -271,7 +273,7 @@
       "level": 1,
       "hosting": "publisher",
       "checked": {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "result": "ok",
         "manifestSha256": "13a39cb128af3f324b9dce67f57992624e0eba14bad9f74a5ea813fdce348615",
         "checks": [
@@ -281,8 +283,9 @@
           "cors"
         ]
       },
-      "status": "listed",
-      "added": "2026-12-12"
+      "status": "withdrawn",
+      "added": "2026-12-12",
+      "replacedBy": "https://gilyon.org/adapted/bcv/entities"
     },
     {
       "manifest": "https://gilyon.org/collections/passage_facts/manifest.json",
@@ -301,7 +304,7 @@
       "level": 2,
       "hosting": "publisher",
       "checked": {
-        "date": "2026-12-12",
+        "date": "2026-12-15",
         "result": "ok",
         "manifestSha256": "141eb53575487da241d60a5e545437039cec55f54b15dddd67e8db5a683b46cc",
         "checks": [
@@ -311,8 +314,503 @@
           "cors"
         ]
       },
+      "status": "withdrawn",
+      "added": "2026-12-12",
+      "replacedBy": "https://gilyon.org/adapted/bcv/facts"
+    }
+  ],
+  "adapted": [
+    {
+      "id": "https://gilyon.org/adapted/bcv/speakers",
+      "adapter": {
+        "name": "bcv",
+        "version": "0.6",
+        "dataset": "speakers"
+      },
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/addressees",
+          "revision": "71f62a8ecd02a76fc86cfc2e1d072cdde3fe65c0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/entity-mentions",
+          "revision": "f4974c5e42f4733c98b71c9eed7ad9ea9106313e"
+        },
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/greek-nt-clause-layout",
+          "revision": "e05cfea6cf3f630b0ea5f5d6f39ec0babf74263b"
+        },
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer",
+          "revision": "f14ed2523dc09bedeb4324ba3423caf7dd52d8f1"
+        }
+      ],
+      "title": "Speakers and quotations",
+      "license": "CC-BY-4.0",
+      "books": [
+        "GEN",
+        "EXO",
+        "LEV",
+        "NUM",
+        "DEU",
+        "JOS",
+        "JDG",
+        "RUT",
+        "1SA",
+        "2SA",
+        "1KI",
+        "2KI",
+        "1CH",
+        "2CH",
+        "EZR",
+        "NEH",
+        "EST",
+        "JOB",
+        "PSA",
+        "PRO",
+        "ECC",
+        "SNG",
+        "ISA",
+        "JER",
+        "LAM",
+        "EZK",
+        "DAN",
+        "HOS",
+        "JOL",
+        "AMO",
+        "OBA",
+        "JON",
+        "MIC",
+        "NAM",
+        "HAB",
+        "ZEP",
+        "HAG",
+        "ZEC",
+        "MAL",
+        "MAT",
+        "MRK",
+        "LUK",
+        "JHN",
+        "ACT",
+        "ROM",
+        "1CO",
+        "2CO",
+        "GAL",
+        "EPH",
+        "COL",
+        "1TH",
+        "1TI",
+        "2TI",
+        "TIT",
+        "HEB",
+        "JAS",
+        "1PE",
+        "2PE",
+        "1JN",
+        "JUD",
+        "REV"
+      ],
+      "annotations": 7293,
+      "level": 1,
+      "checked": {
+        "date": "2026-12-15",
+        "result": "ok",
+        "checks": [
+          "reachable",
+          "valid",
+          "cors"
+        ]
+      },
       "status": "listed",
-      "added": "2026-12-12"
+      "added": "2026-12-15"
+    },
+    {
+      "id": "https://gilyon.org/adapted/bcv/addressees",
+      "adapter": {
+        "name": "bcv",
+        "version": "0.6",
+        "dataset": "addressees"
+      },
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/addressees",
+          "revision": "71f62a8ecd02a76fc86cfc2e1d072cdde3fe65c0"
+        },
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/entity-mentions",
+          "revision": "f4974c5e42f4733c98b71c9eed7ad9ea9106313e"
+        },
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/greek-nt-clause-layout",
+          "revision": "e05cfea6cf3f630b0ea5f5d6f39ec0babf74263b"
+        },
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer",
+          "revision": "f14ed2523dc09bedeb4324ba3423caf7dd52d8f1"
+        }
+      ],
+      "title": "Addressees of the speeches",
+      "license": "CC-BY-SA-4.0",
+      "books": [
+        "GEN",
+        "EXO",
+        "LEV",
+        "NUM",
+        "DEU",
+        "JOS",
+        "JDG",
+        "RUT",
+        "1SA",
+        "2SA",
+        "1KI",
+        "2KI",
+        "1CH",
+        "2CH",
+        "EZR",
+        "NEH",
+        "EST",
+        "JOB",
+        "PSA",
+        "PRO",
+        "ECC",
+        "SNG",
+        "ISA",
+        "JER",
+        "LAM",
+        "EZK",
+        "DAN",
+        "HOS",
+        "JOL",
+        "AMO",
+        "OBA",
+        "JON",
+        "MIC",
+        "HAB",
+        "ZEP",
+        "HAG",
+        "ZEC",
+        "MAL",
+        "MAT",
+        "MRK",
+        "LUK",
+        "JHN",
+        "ACT",
+        "ROM",
+        "1CO",
+        "2CO",
+        "GAL",
+        "COL",
+        "2TI",
+        "HEB",
+        "JAS",
+        "JUD",
+        "REV"
+      ],
+      "annotations": 3930,
+      "level": 1,
+      "checked": {
+        "date": "2026-12-15",
+        "result": "ok",
+        "checks": [
+          "reachable",
+          "valid",
+          "cors"
+        ]
+      },
+      "status": "listed",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "https://gilyon.org/adapted/bcv/entities",
+      "adapter": {
+        "name": "bcv",
+        "version": "0.6",
+        "dataset": "entities"
+      },
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/entity-mentions",
+          "revision": "f4974c5e42f4733c98b71c9eed7ad9ea9106313e"
+        }
+      ],
+      "title": "Entity mentions",
+      "license": "CC-BY-SA-4.0",
+      "attribution": "Entity Mentions, bcv-commons, CC BY-SA 4.0, https://huggingface.co/datasets/bcv-commons/entity-mentions. Built from ACAI Biblical Entity Data, © Mission Mutual / BiblioNexus, CC BY-SA 4.0, github.com/BibleAquifer/ACAI, and MACULA Hebrew and Greek (Clear Bible / Biblica, CC BY 4.0). Converted to Gilyon where it is read, by the bcv-commons adapter 0.6; changes are listed in the description.",
+      "books": [
+        "GEN",
+        "EXO",
+        "LEV",
+        "NUM",
+        "DEU",
+        "JOS",
+        "JDG",
+        "RUT",
+        "1SA",
+        "2SA",
+        "1KI",
+        "2KI",
+        "1CH",
+        "2CH",
+        "EZR",
+        "NEH",
+        "EST",
+        "JOB",
+        "PSA",
+        "PRO",
+        "ECC",
+        "SNG",
+        "ISA",
+        "JER",
+        "LAM",
+        "EZK",
+        "DAN",
+        "HOS",
+        "JOL",
+        "AMO",
+        "OBA",
+        "JON",
+        "MIC",
+        "NAM",
+        "HAB",
+        "ZEP",
+        "HAG",
+        "ZEC",
+        "MAL",
+        "MAT",
+        "MRK",
+        "LUK",
+        "JHN",
+        "ACT",
+        "ROM",
+        "1CO",
+        "2CO",
+        "GAL",
+        "EPH",
+        "PHP",
+        "COL",
+        "1TH",
+        "2TH",
+        "1TI",
+        "2TI",
+        "TIT",
+        "PHM",
+        "HEB",
+        "JAS",
+        "1PE",
+        "2PE",
+        "1JN",
+        "2JN",
+        "3JN",
+        "JUD",
+        "REV"
+      ],
+      "annotations": 138433,
+      "level": 1,
+      "checked": {
+        "date": "2026-12-15",
+        "result": "ok",
+        "checks": [
+          "reachable",
+          "valid",
+          "cors"
+        ]
+      },
+      "status": "listed",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "https://gilyon.org/adapted/bcv/facts",
+      "adapter": {
+        "name": "bcv",
+        "version": "0.6",
+        "dataset": "facts"
+      },
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/passage-facts",
+          "revision": "bbc6f5a8d96e1c329ac50b9654db20f250fc8a43"
+        }
+      ],
+      "title": "Passage facts",
+      "license": "CC-BY-SA-4.0",
+      "books": [
+        "GEN",
+        "EXO",
+        "LEV",
+        "NUM",
+        "DEU",
+        "JOS",
+        "JDG",
+        "RUT",
+        "1SA",
+        "2SA",
+        "1KI",
+        "2KI",
+        "1CH",
+        "2CH",
+        "EZR",
+        "NEH",
+        "EST",
+        "JOB",
+        "PSA",
+        "PRO",
+        "ECC",
+        "SNG",
+        "ISA",
+        "JER",
+        "LAM",
+        "EZK",
+        "DAN",
+        "HOS",
+        "JOL",
+        "AMO",
+        "OBA",
+        "JON",
+        "MIC",
+        "NAM",
+        "HAB",
+        "ZEP",
+        "HAG",
+        "ZEC",
+        "MAL",
+        "MAT",
+        "MRK",
+        "LUK",
+        "JHN",
+        "ACT",
+        "ROM",
+        "1CO",
+        "2CO",
+        "GAL",
+        "EPH",
+        "PHP",
+        "COL",
+        "1TH",
+        "2TH",
+        "1TI",
+        "2TI",
+        "TIT",
+        "PHM",
+        "HEB",
+        "JAS",
+        "1PE",
+        "2PE",
+        "1JN",
+        "2JN",
+        "3JN",
+        "JUD",
+        "REV"
+      ],
+      "annotations": 64019,
+      "level": 2,
+      "checked": {
+        "date": "2026-12-15",
+        "result": "ok",
+        "checks": [
+          "reachable",
+          "valid",
+          "cors"
+        ]
+      },
+      "status": "listed",
+      "added": "2026-12-15"
+    },
+    {
+      "id": "https://gilyon.org/adapted/bcv/facts-cc-by",
+      "adapter": {
+        "name": "bcv",
+        "version": "0.6",
+        "dataset": "facts-cc-by"
+      },
+      "sources": [
+        {
+          "url": "https://huggingface.co/datasets/bcv-commons/passage-facts",
+          "revision": "bbc6f5a8d96e1c329ac50b9654db20f250fc8a43"
+        }
+      ],
+      "title": "Passage facts (CC BY)",
+      "license": "CC-BY-4.0",
+      "books": [
+        "GEN",
+        "EXO",
+        "LEV",
+        "NUM",
+        "DEU",
+        "JOS",
+        "JDG",
+        "RUT",
+        "1SA",
+        "2SA",
+        "1KI",
+        "2KI",
+        "1CH",
+        "2CH",
+        "EZR",
+        "NEH",
+        "EST",
+        "JOB",
+        "PSA",
+        "PRO",
+        "ECC",
+        "SNG",
+        "ISA",
+        "JER",
+        "LAM",
+        "EZK",
+        "DAN",
+        "HOS",
+        "JOL",
+        "AMO",
+        "OBA",
+        "JON",
+        "MIC",
+        "NAM",
+        "HAB",
+        "ZEP",
+        "HAG",
+        "ZEC",
+        "MAL",
+        "MAT",
+        "MRK",
+        "LUK",
+        "JHN",
+        "ACT",
+        "ROM",
+        "1CO",
+        "2CO",
+        "GAL",
+        "EPH",
+        "PHP",
+        "COL",
+        "1TH",
+        "2TH",
+        "1TI",
+        "2TI",
+        "TIT",
+        "PHM",
+        "HEB",
+        "JAS",
+        "1PE",
+        "2PE",
+        "1JN",
+        "2JN",
+        "3JN",
+        "JUD",
+        "REV"
+      ],
+      "annotations": 39842,
+      "level": 2,
+      "checked": {
+        "date": "2026-12-15",
+        "result": "ok",
+        "checks": [
+          "reachable",
+          "valid",
+          "cors"
+        ]
+      },
+      "status": "listed",
+      "added": "2026-12-15"
     }
   ]
 }

@@ -1,0 +1,39 @@
+{
+  "registry": "adapters",
+  "gilyon": "0.1",
+  "entries": [
+    {
+      "name": "bcv",
+      "title": "bcv-commons datasets on Hugging Face",
+      "version": "0.6",
+      "source": "adapters/js/bcv.mjs",
+      "module": "https://gilyon.org/adapters/js/bcv.mjs",
+      "sha256": "dfa551bb4a276abe95acd9f938ed43b4ee98e7a6ad778b17e7a3fe101d028680",
+      "argument": "dataset",
+      "documentation": "https://github.com/bcv-commons/gilyon/tree/main/adapters",
+      "notes": "Speakers, hearers, entity mentions and passage facts of the Hebrew Bible and the Greek New Testament. Values: speakers, addressees, entities, facts, facts-cc-by."
+    },
+    {
+      "name": "aquifer",
+      "title": "Bible Aquifer resources ordered by Bible passage",
+      "version": "0.1",
+      "source": "adapters/js/aquifer.mjs",
+      "module": "https://gilyon.org/adapters/js/aquifer.mjs",
+      "sha256": "4707765b6113a3fc731ad49c4dd8ef75e97313ba3849695d4ad4c5a3999a2395",
+      "argument": "resource",
+      "documentation": "https://github.com/bcv-commons/gilyon/tree/main/adapters",
+      "notes": "Values: the names in the RESOURCES table of the module, for example AquiferOpenStudyNotes."
+    },
+    {
+      "name": "helloao",
+      "title": "Free Use Bible API (bible.helloao.org): cross references and commentaries",
+      "version": "0.1",
+      "source": "adapters/js/helloao.mjs",
+      "module": "https://gilyon.org/adapters/js/helloao.mjs",
+      "sha256": "9d232931cbd7ece4b8c1d74d56bbd4a5fd0301816ac7d89f3ba8752c374b8621",
+      "argument": "source",
+      "documentation": "https://github.com/bcv-commons/gilyon/tree/main/adapters",
+      "notes": "Values: cross-references, and commentary: with an id of the COMMENTARIES table of the module, for example commentary:tyndale."
+    }
+  ]
+}

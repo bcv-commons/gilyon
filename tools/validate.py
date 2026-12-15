@@ -34,6 +34,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SCHEMA = json.loads((ROOT / "schema" / "gilyon-0.1.schema.json").read_text(encoding="utf-8"))
 MANIFEST_SCHEMA = json.loads(
     (ROOT / "schema" / "gilyon-manifest-0.1.schema.json").read_text(encoding="utf-8"))
+ADAPTERS = {e["name"] for e in json.loads(
+    (ROOT / "registries" / "adapters.json").read_text(encoding="utf-8"))["entries"]}
 CATALOGUE_SCHEMA = json.loads(
     (ROOT / "schema" / "gilyon-catalogue-0.1.schema.json").read_text(encoding="utf-8"))
 BODIES_SCHEMA = json.loads(
@@ -735,6 +737,12 @@ def validate_catalogue(path):
         if m and m != hashlib.sha256(f.read_bytes()).hexdigest():
             WARNINGS.append(f"{ref}: changed since it was last checked")
 
+    for i, a in enumerate(cat.get("adapted", [])):         # nothing to fetch: the adapter gives the collections
+        if a["id"] in seen:
+            errors.append(f"adapted[{i}]: id listed twice")
+        seen.add(a["id"])
+        if a["adapter"]["name"] not in ADAPTERS:
+            errors.append(f"adapted[{i}]: {a['adapter']['name']!r} is not a registered adapter")
     for i, c in enumerate(cat.get("collections", [])):
         listed(c, f"collections[{i}]")
         for j, t in enumerate(c.get("translations", [])):
@@ -754,9 +762,11 @@ def validate_catalogue(path):
             errs = validate_catalogue(f)
             WARNINGS[:] = saved + [w for w in WARNINGS[len(saved):] if w not in saved]
             errors.extend(f"{where}: {v['path']}: {e}" for e in errs)
-            n = len(json.loads(f.read_text(encoding="utf-8")).get("collections", []))
-            if not errs and "collections" in v and v["collections"] != n:
-                errors.append(f"{where}: states {v['collections']} collections, the slice has {n}")
+            part = json.loads(f.read_text(encoding="utf-8"))
+            for member in ("collections", "adapted"):
+                n = len(part.get(member, []))
+                if not errs and member in v and v[member] != n:
+                    errors.append(f"{where}: states {v[member]} {member}, the slice has {n}")
     return errors
 
 

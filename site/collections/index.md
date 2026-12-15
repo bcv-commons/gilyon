@@ -2,7 +2,9 @@
 
 The catalogue of annotation collections published in Gilyon.
 
-It has nine entries so far, all hosted on this site and all on the book of Joshua:
+## Published in Gilyon
+
+Five collections so far, all hosted on this site and all on the book of Joshua:
 
 | Collection | Content | Licence |
 |---|---|---|
@@ -11,10 +13,32 @@ It has nine entries so far, all hosted on this site and all on the book of Joshu
 | [Treasury of Scripture Knowledge on Joshua](eng_tsk/manifest.json) | 1,468 annotations with 5,181 cross references, and the notes that go with them, in English. The Treasury hangs each group of references on a few words of the King James Version; 1,156 of those 1,240 groups are anchored to the Hebrew words these render, found by software through a word alignment and not reviewed. 806 of them were confirmed by a second method. | CC BY 4.0. The Treasury (about 1830) is in the public domain; the anchors rest on [part-alignments](https://huggingface.co/datasets/bcv-commons/part-alignments) and MACULA Hebrew |
 | [ACAI: people, places and other entities in Joshua](acai/manifest.json) | 3,292 places in the Hebrew text where one of 552 people, places, groups, deities, animals, plants or objects is named, referred to, the subject of a verb, or speaking. Taken over from the ACAI data, which already uses the same word identifiers. No wording: each annotation names its entity. | CC BY-SA 4.0, [ACAI Biblical Entity Data](https://github.com/BibleAquifer/ACAI), copyright 2025 Mission Mutual |
 | [Berean Annotated Bible: annotations on Joshua](eng_bab/manifest.json) | 1,827 short annotations, in English: the meanings of names ("Rahab: wide"), the Hebrew word behind a rendering, literal and alternative renderings, other manuscript readings, measurements and cross references. The source writes them into the text of the Berean Standard Bible; here each is anchored to the Hebrew words rendered by the word it follows, 1,803 of them through the publisher's own interlinear tables. Not reviewed. | CC BY 4.0. The [Berean Annotated Bible](https://annotatedbible.com) is dedicated to the public domain; the anchors rest on MACULA Hebrew and bcv-commons alignment data |
-| [Speakers and quotations in Joshua](speakers/manifest.json) | 122 speeches, each on the Hebrew words from its first to its last, with the speaker: 96 in the narrative and 26 inside another speech. The speaker is named by the words of the text that name them and by an identifier that is the same wherever they speak. Taken over from the Hebrew Bible Speaker Layer, which starts from the quotation marks of English translations and corrects them on the Hebrew; not confirmed by a person. No wording. | CC BY 4.0, [Hebrew Bible Speaker Layer](https://huggingface.co/datasets/bcv-commons/hebrew-speaker-layer), bcv-commons; it builds on MACULA Quotation and Speaker Data, Clear Bible |
-| [Addressees of the speeches in Joshua](addressees/manifest.json) | Who 91 of those speeches are said to: the word that names the hearer, the hearer and the speaker as entities, the hearer's number, and for some the relation of speaker to hearer (God to a person, a person to a group). Found by rules from the Hebrew; nothing was checked by hand. No wording. | CC BY-SA 4.0, [Addressees](https://huggingface.co/datasets/bcv-commons/addressees), bcv-commons; it builds on ACAI and MACULA Hebrew |
-| [Entity mentions in Joshua](entity_mentions/manifest.json) | 3,631 words with the person, place, group or thing each refers to: names and nouns as in the ACAI collection above, and 551 pronouns, suffixes and implied subjects of verbs that ACAI does not link, found by following the references MACULA gives. 524 entities, 483 of them also with their ACAI identifier and English label. No wording. | CC BY-SA 4.0, [Entity Mentions](https://huggingface.co/datasets/bcv-commons/entity-mentions), bcv-commons; it builds on ACAI and MACULA Hebrew |
-| [Passage facts in Joshua](passage_facts/manifest.json) | 955 facts, each on its Hebrew words: the narrator's stretches, the verb that introduces each speech and its meaning domain, commands, prohibitions and questions by their grammar, the paragraph marks of the Masoretic text, lines that come back, and the places where a Translation Note speaks of speech, address or poetry. Each fact is a code of the source; an English table of the codes is linked in the description. No wording. | CC BY-SA 4.0 as a whole; 632 facts are CC BY 4.0 and say so. [Passage Facts](https://huggingface.co/datasets/bcv-commons/passage-facts), bcv-commons, with the sources named in the manifest |
+
+## Read from where they are published
+
+These sources are not published in Gilyon. An application reads them where
+their publishers keep them, through an
+[adapter](https://github.com/bcv-commons/gilyon/tree/main/adapters). They are
+not limited to Joshua:
+
+| Source | Content | Licence |
+|---|---|---|
+| Speakers and quotations (`bcv:speakers`) | 7,293 speeches in 61 books, with their speakers | CC BY 4.0, bcv-commons |
+| Addressees of the speeches (`bcv:addressees`) | Who 3,930 of them are said to | CC BY-SA 4.0, bcv-commons |
+| Entity mentions (`bcv:entities`) | 138,433 words with the person, place, group or thing each refers to | CC BY-SA 4.0, bcv-commons |
+| Passage facts (`bcv:facts`) | 64,019 facts about passages: narrator, introducing verbs, commands and questions, sections | CC BY-SA 4.0, bcv-commons |
+| Passage facts, CC BY only (`bcv:facts-cc-by`) | The 39,842 of them whose sources are not share-alike | CC BY 4.0, bcv-commons |
+| Aquifer Open Study Notes (`aquifer:AquiferOpenStudyNotes`) | 16,923 study notes in English, and all or part of them in nine other languages | CC BY-SA 4.0, Mission Mutual; an adaptation of the Tyndale Open Study Notes |
+| unfoldingWord Translation Notes (`aquifer:UWTranslationNotes`) | 94,186 notes for translators on 62 books in English, and part of them in nine other languages | CC BY-SA 4.0, unfoldingWord; as published by [Bible Aquifer](https://github.com/BibleAquifer) |
+| Cross references (`helloao:cross-references`) | The cross references of 29,321 verses, each with its score by votes | CC BY 4.0, [OpenBible.info](https://www.openbible.info/labs/cross-references/); served by the [Free Use Bible API](https://bible.helloao.org) |
+| 24 commentaries (`helloao:commentary:…`) | 215,033 notes: 21 commentaries in English, two in German, one in Dutch; some on the whole Bible, some on a few books | Public domain; the Tyndale notes CC BY-SA 4.0, Tyndale House Publishers. Served by the Free Use Bible API |
+
+Bible Aquifer and AO Lab, which runs the Free Use Bible API, did not ask to be
+listed; we listed their openly licensed data.
+
+Four collections of bcv-commons data on Joshua (speakers, addressees, entity
+mentions, passage facts) are withdrawn: the first four sources above replace
+them. Their files are still served.
 
 The catalogue points to collections where their publishers host them, and to
 translations of them published by others. The catalogue itself holds no annotations and

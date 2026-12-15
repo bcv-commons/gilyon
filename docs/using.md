@@ -8,7 +8,8 @@ To write Gilyon documents, read the [guide](guide.md) instead.
 
 ## What there is
 
-Nine collections, all on the book of Joshua, listed with their content and
+Five collections, all on the book of Joshua, and sources for the whole Bible
+that are read through an adapter (below), listed with their content and
 licence on the [collections page](../site/collections/index.md):
 
 | Collection | Manifest | Wording | Anchors |
@@ -18,10 +19,6 @@ licence on the [collections page](../site/collections/index.md):
 | Treasury of Scripture Knowledge | `https://gilyon.org/collections/eng_tsk/manifest.json` | English, and cross references | 1,468, derived by software |
 | ACAI entities | `https://gilyon.org/collections/acai/manifest.json` | none: each names an entity | 3,292, by the source itself |
 | Berean Annotated Bible | `https://gilyon.org/collections/eng_bab/manifest.json` | English | 1,827, derived by software |
-| Speakers and quotations | `https://gilyon.org/collections/speakers/manifest.json` | none: each names its speaker | 122 speeches, by the source itself, derived there |
-| Addressees | `https://gilyon.org/collections/addressees/manifest.json` | none: each names the hearer | 91 speeches, as above |
-| Entity mentions | `https://gilyon.org/collections/entity_mentions/manifest.json` | none: each names an entity | 3,631 words, by the source itself |
-| Passage facts | `https://gilyon.org/collections/passage_facts/manifest.json` | none: each is a code of the source | 955, by the source itself |
 
 Every file is plain JSON over HTTPS and can be fetched from a browser on any
 site.
@@ -114,24 +111,23 @@ files and the catalogue.
 - **Licences differ.** Each manifest states its own, and the application has
   to show the `attribution`. The Swedish notes are CC BY-NC-ND 4.0, so no
   commercial use and no changed versions. Translation Notes and ACAI are CC
-  BY-SA 4.0, and so are the addressees, the entity mentions and the passage
-  facts; the others are CC BY 4.0.
+  BY-SA 4.0; the others are CC BY 4.0.
 - **The Swedish wording is a trial.** It is published for Joshua by
   permission of the rights holder and may be withdrawn, with its Danish,
   German, Indonesian and English translations. The anchors would stay.
 - **Machine translations are marked.** A body document made by software has
   `translation.status` `machine`. Show that to the user (specification §9.1);
   the example scripts print "(machine translation)" before such a note.
-- **Four collections have no wording.** The speakers, addressees, entity
-  mentions and passage facts say what they say in `links` and `category`.
-  The passage facts are codes of their source; the description of the
-  collection links the English table of the codes.
+- **Some sources have no wording.** The bcv-commons speakers, addressees,
+  entity mentions and passage facts, and the cross references, say what they
+  say in `links` and `category`. The passage facts are codes of their source;
+  the description of the collection links the English table of the codes.
 - **It is a draft.** Gilyon is Working Draft 0.1 and has not been reviewed
   outside the bcv-commons team. Member names and file layout may change
   before 1.0, and the collections may move to another address. Read
   collections through the catalogue or a manifest address kept in one place
   in the code, and ignore members the application does not know.
-- **Only Joshua so far.**
+- **The published collections cover only Joshua so far.**
 - **The examples read one alignment source**,
   [bcv-commons/compact-alignments](https://huggingface.co/datasets/bcv-commons/compact-alignments),
   which covers content words. Its successor,

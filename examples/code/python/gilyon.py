@@ -64,8 +64,9 @@ def overlaps(ref, book, chapters):
 
 # ---------------------------------------------------------------- the catalogue (spec §16.4)
 
-def catalogue(index_url=CATALOGUE, language=None):
-    """The collections of a catalogue: all of them, or those readable in one language."""
+def catalogue(index_url=CATALOGUE, language=None, member="collections"):
+    """The collections of a catalogue: all of them, or those readable in one language. With `member`
+    'adapted', the sources in other formats that an adapter reads: they have no manifest address."""
     index = get_json(index_url)
     if language:
         entry = index["languages"].get(language)
@@ -75,10 +76,10 @@ def catalogue(index_url=CATALOGUE, language=None):
     seen, out = set(), []
     for path in slices:
         url = join(index_url, path)
-        for c in get_json(url)["collections"]:
+        for c in get_json(url).get(member, []):
             if c["id"] not in seen:
                 seen.add(c["id"])
-                out.append(dict(c, manifest=join(url, c["manifest"])))   # absolute address
+                out.append(dict(c, manifest=join(url, c["manifest"])) if "manifest" in c else c)   # absolute address
     return out
 
 

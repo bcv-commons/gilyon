@@ -183,7 +183,8 @@ The API has one file per chapter. Give `chapters` the ones you show; without
 it the whole book is fetched. A chapter the source has nothing on is named in
 `report.missing`. A note that starts in an earlier chapter and runs into the
 one shown is only found if that earlier chapter is fetched too. The API has
-no fixed revisions, so a reader always gets its current state.
+no fixed revisions, so a reader always gets its current state; it does state a
+SHA-256 for each source, which changes when the source does.
 
 Verse references are in the English numbering, and the collections say so
 (`versification: "eng"`). A reader that shows Hebrew numbering has to convert
@@ -209,6 +210,23 @@ Try it (from `examples/code/js`):
 node fetch_chapter.mjs RUT 1 helloao:commentary:tyndale
 node show_in_edition.mjs RUT 1 --collection helloao:cross-references
 ```
+
+## In the catalogue
+
+`registries/adapters.json` registers the adapters: name, version, address and
+SHA-256 of the code, and the argument of `load()` that says what to read. The
+[catalogue](../docs/catalogue.md) lists a source read through one of them by
+that name (specification §16.4). Listed are the five
+bcv-commons datasets, both Bible Aquifer resources, and the cross references
+and commentaries of the Free Use Bible API; the lexicon is not a collection
+and is not listed.
+
+The modules are also served at `https://gilyon.org/adapters/js/<name>.mjs`, always
+in their current version. An application should keep a copy of its own.
+
+After a change to an adapter, raise its `VERSION` and update `version` and
+`sha256` in the registry; a test compares them. `js/run_all.mjs` runs an
+adapter over every book, as the catalogue does.
 
 ## What an adapter must do
 

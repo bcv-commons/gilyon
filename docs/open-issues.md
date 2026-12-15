@@ -541,8 +541,11 @@ in the application, and an anchor table gives some of them word anchors
   `https://gilyon.org/adapted/aquifer/<resource>/a/<id>`, so that two
   applications give a note the same identifier. Nothing is published at
   that address.
-- **The catalogue cannot list an adapted collection.** It lists manifest
-  addresses, and there is none.
+- **An adapted source in the catalogue.** Since 2026-12-15 the catalogue lists
+  such sources apart from collections, by the name of a registered adapter
+  (§16.4). Open: an entry cannot name an anchor table that goes with the
+  source; the numbers are for all books together; and the adapters registered
+  are in JavaScript, so a reader in another language has to write its own.
 - **Verse numbering.** Aquifer's references are taken to be in the English
   numbering, for both resources tried. The source does not say.
 - **What was matched.** Of the 1,004 verse notes of Aquifer's Translation

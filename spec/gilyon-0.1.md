@@ -1211,9 +1211,9 @@ a catalogue can list many collections in many languages, it is published in
 | `gilyon` | MUST | string | Format version of the catalogue. |
 | `id` | SHOULD | string | IRI of the catalogue. |
 | `title`, `modified` | MAY | | |
-| `counts` | MAY | object | Numbers of `collections`, `translations`, `publishers` and `languages`. |
-| `languages` | MUST | object | Keys are BCP 47 tags. Each value has `path` (MUST), the location of the slice for that language, and MAY have `collections` and `translations` (numbers). |
-| `publishers` | MUST | array | One object per publisher: `name` and `path` (MUST), the location of that publisher's slice; MAY `id`, `collections`, `translations`, `status`, `added`, and `maintainers` (below). |
+| `counts` | MAY | object | Numbers of `collections`, `adapted` sources, `translations`, `publishers` and `languages`. |
+| `languages` | MUST | object | Keys are BCP 47 tags. Each value has `path` (MUST), the location of the slice for that language, and MAY have `collections`, `adapted` and `translations` (numbers). |
+| `publishers` | MUST | array | One object per publisher: `name` and `path` (MUST), the location of that publisher's slice; MAY `id`, `collections`, `adapted`, `translations`, `status`, `added`, `listedBy`, and `maintainers` (below). `listedBy` is `"operator"` when the operator of the catalogue listed the publisher's data and the publisher did not ask for it; otherwise `"publisher"` (default). |
 | `collectionPath` | MAY | string | Template for the location of the slice of one collection, in which `{key}` stands for the first 16 hexadecimal digits of the SHA-256 of the collection's `id`. |
 
 Locations are URL references, resolved against the location of the index.
@@ -1222,7 +1222,8 @@ Locations are URL references, resolved against the location of the index.
 
 A slice is a catalogue of its own: it has `gilyon` and `collections` (MUST),
 and SHOULD have `slice`, an object with `by` (`"language"`, `"publisher"` or
-`"collection"`) and `value`.
+`"collection"`) and `value`. It MAY have `adapted`, a list of adapted sources
+(below), chosen for the slice as collections are.
 
 | Slice | Holds |
 |---|---|
@@ -1250,6 +1251,7 @@ A small catalogue MAY be published as a single slice without an index.
 | `repository` | MAY | string | Location of a version-controlled repository that holds the files, when there is one. |
 | `status` | MAY | string | `"listed"` (default), `"flagged"` (a check failed; see `flag`) or `"withdrawn"`. |
 | `flag` | MAY | object | For `"flagged"`: `since` and `reason`. |
+| `replacedBy` | MAY | string | For `"withdrawn"`: `id` of the entry, of `collections` or `adapted`, to use instead. |
 | `added` | MAY | string | Date of first listing. |
 | `checked` | SHOULD | object | The last verification (below). |
 | `translations` | MAY | array | Translations of this collection published under translation manifests (§16.3). |
@@ -1285,19 +1287,56 @@ them.
 | `bodies` | MAY | object | Number of bodies by state: `source`, `machine`, `reviewed`, `human`. |
 | `note` | MAY | string | |
 
-Rules:
+#### An entry of `adapted`
+
+Some sources are published in a format of their own and can be read as Gilyon
+through an **adapter**: software that reads the source where it is published
+and gives, for one book, a collection (§16.1) in the memory of the application.
+Such a collection has no manifest at any address, so it is listed apart from
+`collections`, in the member `adapted`. One entry stands for a source with all
+its books.
+
+| Member | Req. | Type | Meaning |
+|---|---|---|---|
+| `id` | MUST | string | IRI of the adapted source. It is not the `id` of any of the collections the adapter gives. |
+| `adapter` | MUST | object | `name` (MUST): a name registered in `registries/adapters.json`. `dataset` (MUST): what the adapter is asked to read, in the adapter's own terms. `version` (SHOULD): the version of the adapter the entry was checked with. |
+| `sources` | MUST | array | What the adapter reads: one or more objects with `url` (MUST), the address where the source is published, and `revision` (SHOULD), what was checked: a commit, or, for a source without revisions, a digest its publisher states, as `sha256:` and 64 hexadecimal digits. |
+| `license` | MUST | string | Licence of the collections the adapter gives. |
+| `books` | SHOULD | array of strings | USFM codes of the books for which the adapter gives annotations. |
+
+It MAY have `title`, `attribution`, `licenseUrl`, `publisher`,
+`sourceLanguage`, `languages`, `level`, `annotations`, `status`, `flag`,
+`replacedBy`, `added` and `checked`, with the meaning they have for a collection. The numbers
+are those of all books together. It has no `manifest`.
+
+Rules for adapted sources:
+
+1. An entry names an adapter and MUST NOT give a location of its code. A
+   Consumer MUST NOT obtain or run code because a catalogue entry asks for
+   it. It uses the adapters its own developers have chosen, and skips an
+   entry whose adapter it does not have.
+2. A Consumer MUST show the licence and attribution of the collection it got
+   from the adapter. `attribution` is given in the entry only where it is the
+   same for every book.
+3. A Consumer that reads another revision than the one in `sources`, or uses
+   another version of the adapter, has something the operator did not check.
+
+#### Rules for every entry
 
 1. The manifest governs. What an entry repeats from a manifest (`license`,
    `languages`, `sourceLanguage`, `title`) is there for search and MUST agree
    with the manifest at the time of the check. A catalogue SHOULD derive
-   these members from the manifests and not accept them from a person.
+   these members from the manifests and not accept them from a person. For an
+   adapted source these are the manifests the adapter gave at the check.
 2. A catalogue states what it checked, not more. A member that reports a
    claim of the publisher which the operator did not verify (that a
    translation was reviewed, that an anchor was authored) is the publisher's
    claim. A Consumer MUST NOT present a listing as an endorsement of the
    content.
 3. An entry is never reused for another collection. A collection that is no
-   longer available keeps its entry with `status` `"withdrawn"`.
+   longer available, or that its publisher no longer offers, keeps its entry
+   with `status` `"withdrawn"`. A Consumer SHOULD NOT offer a withdrawn entry
+   to a user who does not have it already.
 4. A Consumer that needs one language fetches the index and that language's
    slice. It SHOULD NOT need any other part of the catalogue to show the
    collections available in that language.
@@ -1384,6 +1423,7 @@ The registries are versioned JSON files under `registries/`:
 | `categories.json` | The `gilyon` category vocabulary and registered external vocabularies. |
 | `authorities.json` | Entity and identifier authorities for `links`. |
 | `methods.json` | Anchoring methods. |
+| `adapters.json` | Adapters that give Gilyon collections from sources in other formats (§16.4): name, version, location and SHA-256 of the code. |
 
 An entry is added by the process in `GOVERNANCE.md`. Entries are never removed;
 they are marked deprecated.

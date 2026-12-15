@@ -3,8 +3,9 @@
 How collections and translations get into the Gilyon catalogue, how the
 catalogue stays small enough to use, and what it verifies. The published
 format is in the specification (§16.4). The process on this page is a
-proposal. One publisher is registered so far: the bcv-commons team itself,
-with one collection hosted on this site.
+proposal. Three publishers are in it so far: the bcv-commons team itself, and
+Bible Aquifer and the Free Use Bible API, which the operator of the catalogue
+listed.
 
 ## The idea
 
@@ -42,6 +43,46 @@ collection cannot be reached otherwise, and it is then marked
 A translator is a publisher like any other. A language community can keep
 all its translations, of many collections, in one place and register that
 place once.
+
+## Sources that are not published in Gilyon
+
+Some data stays in its publisher's own format and is converted by an
+[adapter](https://github.com/bcv-commons/gilyon/tree/main/adapters) in the
+application. There is no manifest to point to, so the catalogue lists such a
+source in a list of its own, `adapted` (§16.4): the name of the adapter, what
+to ask it for, the addresses of the data and the revisions that were checked.
+
+| | |
+|---|---|
+| **Registering** | The publisher file has a source of type `adapted`, with the adapter and its datasets. |
+| **Adapters** | Only those in `registries/adapters.json`, by name. The registry gives the version, the address and the SHA-256 of the code. A catalogue entry never says where code is, so that nobody can make an application run something by getting listed. |
+| **Checks** | The discovery job runs the adapter on every book at one fixed revision of the data and validates each collection it gives. |
+| **In an application** | Use the adapters you have chosen to include, and skip entries for others. |
+
+Listed so far, over the whole Bible: five bcv-commons datasets, two resources
+of Bible Aquifer in up to ten languages, and the cross references and 24
+commentaries of the Free Use Bible API.
+
+A source is read at one fixed state: a commit, or for the Free Use Bible API
+the SHA-256 it states for each of its sources. While neither that nor the
+adapter has changed, the last check stands and nothing is read again
+(`discover --full` repeats it).
+
+### Data listed by the operator
+
+Openly licensed data can be listed without its publisher asking for it. The
+publisher file then says `"listedBy": "operator"`, and so does the index of the
+catalogue. The maintainer answers for the listing and does not speak for the
+publisher. A publisher that wants to take over its entry, or wants it removed,
+only has to say so.
+
+## Withdrawing a collection
+
+The maintainer moves the address from `manifests` to a source of type
+`withdrawn`, and may name the entry that takes its place (`replacedBy`). The
+entry stays in the catalogue, marked, and is not checked any more. The four
+collections of bcv-commons data on Joshua were withdrawn in this way on
+2026-12-15, in favour of the adapted sources. Their files are still served.
 
 ## What an application fetches
 
@@ -142,6 +183,7 @@ explicit about which group a claim is in.
 |---|---|---|
 | The manifest and every file it lists can be fetched | `reachable` | Built |
 | The server allows cross-origin requests | `cors` | Built, for the manifest |
+| For an adapted source: the data can be read, every source allows cross-origin requests, and the adapter's result is valid for every book | `reachable`, `cors`, `valid` | Built |
 | Every file has the SHA-256 the manifest states | `checksums` | Built |
 | Every file is valid Gilyon, and the cross-file rules hold | `valid` | Built |
 | A translation names its collection, and its bodies fit the collection's annotations | `translation` | Built |
