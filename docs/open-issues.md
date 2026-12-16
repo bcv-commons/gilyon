@@ -605,7 +605,8 @@ in the application, and an anchor table gives some of them word anchors
   collections here was found in the pinned texts. Two `check` values of
   `collections/eng_tn/` (removed since), and the same two in its anchor table
   (`o060160030021`, `o060240220051`), have a meteg where the pinned text has
-  an accent. The anchors are right; the values are not corrected yet.
+  an accent. The anchors were right; the values in the table were corrected
+  on 2026-12-16.
   In the Greek text 30 of the words unfoldingWord's notes are placed on differ
   from the word form read elsewhere, in those looked at by a dash or a letter beside one (`n49005009001`); which
   file is at fault has not been looked into.

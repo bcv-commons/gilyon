@@ -3,7 +3,7 @@
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { test } from 'node:test';
-import { AquiferFormatError, convert, html, reader, reference, sha256 } from '../aquifer.mjs';
+import { AquiferFormatError, clearCache, convert, html, load, reader, reference, sha256 } from '../aquifer.mjs';
 
 const fixture = async (name) => JSON.parse(await readFile(new URL(`fixtures/${name}`, import.meta.url), 'utf8'));
 const content = async () => ({ eng: await fixture('aosn-jos-eng.json'), fra: await fixture('aosn-jos-fra.json') });
@@ -83,4 +83,36 @@ test('a reader answers the collection from memory and checks the hash', async ()
   assert.equal((await read(url, entry.sha256)).annotations.length, entry.annotations);
   await assert.rejects(read(url, '0'.repeat(64)));
   await assert.rejects(read('https://example.org/other.json'));
+});
+
+test('load fetches a file once, gives every caller its own copy, and tries a failed file again', async () => {
+  const files = await content(), asked = [];
+  const id = `${HOME}/a/18491`, manifestUrl = 'https://example.org/t/manifest.json';
+  const digest = await sha256(new TextEncoder().encode(files.eng.find((x) => x.reference_id === 18491).content));
+  const target = { text: 'heb', selector: { type: 'Words', ref: 'JOS 1:6', words: ['o060010060011'] }, anchoring: { status: 'authored' } };
+  let down = true;
+  const fetcher = async (url) => {
+    asked.push(url);
+    const lang = /\/(\w+)\/json\/06\.content\.json$/.exec(url)?.[1];
+    const body = lang ? files[lang] : url === manifestUrl ? { texts: {}, files: [{ path: 'jos001.gilyon.json', books: ['JOS'] }] }
+      : { annotations: [{ id, target, 'x-anchoredOn': { sha256: digest } }] };
+    const status = down ? 503 : body ? 200 : 404;
+    return { ok: status === 200, status, json: async () => structuredClone(body) };
+  };
+  const read = () => load({ resource: 'AquiferOpenStudyNotes', book: 'JOS', languages: ['fra', 'deu'], anchors: manifestUrl, fetcher });
+  clearCache();
+  await assert.rejects(read(), /HTTP 503/);
+  down = false; asked.length = 0;
+  const first = await read();
+  assert.equal(asked.length, 5);                             // three languages, the table's manifest and its one file
+  assert.deepEqual(first.report.missing, ['deu']);
+  assert.equal(first.report.anchored, 1);
+  const before = JSON.stringify([...first.files]);
+  first.files.get('jos001.gilyon.json').annotations.find((a) => a.id === id).target.selector.words.push('changed');
+  const second = await read();
+  assert.equal(asked.length, 5);
+  assert.equal(JSON.stringify([...second.files]), before);
+  clearCache();
+  await read();
+  assert.equal(asked.length, 10);
 });

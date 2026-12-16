@@ -83,6 +83,10 @@ collection of the same notes that has been removed since. It is in
 `collections/anchors_aquifer_tn/` for now and may move to another host; its
 address is an argument, not part of the adapter.
 
+`load` keeps the book files and anchor tables it read last (12 of them) in
+memory, so the next chapter of a book needs no request. `clearCache()` lets
+them go: call it to read a publisher's newer files in a page that stays open.
+
 ## bcv-commons datasets
 
 ```js
