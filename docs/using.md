@@ -21,10 +21,16 @@ licence on the [collections page](../site/collections/index.md):
 Every file is plain JSON over HTTPS and can be fetched from a browser on any
 site.
 
+## See it in a Bible
+
+[bibel.wiki](https://bibel.wiki/eng/) has Gilyon built into its Bible reader.
+Open a chapter, press the view button at the top right and choose **Study**:
+study notes, cross references, and people and places appear in the text.
+
 ## Try it first
 
 The [code examples](https://github.com/bcv-commons/gilyon/tree/main/examples/code)
-are three small scripts, each in Python and in JavaScript:
+are small scripts. Three of them are in Python and in JavaScript:
 
 ```
 python3 list_collections.py                 # what the catalogue lists
@@ -133,7 +139,8 @@ files and the catalogue.
   before 1.0, and the collections may move to another address. Read
   collections through the catalogue or a manifest address kept in one place
   in the code, and ignore members the application does not know.
-- **The published collections cover only Joshua so far.**
+- **The three published collections cover only Joshua so far.** The sources read
+  through an adapter are not limited to it.
 - **The examples read one alignment source**,
   [bcv-commons/compact-alignments](https://huggingface.co/datasets/bcv-commons/compact-alignments),
   which covers content words. Its successor,

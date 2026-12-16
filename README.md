@@ -9,24 +9,53 @@ chiasms. Each annotation points at original-language words by their published
 identifiers, and at nothing else. It is written once and can be shown with
 any translation.
 
-**Status: Working Draft 0.1 (2026-11-27).** Not yet reviewed outside the
-bcv-commons team. Anything may change before 1.0.
+**Status: Working Draft 0.1.** First published on 2026-11-27; the format
+last changed on 2026-12-15. Not yet reviewed outside the bcv-commons team.
+Anything may change before 1.0.
 
 *Gilyon* (גִּלָּיוֹן) is the Hebrew word for the margin of a page, and for a
 note written there.
 
+## What you can read today
+
+| | For | From |
+|---|---|---|
+| **Study notes** | The whole Bible, in English and in part in nine other languages | Bible Aquifer |
+| **Commentaries** | 24, in English, German and Dutch; some on the whole Bible, some on a few books | Free Use Bible API |
+| **Translation notes**, placed on the words they quote | 62 books, in English | unfoldingWord |
+| **Cross references** | The whole Bible | OpenBible.info, through the Free Use Bible API |
+| **People, places and things** named in the text | The whole Bible | ACAI, bcv-commons |
+| **Who speaks, and to whom** | Every book with speeches | bcv-commons |
+| **Facts about passages**: narrator, commands, questions, sections | The whole Bible | bcv-commons |
+| **Three collections in Gilyon itself**: a Swedish study Bible in five languages, the Treasury of Scripture Knowledge, the Berean Annotated Bible | Joshua | this site |
+
+Only the last row is stored here. Everything else stays with its publisher:
+a small JavaScript module, an *adapter*, reads it there and turns it into
+Gilyon in the application. The [collections page](site/collections/index.md)
+gives the size, source and licence of each.
+
+## See it in a Bible
+
+Gilyon is built into the Bible reader of [bibel.wiki](https://bibel.wiki/eng/):
+the notes appear in the text as you move through the Bible.
+
+1. Open a chapter at [bibel.wiki](https://bibel.wiki/eng/).
+2. Press the view button at the top right.
+3. Choose **Study**. Study notes, cross references, and people and places now
+   stand at their words or verses.
+
+The same menu has **Voices** (who is speaking, and to whom), **Translator**
+(translation notes) and **Custom**, where you choose the kinds of notes and
+their sources yourself. Which notes there are depends on the chapter and on
+the language of the Bible. The reader is open source:
+[bcv-commons/bibel-wiki](https://github.com/bcv-commons/bibel-wiki).
+
 ## Start here
 
-- **To use annotations in an application:** three collections on the book of
-  Joshua are published and listed under [collections](site/collections/index.md),
-  with wording in English, Swedish, Danish, German and Indonesian. Notes,
-  cross references, speakers and more on the whole Bible are read from their
-  publishers through adapters.
-  [Using the collections](docs/using.md) says how to read them, with runnable
-  examples in Python and JavaScript.
-- **To read notes that are not in Gilyon:** an [adapter](https://github.com/bcv-commons/gilyon/tree/main/adapters)
-  converts notes of other publishers (Bible Aquifer, unfoldingWord and others)
-  in the application, from where their publisher keeps them.
+- **To use annotations in an application:** [using the collections](docs/using.md),
+  with examples in Python and JavaScript that run without installing anything.
+- **To read the notes of other publishers:** the
+  [adapters](https://github.com/bcv-commons/gilyon/tree/main/adapters).
 - **To publish annotations in Gilyon:** the [guide](docs/guide.md).
 - **To review the format:** the [overview](docs/overview.md), then the
   [specification](spec/gilyon-0.1.md).
@@ -86,6 +115,7 @@ by software, or confirmed by a reviewer.
 | **Adoption in steps** | Level 0 is verse-anchored, Level 1 adds words, Level 2 adds structures. Identifiers survive the move from one level to the next. |
 | **Translations by others** | Anyone the licence permits can publish a translation of a collection on a server of their own, as text files plus a manifest that names the collection. The publisher changes nothing. |
 | **Catalogue** | Collections and their translations by manifest address, with the result of the checks made on each. It is published in slices by language, publisher and collection, so an application fetches only its language. |
+| **Sources in other formats** | The catalogue also lists data that is read through a registered adapter, with the state of the data that was checked. |
 | **Packaging** | One file, or a collection split by book or chapter and by language, with a manifest. |
 
 It does not define a Bible text format, an alignment format or an API.
@@ -112,10 +142,10 @@ It does not define a Bible text format, an alignment format or an API.
 | `spec/` | The specification. |
 | `schema/` | JSON Schema 2020-12 for an annotation document, a body document, a manifest and a catalogue. |
 | `registries/` | Base texts, versifications, categories, entity authorities, anchoring methods, adapters. |
-| `examples/` | Documents that validate, a collection in two languages (`collection/`), the same collection with its manifest in one part per book (`collection-parts/`), a translation of it published separately (`translation-elsewhere/`), a catalogue that lists both (`catalogue/`, published form in `catalogue/published/`), and in `invalid/` cases that must fail. They are the test suite. |
-| `examples/code/` | Runnable examples in Python and JavaScript: list the catalogue, fetch one chapter of a collection, and show its annotations in a Bible translation. Machine-translated notes are marked as such. |
-| `adapters/` | JavaScript modules that read another publisher's format where it is kept and give the application a Gilyon collection in memory. So far five: Bible Aquifer, the bcv-commons datasets, the Free Use Bible API, ACAI and the unfoldingWord Translation Notes. Word anchors for notes that name only verses are prepared ahead as an anchor table (`adapters/README.md`). |
-| `collections/` | Collections hosted on `gilyon.org`, each under its own licence. Listed are three, all on Joshua: the notes of a Swedish study Bible with their wording and machine translations of it into Danish, German, Indonesian and English (a trial by permission of the rights holder, which may be withdrawn), the cross references of the Treasury of Scripture Knowledge, and the annotations of the Berean Annotated Bible. Two more, the unfoldingWord Translation Notes and the ACAI entities, were withdrawn and removed: the adapters read both for the whole Bible. |
+| `examples/` | Documents that validate, a collection in two languages (`collection/`), the same collection with its manifest in one part per book (`collection-parts/`), a translation of it published separately (`translation-elsewhere/`), a catalogue that lists both (`catalogue/`, published form in `catalogue/published/`), and in `invalid/` cases that must fail. `invalid-words/` holds a case that fails only when word identifiers are looked up. They are the test suite. |
+| `examples/code/` | Runnable examples in Python and JavaScript: list the catalogue, fetch one chapter of a collection, show its annotations in a Bible translation, and (JavaScript only) show who speaks in a chapter. Machine-translated notes are marked as such. |
+| `adapters/` | JavaScript modules that read another publisher's format where it is kept and give the application a Gilyon collection in memory. There are five: Bible Aquifer, the bcv-commons datasets, the Free Use Bible API, ACAI and the unfoldingWord Translation Notes. Word anchors for notes that name only verses are prepared ahead as an anchor table (`adapters/README.md`). |
+| `collections/` | Collections hosted on `gilyon.org`, each under its own licence. Listed are three, all on Joshua: the notes of a Swedish study Bible with their wording and machine translations of it into Danish, German, Indonesian and English (a trial by permission of the rights holder, which may be withdrawn), the cross references of the Treasury of Scripture Knowledge, and the annotations of the Berean Annotated Bible. Also an anchor table for an adapter, `anchors_aquifer_tn/`. |
 | `catalogue/` | The catalogue's source: one file per registered publisher, and the state read from their manifests. |
 | `context/` | JSON-LD context (draft). |
 | `tools/` | The validator, the catalogue tool (discovery, checks, slices, ownership), the site build, and four converters: from unfoldingWord Translation Notes (`convert_tn.py`), the Treasury of Scripture Knowledge (`convert_tsk.py`), the ACAI entity data (`convert_acai.py`) and the Berean Annotated Bible (`convert_bab.py`); and `build_aquifer_anchors.py`, which makes an anchor table for an adapter, `build_acai_index.py`, which makes the index the ACAI adapter needs, and `base_text.py`, which fetches the words of the pinned base texts. |
@@ -134,6 +164,7 @@ It does not define a Bible text format, an alignment format or an API.
 | `https://gilyon.org/0.1/catalogue.schema.json` | Catalogue schema |
 | `https://gilyon.org/0.1/context.jsonld` | JSON-LD context (draft) |
 | `https://gilyon.org/registries/<name>.json` | Registries |
+| `https://gilyon.org/adapters/js/<name>.mjs` | The adapters, at the version the registry names |
 | `https://gilyon.org/ns#` | Vocabulary namespace |
 | `https://gilyon.org/collections/index.json` | The catalogue's index; slices under `lang/`, `publisher/`, `c/` |
 
@@ -152,14 +183,15 @@ package for the run. It applies the schema and the rules a schema cannot
 express, and exits with status 0 when every file is valid. Pass a
 manifest to check a collection or a translation with its checksums, or a
 catalogue to check everything it lists that is stored locally. Remote files
-are not fetched.
+are not fetched, with one exception: `--words` looks up every word identifier
+in the pinned MACULA release, which is downloaded once.
 
 ## Planned
 
 - **Publishers that register themselves in the catalogue**; so far the
-  bcv-commons team has listed its own collections and the open data of two
+  bcv-commons team has listed its own collections and the open data of three
   others (`docs/catalogue.md`).
-- **More books.** The hosted collections cover Joshua only.
+- **More books** for the three hosted collections, which cover Joshua only.
 - **Review of the machine translations.** The Danish, German, Indonesian
   and English wording of the Swedish notes is unreviewed; the format already records a
   reviewer per note (`docs/roadmap.md`).

@@ -223,7 +223,7 @@ made on each (spec §16.4). It is published in slices, so that an application
 fetches a short index and the one file for its language, however many
 collections exist.
 
-The Gilyon catalogue will be at `https://gilyon.org/collections/`. It points
+The Gilyon catalogue is at `https://gilyon.org/collections/`. It points
 to collections where their publishers host them. Publishers are registered
 once, each with a named person who answers for its listings; what they
 publish is then read from their own manifests. `docs/catalogue.md` describes
@@ -231,6 +231,18 @@ this.
 
 `examples/collection/` is a collection in English with a machine-drafted
 Swedish translation.
+
+## Notes in other formats
+
+Much open material is not written in Gilyon and need not be. An **adapter** is
+a small JavaScript module that reads a publisher's own files where they are
+kept, and gives the application a Gilyon collection in memory. Nothing is
+copied to another server, and the reader sees the publisher's current wording.
+
+Five adapters exist. They read study notes, translation notes, commentaries,
+cross references, people and places, speakers, and facts about passages, most
+of them for the whole Bible. The catalogue lists these sources beside the
+collections (spec §16.4). `docs/using.md` shows how to use them.
 
 ## Large collections
 
@@ -250,7 +262,8 @@ W3C vocabulary is in `context/` (spec Appendix D).
 
 ## Status
 
-Working Draft 0.1, 2026-11-27. It has not been reviewed outside the
+Working Draft 0.1, first published on 2026-11-27 and last changed on
+2026-12-15. It has not been reviewed outside the
 bcv-commons team, and anything may change before 1.0. `docs/open-issues.md`
 lists what is undecided.
 

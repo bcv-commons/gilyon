@@ -3,9 +3,9 @@
 How collections and translations get into the Gilyon catalogue, how the
 catalogue stays small enough to use, and what it verifies. The published
 format is in the specification (§16.4). The process on this page is a
-proposal. Three publishers are in it so far: the bcv-commons team itself, and
-Bible Aquifer and the Free Use Bible API, which the operator of the catalogue
-listed.
+proposal. Four publishers are in it so far: the bcv-commons team itself, and
+Bible Aquifer, the Free Use Bible API and unfoldingWord, which the operator of
+the catalogue listed.
 
 ## The idea
 
