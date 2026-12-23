@@ -611,7 +611,88 @@ in the application, and an anchor table gives some of them word anchors
   from the word form read elsewhere, in those looked at by a dash or a letter beside one (`n49005009001`); which
   file is at fault has not been looked into.
 
-## 28. Not yet verified
+## 28. An ordered series, and notes that belong to no passage
+
+Raised 2026-12-23 by one case: the narration of a video series in which
+presenters tell the Bible story and read passages in between, to be published
+as notes and translated into many languages. Nothing here is part of the
+draft.
+
+**What fits already.** A segment of narration that explains a passage is an
+ordinary annotation with a `Passage` target. Its moment in the video can be
+given in `source.url` with a media fragment (`#t=193,237`), and each language
+is a set of body documents or a translation manifest (§16.3).
+
+**What does not fit.**
+
+- *A segment with no passage* (an opening, an appeal to the viewer). Every
+  annotation must have a target (§6.1). To target the nearest verse, or
+  everything the episode covers, would claim that the segment is about it.
+- *The order of the series.* Annotations are listed in the order of the base
+  text (§6.3) and filed by chapter (§16.5), while an episode moves between
+  books. `sequence` (§6.1) orders only annotations at one point, and a
+  structure (§12) divides one stretch of text into units in text order.
+
+**Proposal: a sequence document**, one per episode, that lists everything in
+the order in which it is heard. A sketch with invented values, not valid in
+0.1:
+
+```json
+{
+  "id": "https://example.org/narration/ep02",
+  "type": "sequence",
+  "media": "https://example.org/video/ep02",
+  "items": [
+    { "id": "s01", "start": 50,  "end": 76,  "segment": "opening" },
+    { "id": "s02", "start": 178, "end": 214, "annotation": "https://example.org/narration/ep02/s02" },
+    { "id": "s03", "start": 214, "end": 239, "passage": "GEN 2:7" }
+  ]
+}
+```
+
+An item is one of three kinds:
+
+- **a reading** (`passage`): only the reference. The words come from the Bible
+  the reader has chosen;
+- **a note on a passage** (`annotation`): a pointer to an ordinary annotation,
+  which is also shown beside the text;
+- **a free segment** (`segment`): text that belongs to no passage. Its wording
+  is kept by language, as other bodies are.
+
+A free segment has its place from its position in the list: after the note on
+one passage and before the reading of the next. That is a fact about the
+series, and nobody has to claim that the segment is about either passage. An
+application that shows the Bible text shows only the annotations, with a link
+to their moment in the video. One that shows the episode shows the whole list.
+
+**Why not make the video a target, with a time as its selector?** Gilyon links
+only to original-language texts (§13 above). In a sequence the times describe
+the items of the list and are not anchors of annotations, so that rule stands.
+
+The same document could serve an audio series, a reading plan or a guided
+study; `media`, `start` and `end` would then be optional.
+
+Open:
+
+- Whether this belongs in Gilyon at all, or in a separate format that points
+  to Gilyon annotations.
+- How the wording of a free segment is stored and translated. Body documents
+  (§16.2) name annotations, and a free segment is not one.
+- The versification of `passage`, and a reading of part of a verse
+  (`EXO 2:10a`): the syntax of Appendix B allows it, but a `Passage` selects
+  whole verses.
+- A recording of a translation being read. Times in it come close to
+  positions in a translation, which a document must not carry (§1.4).
+- How a manifest and the catalogue list such documents, and how an annotation
+  leads back to the series it is part of.
+- Existing formats for timed or ordered media have not been compared.
+
+Recommendation: do not add it on the strength of one case. Try it on one
+episode first, and look for a second use, such as a reading plan. Until then
+the episode and the position in it can be kept in an extension member
+(§17.2), and segments with no passage stay out of the collection.
+
+## 29. Not yet verified
 
 - The status of the USFM Scripture Referencing Standard: its file says 1.0,
   its roadmap says "In Discussion".
