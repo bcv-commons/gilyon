@@ -1419,6 +1419,30 @@ Rules for a Consumer that shows part of a text:
 A Consumer that follows rules 8 to 10 shows the same annotations for a
 passage as one that has loaded the whole collection.
 
+### 16.6 Publishing and reading without a catalogue
+
+1. A collection is published by putting its files where they can be
+   fetched. It need not be listed in a catalogue (§16.4), and no
+   collection, publisher or translation is registered under this
+   specification. The registries (§17.3) hold the names that documents
+   share (base texts, versifications, vocabularies, authorities, methods,
+   adapters), not collections.
+2. A Consumer that reads collections over a network SHOULD let its user
+   name the location of any manifest (§16.1), translation manifest (§16.3)
+   or single document, and read it as it reads a collection found through a
+   catalogue. It SHOULD NOT restrict its users to the collections of one
+   catalogue.
+3. A publisher whose collection is meant to be read by applications that
+   run in a web browser SHOULD serve every file of it, the manifest
+   included, so that a page from another origin is allowed to read it (the
+   HTTP response header `Access-Control-Allow-Origin`). A browser withholds
+   a file served without that permission from the application, which then
+   cannot show the collection.
+4. What is read from a location a user has named is untrusted, as every
+   document is (§19). That a collection is listed in a catalogue is not an
+   endorsement of it (§16.4), and that it is not listed says nothing
+   against it.
+
 ## 17. Extensions and registries
 
 ### 17.1 Unknown members
