@@ -52,6 +52,37 @@ No open word-identifier dataset of the MACULA kind was found for the
 Septuagint or the deuterocanonical books. In 0.1 they can be annotated only
 with `Passage` selectors.
 
+**A candidate, looked at 2026-12-25:** bcv-commons/septuagint-numbered-trees
+(v0.4, on Hugging Face) gives an identifier to every word of the Septuagint
+as the GLAUx corpus has it: 602,157 words in 54 books, among them the books
+the Septuagint has beyond the Hebrew Bible, and Daniel in both Greek
+versions. An identifier is `3` followed by GLAUx's own number of the word.
+What follows is from the dataset's card; the data was not examined here.
+
+- **An identifier does not say where the word stands**, and the numbers do
+  not rise with the text everywhere. The canonical order of Appendix A.4 and
+  a `Range` (§7.4) rest on the order of the digits, so neither works on
+  these identifiers as they are. Book, chapter, verse and place in the verse
+  are fields of the dataset.
+- Words and sentences have identifiers. There are no word parts and no
+  groups inside a sentence.
+- Chapters and verses are the Septuagint's own, as GLAUx has them. Ezra and
+  Nehemiah are one book. Of Tobit, Susanna and Bel one of GLAUx's two
+  versions is there.
+- The text is el.wikisource's, which is not a critical edition. Most of the
+  grammatical analysis was made by a parser; an anchor does not depend on
+  it.
+- Licence: CC BY-SA 4.0 (GLAUx's). Whether a share-alike text meets the
+  condition for a default base text (§5.2 rule 4) is to be decided.
+- The publisher promises never to give an identifier to another word, and
+  to publish a table of changes if one must change. How stable GLAUx's own
+  numbers are between its releases was not looked into.
+
+Open: whether to register it as a base text, as default or not; a prefix and
+an identifier form for Appendix A; the book numbers beyond 66 (A.3) with
+their USFM codes; and a rule of order for a text whose identifiers carry
+none.
+
 ## 6. Textual variants
 
 A textual note is body text in 0.1. A structured form (readings, witnesses by
@@ -129,6 +160,53 @@ word (a crasis form is one word). Character-level anchors are not in 0.1.
 
 Gilyon 0.1 expresses a clause as a `Range`. A `Clause` selector would need a
 pinned clause layout; deferred.
+
+**A candidate layout, looked at 2026-12-25:** bcv-commons/numbered-trees
+(v0.6) and bcv-commons/shared-ids (v0.5), on Hugging Face, both CC BY 4.0,
+give an identifier to every sentence and word group of MACULA's trees:
+343,650 in the Hebrew Bible and 109,474 in the Greek New Testament.
+
+- **The word identifiers are Gilyon's.** A shared id is one digit for the
+  text (`1` for `WLCM`, `2` for `N1904`) and MACULA's own identifier. Every
+  word row of both tables was compared with the texts used here: all
+  137,779 Greek words and all 469,476 Hebrew word parts have the digits of a
+  Gilyon word identifier. Nothing changes for words.
+- **A group identifier** is the group's first word in the tree's order, a
+  size of three digits and a level of one digit: 16 digits with the text
+  digit for Greek, 17 for Hebrew. In the Hebrew Bible every group has
+  MACULA's own node identifier. In Greek 101,136 have; 8,338 have an
+  identifier made by the publisher with MACULA's rule, which MACULA's would
+  replace if it gives these groups one.
+- **The words of a group cannot be computed from its identifier.** The first
+  word is the first in the tree's order, not always in the text's, and the
+  size is a count, not a span. The tables give the first and the last word.
+- An identifier is as stable as the tree. The publisher promises never to
+  give one to another group, and a table of changes if one must change. The
+  trees were made by rules and not checked by a person.
+- The Hebrew trees are of the revision pinned here (`47db250b`). The Greek
+  are of macula-greek `8423afe4` (2026-07-07), later than release 24.06.17,
+  which is registered here. The word identifiers are the same; what else
+  differs between the two was not established.
+
+**Proposal.** Keep the target a `Range` or `Words` selector, which every
+Consumer can resolve, and let it name the group it stands for:
+
+```json
+{ "type": "Range", "ref": "MAT 1:1", "first": "n40001001001", "last": "n40001001008",
+  "group": { "layout": "<registered name>", "id": "2400010010010080" } }
+```
+
+A sketch, not valid in 0.1; the identifiers are real, and the layout has no
+registered name yet. The words govern, as
+identifiers govern over `check` (§7.3). A Consumer that has the layout can
+tell that the note is about that clause or phrase, show its class and role,
+and report a mismatch between the group and the words. One without it loses
+nothing.
+
+Open: a registry of layouts with pinned artefacts, as for base texts; whether
+a group that is not contiguous needs `Words`; whether a selector of the group
+alone, without words, should ever be allowed; and what a new release of the
+trees does to the identifiers that documents hold.
 
 ## 13. Original languages only (decided)
 
